@@ -3139,6 +3139,10 @@
     ],
     "failed_releases": [
       {
+        "tag": "v2.2.5",
+        "pre": "false"
+      },
+      {
         "tag": "v2.2.3",
         "pre": "false"
       },
