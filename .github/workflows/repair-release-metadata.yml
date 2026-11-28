@@ -1,0 +1,188 @@
+name: 一次性修复 Release 标题与正文（可断点续跑）
+
+# 优化点：
+#   1) 软时限（默认 5h）到点主动退出，绝不触发 GitHub 6h 硬杀；
+#   2) 幂等比对：先比目标仓库现有标题/正文，与源端一致则直接跳过，不调用 edit；
+#   3) 批量分页读取（每 100 条 1 次 API），比逐条 view 省大量配额；
+#   4) 不需要进度文件：下次重跑会自然跳过已修复项，从剩余处继续。
+#   仅调用 gh release edit 修改 --title / --notes，不动任何附件。
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '仅预览（true = 不实际修改）'
+        required: false
+        default: 'true'
+      soft_hours:
+        description: '单次运行软时限（小时），到点保存并退出'
+        required: false
+        default: '5'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repair-release-metadata
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ secrets.MIRROR_TOKEN }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Repair release metadata (idempotent, resumable)
+        id: repair
+        shell: bash
+        env:
+          OWNER: ${{ github.repository_owner }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          SOFT_HOURS: ${{ inputs.soft_hours }}
+        run: |
+          set -uo pipefail
+
+          case "$SOFT_HOURS" in ''|*[!0-9]*) SOFT_HOURS=5 ;; esac
+          START=$(date +%s)
+          SOFT_LIMIT=$(( SOFT_HOURS * 3600 ))
+          STOP=0
+
+          TOTAL=0; EDITED=0; SAME=0; MISSING=0; FAILED=0
+
+          time_up() { [ $(( $(date +%s) - START )) -ge "$SOFT_LIMIT" ]; }
+          b64d() {
+            if [ -n "$1" ]; then printf '%s' "$1" | base64 -d 2>/dev/null || true; fi
+          }
+
+          if [ ! -f repos.txt ]; then
+            echo "repos.txt not found"
+            exit 1
+          fi
+
+          while IFS='|' read -r SRC IMG TARGET COUNT; do
+            [ "$STOP" -eq 1 ] && break
+            if time_up; then echo "soft time limit reached"; STOP=1; break; fi
+
+            SRC=$(printf '%s' "$SRC" | xargs)
+            TARGET=$(printf '%s' "$TARGET" | xargs)
+            SRC=${SRC%$'\r'}
+            TARGET=${TARGET%$'\r'}
+
+            [ -z "$SRC" ] && continue
+            case "$SRC" in \#*) continue ;; esac
+            [ "$SRC" = "none" ] && continue
+            [ -z "$TARGET" ] && continue
+
+            DST="$OWNER/$TARGET"
+            echo ""
+            echo "==== $SRC  ->  $DST ===="
+
+            # ---------- 1. bulk fetch target releases (name/body included) ----------
+            if ! gh api --paginate --slurp "/repos/$DST/releases?per_page=100" 2>/dev/null \
+                   | jq 'add // []' > /tmp/dst.json; then
+              echo "  ! cannot read target releases, skipped"
+              continue
+            fi
+            if [ "$(jq 'length' /tmp/dst.json)" = "0" ]; then
+              echo "  no releases"
+              continue
+            fi
+
+            # ---------- 2. bulk fetch source releases ----------
+            SRC_ERR=0
+            gh api --paginate --slurp "/repos/$SRC/releases?per_page=100" 2>/tmp/src.err \
+              | jq 'add // []' > /tmp/src.json || SRC_ERR=$?
+            if [ "$SRC_ERR" -ne 0 ]; then
+              if grep -q "HTTP 404" /tmp/src.err 2>/dev/null; then
+                echo "  source repo 404 (deleted); mirror kept untouched"
+              else
+                echo "  ! source fetch failed (transient); retry next run"
+              fi
+              MISSING=$((MISSING + 1))
+              continue
+            fi
+
+            # ---------- 3. build source map: tag -> base64(name), base64(body) ----------
+            unset SNAME SBODY
+            declare -A SNAME SBODY
+            while IFS=$'\t' read -r T N B; do
+              [ -z "$T" ] && continue
+              SNAME["$T"]="$N"
+              SBODY["$T"]="$B"
+            done < <(jq -r '.[] | [.tag_name, (.name // "" | @base64), (.body // "" | @base64)] | @tsv' /tmp/src.json)
+
+            # ---------- 4. compare and edit only when different ----------
+            while IFS=$'\t' read -r TAG PRE DNAME_B64 DBODY_B64; do
+              [ -z "$TAG" ] && continue
+              if time_up; then echo "  soft time limit reached"; STOP=1; break; fi
+              TOTAL=$((TOTAL + 1))
+
+              if [ -z "${SNAME[$TAG]+x}" ] && [ -z "${SBODY[$TAG]+x}" ]; then
+                echo "  - $TAG (source tag missing, skipped)"
+                MISSING=$((MISSING + 1))
+                continue
+              fi
+
+              S_NAME=$(b64d "${SNAME[$TAG]:-}")
+              S_BODY=$(b64d "${SBODY[$TAG]:-}")
+              TITLE="${S_NAME:-$TAG}"
+
+              # 链接改写 + 统一去掉 CR，避免因换行差异每轮重复编辑
+              BODY_TMP=${S_BODY//github.com\/$SRC/github.com\/$DST}
+              BODY=$(printf '%s' "$BODY_TMP" | tr -d '\r')
+
+              D_NAME=$(b64d "$DNAME_B64")
+              D_BODY_RAW=$(b64d "$DBODY_B64")
+              D_BODY=$(printf '%s' "$D_BODY_RAW" | tr -d '\r')
+
+              if [ "$D_NAME" = "$TITLE" ] && [ "$D_BODY" = "$BODY" ]; then
+                SAME=$((SAME + 1))
+                continue
+              fi
+
+              if [ "$DRY_RUN" = "true" ]; then
+                echo "  [dry] $TAG -> $TITLE"
+                EDITED=$((EDITED + 1))
+                continue
+              fi
+
+              if gh release edit "$TAG" --repo "$DST" \
+                   --title "$TITLE" \
+                   --notes "$BODY" \
+                   --prerelease="$PRE" >/dev/null 2>&1; then
+                echo "  OK  $TAG -> $TITLE"
+                EDITED=$((EDITED + 1))
+              else
+                echo "  XX  $TAG failed"
+                FAILED=$((FAILED + 1))
+              fi
+
+              sleep 0.2
+            done < <(jq -r '.[] | select(.draft | not) | [.tag_name, (.prerelease|tostring), (.name // "" | @base64), (.body // "" | @base64)] | @tsv' /tmp/dst.json)
+          done < repos.txt
+
+          echo ""
+          echo "==== summary ===="
+          echo "total=$TOTAL edited=$EDITED same_skipped=$SAME missing=$MISSING failed=$FAILED dry_run=$DRY_RUN stopped_early=$STOP"
+          if [ "$STOP" -eq 1 ]; then
+            echo "soft time limit hit; continuing in a new run."
+          fi
+
+          echo "stopped=$STOP" >> "$GITHUB_OUTPUT"
+          echo "edited=$EDITED" >> "$GITHUB_OUTPUT"
+          echo "failed=$FAILED" >> "$GITHUB_OUTPUT"
+
+      - name: Auto-continue when soft time limit is hit
+        if: ${{ github.event.inputs.dry_run != 'true' && steps.repair.outputs.stopped == '1' && steps.repair.outputs.failed == '0' && steps.repair.outputs.edited != '0' }}
+        env:
+          GH_TOKEN: ${{ secrets.MIRROR_TOKEN }}
+        run: |
+          echo "Triggering the next run..."
+          gh workflow run repair-release-metadata.yml \
+            --ref "${{ github.ref_name }}" \
+            -f dry_run=false \
+            -f soft_hours="${{ github.event.inputs.soft_hours }}"
