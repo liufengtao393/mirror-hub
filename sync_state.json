@@ -7521,6 +7521,9 @@
     "baseline_time": "2026-11-26T16:07:46Z",
     "synced_releases": [
       "1.0.0",
+      "1.0.0-alpha.10",
+      "1.0.0-alpha.11",
+      "1.0.0-alpha.12",
       "1.0.0-alpha.13",
       "1.0.0-alpha.14",
       "1.0.0-alpha.15",
@@ -7547,6 +7550,7 @@
       "1.0.0-alpha.37",
       "1.0.0-alpha.38",
       "1.0.0-alpha.39",
+      "1.0.0-alpha.4",
       "1.0.0-alpha.40",
       "1.0.0-alpha.41",
       "1.0.0-alpha.42",
@@ -7645,22 +7649,6 @@
     ],
     "failed_releases": [
       {
-        "tag": "1.0.0-alpha.12",
-        "pre": "true"
-      },
-      {
-        "tag": "1.0.0-alpha.11",
-        "pre": "true"
-      },
-      {
-        "tag": "1.0.0-alpha.10",
-        "pre": "true"
-      },
-      {
-        "tag": "1.0.0-alpha.4",
-        "pre": "true"
-      },
-      {
         "tag": "1.0.0-alpha.3",
         "pre": "true"
       },
@@ -7673,7 +7661,7 @@
         "pre": "true"
       }
     ],
-    "last_sync_time": "2026-11-28 09:05:45 UTC",
+    "last_sync_time": "2026-11-28 19:44:07 UTC",
     "synced_images": {
       "1.0.5": {
         "digest": "sha256:b81d16a90ee25bd9511280127ca1471788c6e874cf0f0da759645f46b2dc1d74",
