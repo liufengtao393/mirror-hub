@@ -238,8 +238,15 @@ jobs:
               fi
             fi
 
-            local NOTES_BODY
-            NOTES_BODY=$(gh release view "$TAG" --repo "$SRC_REPO" --json body -q '.body // ""' 2>/dev/null || true)
+            local NOTES_BODY SRC_NAME REL_TITLE SRC_JSON
+            SRC_JSON=$(gh release view "$TAG" --repo "$SRC_REPO" --json name,body 2>/dev/null || echo '{}')
+            SRC_NAME=$(printf '%s' "$SRC_JSON" | jq -r '.name // ""' 2>/dev/null || true)
+            REL_TITLE="${SRC_NAME:-$TAG}"
+            NOTES_BODY=$(printf '%s' "$SRC_JSON" | jq -r '.body // ""' 2>/dev/null || true)
+            if [ -n "$NOTES_BODY" ] && [ "$SRC_REPO" != "$DST_REPO" ]; then
+              # 把正文里指向源仓库的链接改写为镜像仓库，点击即下载镜像附件
+              NOTES_BODY=${NOTES_BODY//github.com\/$SRC_REPO/github.com\/$DST_REPO}
+            fi
             printf '%s' "${NOTES_BODY:-Mirrored release $TAG}" > release_notes.md
 
             local SPLIT_NOTES=""
@@ -268,9 +275,9 @@ jobs:
             REM_SEC=$(( MAIN_TIME_LIMIT - $(now_elapsed) ))
             if [ "$REM_SEC" -ge 60 ]; then
               if [ ${#ASSETS[@]} -gt 0 ]; then
-                timeout "$REM_SEC" gh release create "$TAG" "${ASSETS[@]}" --repo "$DST_REPO" --title "$TAG" --notes-file release_notes.md $EXTRA_FLAGS >/dev/null 2>&1 && CREATE_OK=1
+                timeout "$REM_SEC" gh release create "$TAG" "${ASSETS[@]}" --repo "$DST_REPO" --title "$REL_TITLE" --notes-file release_notes.md $EXTRA_FLAGS >/dev/null 2>&1 && CREATE_OK=1
               else
-                timeout 300 gh release create "$TAG" --repo "$DST_REPO" --title "$TAG" --notes-file release_notes.md $EXTRA_FLAGS >/dev/null 2>&1 && CREATE_OK=1
+                timeout 300 gh release create "$TAG" --repo "$DST_REPO" --title "$REL_TITLE" --notes-file release_notes.md $EXTRA_FLAGS >/dev/null 2>&1 && CREATE_OK=1
               fi
             fi
 
@@ -660,8 +667,15 @@ jobs:
               fi
             fi
 
-            local NOTES_BODY
-            NOTES_BODY=$(gh release view "$TAG" --repo "$SRC_REPO" --json body -q '.body // ""' 2>/dev/null || true)
+            local NOTES_BODY SRC_NAME REL_TITLE SRC_JSON
+            SRC_JSON=$(gh release view "$TAG" --repo "$SRC_REPO" --json name,body 2>/dev/null || echo '{}')
+            SRC_NAME=$(printf '%s' "$SRC_JSON" | jq -r '.name // ""' 2>/dev/null || true)
+            REL_TITLE="${SRC_NAME:-$TAG}"
+            NOTES_BODY=$(printf '%s' "$SRC_JSON" | jq -r '.body // ""' 2>/dev/null || true)
+            if [ -n "$NOTES_BODY" ] && [ "$SRC_REPO" != "$DST_REPO" ]; then
+              # 把正文里指向源仓库的链接改写为镜像仓库，点击即下载镜像附件
+              NOTES_BODY=${NOTES_BODY//github.com\/$SRC_REPO/github.com\/$DST_REPO}
+            fi
             printf '%s' "${NOTES_BODY:-Mirrored release $TAG}" > release_notes.md
 
             local SPLIT_NOTES=""
@@ -690,9 +704,9 @@ jobs:
             REM_SEC=$(( RESCUE_TIME_LIMIT - $(now_elapsed) ))
             if [ "$REM_SEC" -ge 60 ]; then
               if [ ${#ASSETS[@]} -gt 0 ]; then
-                timeout "$REM_SEC" gh release create "$TAG" "${ASSETS[@]}" --repo "$DST_REPO" --title "$TAG" --notes-file release_notes.md $EXTRA_FLAGS >/dev/null 2>&1 && CREATE_OK=1
+                timeout "$REM_SEC" gh release create "$TAG" "${ASSETS[@]}" --repo "$DST_REPO" --title "$REL_TITLE" --notes-file release_notes.md $EXTRA_FLAGS >/dev/null 2>&1 && CREATE_OK=1
               else
-                timeout 300 gh release create "$TAG" --repo "$DST_REPO" --title "$TAG" --notes-file release_notes.md $EXTRA_FLAGS >/dev/null 2>&1 && CREATE_OK=1
+                timeout 300 gh release create "$TAG" --repo "$DST_REPO" --title "$REL_TITLE" --notes-file release_notes.md $EXTRA_FLAGS >/dev/null 2>&1 && CREATE_OK=1
               fi
             fi
 
