@@ -1294,8 +1294,8 @@
         "sync_time": "2026-11-26 03:24:33 UTC"
       },
       "main": {
-        "digest": "sha256:3bb66ca30f114104de978b856479f109423f211a78e1cb23e75e5931a3706364",
-        "sync_time": "2026-11-28 07:00:20 UTC"
+        "digest": "sha256:8ab2d14527a7a53a535ca7594895d59222346df17f0b2d6f64cf85baa0449576",
+        "sync_time": "2026-11-28 23:34:59 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:1b511035c17386b9175a9a2423cc0b720c180b07a830dcc81b45a836d1de81b0",
@@ -1468,6 +1468,10 @@
       "bf5d9086fd83bd26f2952f22980ee0777e62c8a3": {
         "digest": "sha256:bfc05e00173f9b586c1547d47a20040a2990e9dabf493dc93536a07ac10f7e20",
         "sync_time": "2026-11-28 07:00:08 UTC"
+      },
+      "0fe00f2c6a48572375cec07160701baff52a1ab4": {
+        "digest": "sha256:8ab2d14527a7a53a535ca7594895d59222346df17f0b2d6f64cf85baa0449576",
+        "sync_time": "2026-11-28 23:34:43 UTC"
       }
     }
   },
