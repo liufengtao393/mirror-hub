@@ -1538,6 +1538,18 @@
       "d04022830541113b021684175d4c02e27914cbb4": {
         "digest": "sha256:10a2f38b5db33090275bbe795e5ec4437c1f0b7357d4d2765a9cd5c0597b4a8f",
         "sync_time": "2026-11-29 15:12:59 UTC"
+      },
+      "66dd2fc0ef989a640e35b5f3fd9302b012680694": {
+        "digest": "sha256:4f7b079a3ba94e7790cf7f108029f4c93a43e48af3d72f43a0a8444aeefbfa15",
+        "sync_time": "2026-11-29 23:55:43 UTC"
+      },
+      "build-appdeploy-converged-v1": {
+        "digest": "sha256:4f7b079a3ba94e7790cf7f108029f4c93a43e48af3d72f43a0a8444aeefbfa15",
+        "sync_time": "2026-11-29 23:55:47 UTC"
+      },
+      "cf682c32f12f5c140ca0fff9e22a7a0e2c37d027": {
+        "digest": "sha256:1fb3f10650c8feaa204a7fe4b7fc13de417f8bd9887615bba5f1c8ae72d522df",
+        "sync_time": "2026-11-29 23:55:56 UTC"
       }
     }
   },
