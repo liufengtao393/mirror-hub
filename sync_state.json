@@ -21188,2946 +21188,6 @@
     "synced_releases": [],
     "failed_releases": [
       {
-        "tag": "v1.108.20",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.113.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.108.19",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.109.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.18",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.112.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.111.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.110.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.110.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.109.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.17",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.16",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.112.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.108.15",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.111.0-rc.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.110.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.109.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.14",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.13",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.12",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.112.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.111.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.110.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.109.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.12",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.11",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.111.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.110.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.11",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.10",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.111.0-dev.4",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.111.0-dev.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.110.0-rc.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.108.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.107.0-rc.4",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.111.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.108.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.10",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.111.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.110.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.109.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.110.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.109.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.11",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.110.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.110.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.108.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.108.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.107.0-rc.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.108.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.109.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.109.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.109.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.108.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.106.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.105.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.105.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.10",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.105.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.105.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.105.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.105.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.107.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.107.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.106.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.107.0-dev.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.107.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.106.0-rc.4",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.107.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.106.0-rc.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.106.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.105.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.105.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.0-dev.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.106.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.105.0-rc.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.104.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.102.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.101.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.106.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.105.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.104.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.102.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.101.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.100.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.105.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.104.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.105.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.103.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.101.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.105.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.104.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.103.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.102.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.101.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.100.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.103.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.100.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.99.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.98.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.104.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.102.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.101.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.101.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.100.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.99.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.102.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.103.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.103.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.102.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.102.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.101.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.102.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.100.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.102.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.101.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.101.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.100.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.101.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.101.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.99.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.99.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.97.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.100.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.99.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.100.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.100.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.99.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.98.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.99.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.99.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.98.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.97.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.98.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.96.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.95.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.91.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.97.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.96.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.94.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.94.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.93.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.92.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.90.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.89.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.88.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.97.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.97.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.96.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.95.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.96.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.95.0-rc.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.95.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.96.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.94.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.95.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.94.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.93.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.95.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.95.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.94.0-rc.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.94.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.93.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.92.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.91.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.90.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.94.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.94.0-dev.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.94.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.93.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.90.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.94.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.93.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.92.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.91.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.91.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.90.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.93.0-dev.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.93.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.93.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.92.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.91.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.92.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.91.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.92.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.90.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.89.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.90.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.92.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.90.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.89.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.91.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.90.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.91.0-dev.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.89.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.88.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.87.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.86.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.85.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.10",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.91.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.90.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.89.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.88.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.87.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.89.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.88.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.89.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.88.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.87.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.86.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.85.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.87.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.86.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.85.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.89.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.89.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.88.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.89.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.88.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.88.0-rc.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.88.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.87.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.86.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.86.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.85.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.85.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.88.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.87.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.88.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.87.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.86.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.85.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.86.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.87.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.85.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.87.0-dev.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.86.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.86.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.85.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.85.0-rc.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.84.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.14-stable.patch.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.14-stable.patch.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.10-stable.patch.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.84.0-rc.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.83.14-stable.patch.1",
-        "pre": "false"
-      },
-      {
-        "tag": "1.84.0-dev.2",
-        "pre": "false"
-      },
-      {
-        "tag": "1.84.0-dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.14.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.14-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.13-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.12-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.11-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.10-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.7-stable.patch.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.10-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.7-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.9-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.8-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.7.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.6-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3.dev.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3-stable.patch.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.5-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.3.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.3-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3.dev.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3.dev.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3-stable.patch.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.6.rc.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.83.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.6.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.6.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3-stable.patch.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3-stable.patch.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.6.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3.dev.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.6.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.6.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.6-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.5.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14.dev.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3.dev.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14.dev.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.5-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3.dev.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3.dev.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.4-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.dev.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.3-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.2-nightly.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.2-focus-export-2.dev",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.2-dynamoai.dev",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.2-silent.dev",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.patch5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1-nightly.1-re",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.dev6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.dev5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.dev4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.dev3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1-nightly.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1-nightly.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1-focus-dev",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1-silent-dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1-dev",
-        "pre": "false"
-      },
-      {
-        "tag": "1.82.1-dev-2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.patch4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.rc.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.dev",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.patch3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14-stable.gpt-5.4-patch7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14-stable.gpt-5.4-patch6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.1-azure-dev",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14-stable.gpt-5.4_patch2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14-stable.gpt-5.4-patch5",
-        "pre": "false"
-      },
-      {
-        "tag": "1.82.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.patch2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0.patch1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14.gemini-batches",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14-stable.gpt-5.4_patch",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14-redirect-alpha",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.12-stable_gpt-5.3.patch1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.6.rc.9",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm-trace-dev-v1.81.16",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.82.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.12-stable.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.6.rc.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_presidio-dev-v1.81.16",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.16.custm-auth.dev",
-        "pre": "false"
-      },
-      {
-        "tag": "1.81.16-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.15-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.12-stable_gpt-5.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.12-stable.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.6.rc.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.6.rc.4",
-        "pre": "false"
-      },
-      {
-        "tag": "litellmv1.81.15.presidio.dev",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_presidio-dev-v1.81.15",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm-v1.81.14.pre-call-hook-fix.dev",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm-pres-dev-v1.81.15",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm-precall-dev-v1.81.14",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm-CVE-v1.81.15",
-        "pre": "false"
-      },
-      {
-        "tag": "RCE-v1.81.15",
-        "pre": "false"
-      },
-      {
-        "tag": "CVEv1.81.5",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_idx-db-dev-v1.81.14",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.14-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.12-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.9-stable.patch.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.9-stable.gemini.3.1-pro.sonnet-4.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.9-stable.gemini.3.1-pro-patch",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_langfuse-dev-v1.81.13",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.13.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.9-stable.gemini.3.1-pro",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3.oauth.dev",
-        "pre": "false"
-      },
-      {
-        "tag": "1.81.3-stable.dev.oauth",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_pro-mgmnt-dev-v1.81.13",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.15-stable.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.11.gemini-metadata.dev",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_1.81.13-dev",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.13-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.13",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3-stable.sonnet-4-6",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_sso-dev-v1.81.13",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.12.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.12-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.10.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_dev-test-v0.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.11-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0-patch4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.10-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3-stable.opus-4-6",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_stable_build-test-v0.1",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_dev-test-v0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.9.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.9-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.9-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0-stable.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0-patch3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.8-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.6.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.0-stable.opus-4-6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.7.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "1.81.3.rc.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.7-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.6-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0-patch2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.5-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3.rc.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0-patch",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3.rc.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3.rc.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3.rc",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.3-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0.rc.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0.rc.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.81.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.17-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "1.80.15-stable.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.16.dev6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.11-stable.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.16-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.15.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.15.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.15-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.15.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.15-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.13-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.12-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.8-stable.1-patch01",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.11.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.11-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.11-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.10.rc.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.10.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.10.rc.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.10.rc.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.8-stable.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.10.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.10.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.10-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.9.dev6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.9.dev5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.8-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.9.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.9-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.8.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.8.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.8-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.5-stable.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.7.dev.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.7.dev.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.7.dev.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.7.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.5-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.7-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.6-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.5.dev32",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.5.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.5.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.0-stable.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.5.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.5.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.5-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.5-stable-patch-1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.5.dev3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.0.dev6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.0.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.3-stable.gemini3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.3-stable-patch-2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.3-stable-patch-1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.0.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.0.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.0.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.80.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.3.dev7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1-stable-patch-1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.3.dev5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.3.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.3-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.3.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.3-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1.dev6",
-        "pre": "false"
-      },
-      {
-        "tag": "1.78.5-stable-patch-1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1.dev5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1.dev3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.0-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.5.rc.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.1.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.0.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.79.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.7-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.6-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.5.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.5-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.5-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.4.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.4-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.0-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.3-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.0.rc.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.0.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.0.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.0.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.78.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev16",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.gemma2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev15",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev14",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev13",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev12",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev-gemma",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev9",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev11",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev10",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.1.rc.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.7-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.5-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.1.rc.1-v2",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.77.5.rc.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.5.rc.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.5.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.6.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.5.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.5-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.4-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.3.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.3-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.3-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.3.dynamic_rates",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.2.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.2-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.2.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.1.dev6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.1.dev5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.2.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.1.rc.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.1.dev.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.1.dev.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.77.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.3.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.3.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.3-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.1.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.1-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.1.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.0.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.0.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "1.76.0.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "1.76.0.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.76.0-stable-draft",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.75.9-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.9.dev3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.8-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.5-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.8-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.7-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.6-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_v1.75.5-dev_memory_fix_2",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_v1.73.0-dev_memory_fix_2",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_v1.73.0-dev_memory_fix_1",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_v1.73.0-dev_memory_fix",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.5.dev3",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_v1.75.5-dev_memory_fix_1",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_v1.75.5-dev_memory_fix",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.5.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.5-stable.rc-draft",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.75.4-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.3-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.15-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.0.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.75.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.15.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.9-stable.patch.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.15-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "1.74.15.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.14.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.14-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.12-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.9.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.9-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "litellm_v1.65.4-dev_fix",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.9.rc-draft",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.74.7-stable.patch.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.7-stable.patch.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.7-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.8-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3-stable.patch.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.2-stable.debug",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3-stable.patch.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3-stable.patch.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3-stable.patch.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.7.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.7-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.6-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.5.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.4-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3.rc.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.3-stable-draft",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.74.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.0-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.0.rc.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.6-stable.patch.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.65.4.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.0.rc",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.74.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.7-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.6.rc.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.6-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.7.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.0.debug_mem",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.6.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.6-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.6.rc-draft",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.73.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.0-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.2.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.0.rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.73.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.9-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.7-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.6-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.6.post1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.6.devSCIM",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.6.SCIM2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.6.rc",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.6.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.6-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "1.72.6.rc-draft",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.72.2.devMCP",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.5.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.4-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.2-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.3-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.2.rc",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.0-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.2.dev_image",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.1.dev8",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.1.dev5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.0.dev8",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.0.dev6",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.1.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.0.rc1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.0.dev3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.0.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.0.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.0.rc",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.72.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.3-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.3-rc",
-        "pre": "true"
-      },
-      {
-        "tag": "v1.71.2.dev5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.2.dev4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.2.dev3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.1-stable.patch1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.2.dev2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.2.dev1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.2-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.1-stable",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.1-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.71.0-nightly",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.70.2.dev6",
-        "pre": "false"
-      },
-      {
         "tag": "v1.70.4-nightly",
         "pre": "false"
       },
@@ -27597,6 +24657,2962 @@
       },
       {
         "tag": "v0.1.387",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.113.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.112.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.111.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.21",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.20",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.113.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.108.19",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.109.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.18",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.112.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.111.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.110.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.110.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.109.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.17",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.16",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.112.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.108.15",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.111.0-rc.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.110.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.109.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.14",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.13",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.12",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.112.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.111.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.110.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.109.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.12",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.11",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.111.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.110.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.11",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.10",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.111.0-dev.4",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.111.0-dev.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.110.0-rc.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.108.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.107.0-rc.4",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.111.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.108.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.10",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.111.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.110.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.109.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.110.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.109.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.11",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.110.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.110.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.108.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.108.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.107.0-rc.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.108.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.109.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.109.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.109.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.108.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.106.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.105.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.105.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.10",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.105.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.105.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.105.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.105.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.107.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.107.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.106.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.107.0-dev.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.107.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.106.0-rc.4",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.107.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.106.0-rc.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.106.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.105.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.105.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.0-dev.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.106.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.105.0-rc.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.104.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.102.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.101.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.106.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.105.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.104.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.102.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.101.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.100.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.105.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.104.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.105.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.103.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.101.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.105.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.104.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.103.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.102.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.101.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.100.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.103.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.100.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.99.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.98.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.104.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.102.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.101.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.101.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.100.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.99.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.102.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.103.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.103.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.102.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.102.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.101.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.102.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.100.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.102.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.101.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.101.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.100.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.101.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.101.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.99.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.99.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.97.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.100.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.99.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.100.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.100.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.99.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.98.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.99.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.99.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.98.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.97.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.98.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.96.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.95.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.91.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.97.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.96.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.94.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.94.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.93.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.92.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.90.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.89.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.88.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.97.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.97.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.96.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.95.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.96.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.95.0-rc.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.95.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.96.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.94.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.95.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.94.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.93.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.95.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.95.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.94.0-rc.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.94.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.93.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.92.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.91.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.90.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.94.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.94.0-dev.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.94.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.93.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.90.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.94.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.93.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.92.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.91.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.91.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.90.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.93.0-dev.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.93.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.93.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.92.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.91.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.92.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.91.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.92.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.90.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.89.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.90.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.92.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.90.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.89.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.91.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.90.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.91.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.89.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.88.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.87.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.86.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.85.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.10",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.91.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.90.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.89.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.88.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.87.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.89.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.88.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.89.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.88.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.87.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.86.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.85.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.87.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.86.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.85.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.89.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.89.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.88.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.89.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.88.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.88.0-rc.3",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.88.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.87.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.86.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.86.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.85.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.85.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.88.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.87.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.88.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.87.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.86.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.85.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.86.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.87.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.85.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.87.0-dev.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.86.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.86.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.85.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.85.0-rc.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.84.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.14-stable.patch.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.14-stable.patch.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.10-stable.patch.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.84.0-rc.1",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.83.14-stable.patch.1",
+        "pre": "false"
+      },
+      {
+        "tag": "1.84.0-dev.2",
+        "pre": "false"
+      },
+      {
+        "tag": "1.84.0-dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.14.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.14-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.13-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.12-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.11-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.10-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.7-stable.patch.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.10-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.7-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.9-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.8-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.7.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.6-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3.dev.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3-stable.patch.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.5-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.3.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.3-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3.dev.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3.dev.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3-stable.patch.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.6.rc.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.83.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.6.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.6.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3-stable.patch.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3-stable.patch.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.6.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3.dev.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.6.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.6.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.6-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.5.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14.dev.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3.dev.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14.dev.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.5-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3.dev.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3.dev.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.4-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.dev.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.3-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.2-nightly.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.2-focus-export-2.dev",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.2-dynamoai.dev",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.2-silent.dev",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.patch5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1-nightly.1-re",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.dev6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.dev5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.dev4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.dev3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1-nightly.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1-nightly.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1-focus-dev",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1-silent-dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1-dev",
+        "pre": "false"
+      },
+      {
+        "tag": "1.82.1-dev-2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.patch4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.rc.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.dev",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.patch3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14-stable.gpt-5.4-patch7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14-stable.gpt-5.4-patch6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.1-azure-dev",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14-stable.gpt-5.4_patch2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14-stable.gpt-5.4-patch5",
+        "pre": "false"
+      },
+      {
+        "tag": "1.82.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.patch2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0.patch1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14.gemini-batches",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14-stable.gpt-5.4_patch",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14-redirect-alpha",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.12-stable_gpt-5.3.patch1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.6.rc.9",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm-trace-dev-v1.81.16",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.82.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.12-stable.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.6.rc.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_presidio-dev-v1.81.16",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.16.custm-auth.dev",
+        "pre": "false"
+      },
+      {
+        "tag": "1.81.16-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.15-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.12-stable_gpt-5.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.12-stable.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.6.rc.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.6.rc.4",
+        "pre": "false"
+      },
+      {
+        "tag": "litellmv1.81.15.presidio.dev",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_presidio-dev-v1.81.15",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm-v1.81.14.pre-call-hook-fix.dev",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm-pres-dev-v1.81.15",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm-precall-dev-v1.81.14",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm-CVE-v1.81.15",
+        "pre": "false"
+      },
+      {
+        "tag": "RCE-v1.81.15",
+        "pre": "false"
+      },
+      {
+        "tag": "CVEv1.81.5",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_idx-db-dev-v1.81.14",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.14-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.12-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.9-stable.patch.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.9-stable.gemini.3.1-pro.sonnet-4.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.9-stable.gemini.3.1-pro-patch",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_langfuse-dev-v1.81.13",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.13.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.9-stable.gemini.3.1-pro",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3.oauth.dev",
+        "pre": "false"
+      },
+      {
+        "tag": "1.81.3-stable.dev.oauth",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_pro-mgmnt-dev-v1.81.13",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.15-stable.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.11.gemini-metadata.dev",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_1.81.13-dev",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.13-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.13",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3-stable.sonnet-4-6",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_sso-dev-v1.81.13",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.12.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.12-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.10.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_dev-test-v0.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.11-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0-patch4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.10-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3-stable.opus-4-6",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_stable_build-test-v0.1",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_dev-test-v0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.9.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.9-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.9-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0-stable.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0-patch3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.8-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.6.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.0-stable.opus-4-6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.7.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "1.81.3.rc.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.7-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.6-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0-patch2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.5-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3.rc.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0-patch",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3.rc.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3.rc.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3.rc",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.3-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0.rc.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0.rc.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.81.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.17-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "1.80.15-stable.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.16.dev6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.11-stable.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.16-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.15.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.15.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.15-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.15.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.15-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.13-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.12-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.8-stable.1-patch01",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.11.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.11-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.11-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.10.rc.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.10.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.10.rc.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.10.rc.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.8-stable.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.10.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.10.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.10-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.9.dev6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.9.dev5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.8-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.9.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.9-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.8.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.8.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.8-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.5-stable.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.7.dev.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.7.dev.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.7.dev.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.7.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.5-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.7-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.6-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.5.dev32",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.5.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.5.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.0-stable.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.5.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.5.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.5-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.5-stable-patch-1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.5.dev3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.0.dev6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.0.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.3-stable.gemini3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.3-stable-patch-2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.3-stable-patch-1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.0.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.0.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.0.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.80.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.3.dev7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1-stable-patch-1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.3.dev5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.3.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.3-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.3.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.3-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1.dev6",
+        "pre": "false"
+      },
+      {
+        "tag": "1.78.5-stable-patch-1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1.dev5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1.dev3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.0-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.5.rc.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.1.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.0.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.79.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.7-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.6-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.5.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.5-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.5-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.4.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.4-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.0-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.3-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.0.rc.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.0.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.0.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.0.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.78.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev16",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.gemma2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev15",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev14",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev13",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev12",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev-gemma",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev9",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev11",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev10",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.1.rc.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.7-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.5-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.1.rc.1-v2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.77.5.rc.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.5.rc.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.5.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.6.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.5.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.5-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.4-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.3.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.3-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.3-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.3.dynamic_rates",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.2.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.2-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.2.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.1.dev6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.1.dev5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.2.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.1.rc.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.1.dev.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.1.dev.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.77.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.3.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.3.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.3-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.1.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.1-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.1.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.0.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.0.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "1.76.0.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "1.76.0.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.76.0-stable-draft",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.75.9-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.9.dev3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.8-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.5-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.8-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.7-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.6-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_v1.75.5-dev_memory_fix_2",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_v1.73.0-dev_memory_fix_2",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_v1.73.0-dev_memory_fix_1",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_v1.73.0-dev_memory_fix",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.5.dev3",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_v1.75.5-dev_memory_fix_1",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_v1.75.5-dev_memory_fix",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.5.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.5-stable.rc-draft",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.75.4-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.3-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.15-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.0.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.75.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.15.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.9-stable.patch.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.15-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "1.74.15.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.14.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.14-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.12-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.9.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.9-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "litellm_v1.65.4-dev_fix",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.9.rc-draft",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.74.7-stable.patch.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.7-stable.patch.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.7-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.8-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3-stable.patch.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.2-stable.debug",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3-stable.patch.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3-stable.patch.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3-stable.patch.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.7.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.7-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.6-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.5.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.4-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3.rc.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.3-stable-draft",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.74.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.0-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.0.rc.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.6-stable.patch.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.65.4.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.0.rc",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.74.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.7-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.6.rc.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.6-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.7.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.0.debug_mem",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.6.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.6-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.6.rc-draft",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.73.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.0-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.2.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.0.rc.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.73.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.9-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.7-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.6-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.6.post1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.6.devSCIM",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.6.SCIM2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.6.rc",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.6.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.6-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "1.72.6.rc-draft",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.72.2.devMCP",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.5.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.4-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.2-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.3-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.2.rc",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.0-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.2.dev_image",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.1.dev8",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.1.dev5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.0.dev8",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.0.dev6",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.1.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.0.rc1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.0.dev3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.0.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.0.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.0.rc",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.72.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.3-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.3-rc",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.71.2.dev5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.2.dev4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.2.dev3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.1-stable.patch1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.2.dev2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.2.dev1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.2-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.1-stable",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.1-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.71.0-nightly",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.70.2.dev6",
         "pre": "false"
       }
     ],
