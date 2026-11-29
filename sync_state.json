@@ -5810,6 +5810,30 @@
       "17.12-trixie": {
         "digest": "sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9",
         "sync_time": "2026-11-27 03:10:30 UTC"
+      },
+      "15-alpine": {
+        "digest": "sha256:71280c83ff4f237f613c69f706729310e1ab65f70f6c06824bc53ba6b7480875",
+        "sync_time": "2026-11-29 02:51:40 UTC"
+      },
+      "15-alpine3.23": {
+        "digest": "sha256:67db53c6943aa5e9f23d928285af2d37774b72574f667b3bea49318b54755251",
+        "sync_time": "2026-11-29 02:52:32 UTC"
+      },
+      "15-alpine3.24": {
+        "digest": "sha256:71280c83ff4f237f613c69f706729310e1ab65f70f6c06824bc53ba6b7480875",
+        "sync_time": "2026-11-29 02:52:39 UTC"
+      },
+      "15.20-alpine": {
+        "digest": "sha256:71280c83ff4f237f613c69f706729310e1ab65f70f6c06824bc53ba6b7480875",
+        "sync_time": "2026-11-29 02:52:47 UTC"
+      },
+      "15.20-alpine3.23": {
+        "digest": "sha256:67db53c6943aa5e9f23d928285af2d37774b72574f667b3bea49318b54755251",
+        "sync_time": "2026-11-29 02:52:54 UTC"
+      },
+      "15.20-alpine3.24": {
+        "digest": "sha256:71280c83ff4f237f613c69f706729310e1ab65f70f6c06824bc53ba6b7480875",
+        "sync_time": "2026-11-29 02:53:02 UTC"
       }
     }
   },
