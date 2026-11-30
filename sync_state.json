@@ -5798,7 +5798,12 @@
       "v0.6.2",
       "v0.6.3"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "v0.6.4",
+        "pre": "false"
+      }
+    ],
     "last_sync_time": "2026-11-29 19:50:12 UTC",
     "history_completed": true
   },
