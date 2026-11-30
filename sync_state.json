@@ -27513,6 +27513,14 @@
     ],
     "failed_releases": [
       {
+        "tag": "v2.2.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v2.2.7",
+        "pre": "false"
+      },
+      {
         "tag": "v2.2.6",
         "pre": "false"
       },
@@ -27803,8 +27811,8 @@
     ],
     "synced_images": {
       "latest": {
-        "digest": "sha256:3e7de95ac088a0c86a78b9dd236e9cd1e970163f25a6c092ab4589c993073b87",
-        "sync_time": "2026-11-29 18:00:23 UTC"
+        "digest": "sha256:746633a425ebeaefdf748163e1affa9e1bbdefae6252c383077c8bada665e7d1",
+        "sync_time": "2026-11-30 21:34:37 UTC"
       }
     }
   },
