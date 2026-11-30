@@ -9037,8 +9037,12 @@
         "sync_time": "2026-11-26 16:16:01 UTC"
       },
       "latest": {
-        "digest": "sha256:fc6a4590e9d3ee8e9197e6ce44df78380fbcd6de91fe29e4e909988e86f687ee",
-        "sync_time": "2026-11-26 16:16:06 UTC"
+        "digest": "sha256:afd3d768b83e38d3192ea455014a8c26cf2314fb7d2faf2f160abdbd8a1de898",
+        "sync_time": "2026-11-30 20:07:04 UTC"
+      },
+      "1.22.261": {
+        "digest": "sha256:afd3d768b83e38d3192ea455014a8c26cf2314fb7d2faf2f160abdbd8a1de898",
+        "sync_time": "2026-11-30 20:07:01 UTC"
       }
     }
   },
