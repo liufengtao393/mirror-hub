@@ -17897,6 +17897,21 @@
     "last_repo_push": "2026-11-27T04:52:39Z",
     "baseline_time": "2026-11-27T04:56:25Z",
     "synced_releases": [
+      "v0.23.1",
+      "v0.24.0",
+      "v0.25.0",
+      "v0.26.0",
+      "v0.26.1",
+      "v0.27.0",
+      "v0.28.0",
+      "v0.29.0",
+      "v0.30.0",
+      "v0.30.1",
+      "v0.31.0",
+      "v0.32.0",
+      "v0.33.0",
+      "v0.34.0",
+      "v0.34.1",
       "v0.35.0",
       "v0.35.1",
       "v0.36.0",
@@ -17959,18 +17974,19 @@
       "v0.63.2",
       "v0.64.0",
       "v0.64.1",
-      "v0.64.2"
+      "v0.64.2",
+      "v0.65.0"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-11-27 19:22:51 UTC",
+    "last_sync_time": "2026-12-01 13:01:44 UTC",
     "synced_images": {
       "develop": {
-        "digest": "sha256:b01e83a0cc5fde9f83a31f148974e192af8a84176404b0a5d43759a49de13654",
-        "sync_time": "2026-11-27 19:23:10 UTC"
+        "digest": "sha256:74c1e314a0bc06cdddc4960c297ade8ef3063530b85c9ba37c3600b0d25ff55e",
+        "sync_time": "2026-12-01 13:02:06 UTC"
       },
       "latest": {
-        "digest": "sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
-        "sync_time": "2026-11-27 04:59:31 UTC"
+        "digest": "sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4",
+        "sync_time": "2026-12-01 13:02:09 UTC"
       },
       "pr-6545": {
         "digest": "sha256:47ddd127723df5a8144877096abe0696be716ac5a7bd3e3a6e108357bbf078fb",
@@ -18009,8 +18025,8 @@
         "sync_time": "2026-11-27 19:24:08 UTC"
       },
       "pr-6222": {
-        "digest": "sha256:e973bf097c368aec7a24f7ca3f01ee876a8850152697f3ba4e5a5477f066d653",
-        "sync_time": "2026-11-27 19:23:28 UTC"
+        "digest": "sha256:060301878594c55a36562f8538197cbef83355aa5417bbc71776d3f221b201f0",
+        "sync_time": "2026-12-01 13:02:28 UTC"
       },
       "pr-6473": {
         "digest": "sha256:470315b073251b176a9c3c0d06574e84200fbe594a71c6b3f06e4cf6028fcac1",
@@ -18023,6 +18039,34 @@
       "pr-6566": {
         "digest": "sha256:bac213289e35ed6f1bc8ebbaff442874ea74eb25854c383b66494538c7c11f8d",
         "sync_time": "2026-11-27 19:24:47 UTC"
+      },
+      "0.65.0": {
+        "digest": "sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4",
+        "sync_time": "2026-12-01 13:01:48 UTC"
+      },
+      "pr-6570": {
+        "digest": "sha256:d84ed2ef6d8590861ea284f9ed07e0d046cd45e6cdffba877303aed9619d1229",
+        "sync_time": "2026-12-01 13:02:47 UTC"
+      },
+      "pr-6583": {
+        "digest": "sha256:60200a704db71a5192c4fdc923197da47ff349631a9fd80c49cb64a471551c9e",
+        "sync_time": "2026-12-01 13:03:05 UTC"
+      },
+      "pr-6584": {
+        "digest": "sha256:2b64541bfd26a8e0cfd91aef5e132f023d56f9a6fe570ca7a2c3b125550a1b03",
+        "sync_time": "2026-12-01 13:03:23 UTC"
+      },
+      "pr-6589": {
+        "digest": "sha256:a5fd4ed460f6e82a0052174500e8d04f00a61a24330e9b74b74472904bb4e21e",
+        "sync_time": "2026-12-01 13:03:41 UTC"
+      },
+      "pr-6595": {
+        "digest": "sha256:8d4787cbca7a15275addd71d7b52f9acd54d0fe71a198f9ec51eb7daabb72dce",
+        "sync_time": "2026-12-01 13:03:59 UTC"
+      },
+      "pr-6601": {
+        "digest": "sha256:dee7aedf8c4b1e4c8fb5815666fdcb14736cc4ea90f44520ae16af158f08c669",
+        "sync_time": "2026-12-01 13:04:18 UTC"
       }
     }
   },
