@@ -14296,6 +14296,21 @@
     "last_repo_push": "2026-11-27T01:52:45Z",
     "baseline_time": "2026-11-26T17:01:35Z",
     "synced_releases": [
+      "v0.48.0",
+      "v0.48.1",
+      "v0.49.0",
+      "v0.50.0",
+      "v0.51.0",
+      "v0.52.0",
+      "v0.53.0",
+      "v0.54.0",
+      "v0.55.0",
+      "v0.56.0",
+      "v0.57.0",
+      "v0.58.0",
+      "v0.58.2",
+      "v0.59.0",
+      "v0.60.0",
       "v0.60.1",
       "v0.60.3",
       "v0.61.0",
@@ -14382,66 +14397,6 @@
       "v1.9.2"
     ],
     "failed_releases": [
-      {
-        "tag": "v0.60.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.59.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.58.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.58.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.57.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.56.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.55.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.54.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.53.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.52.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.51.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.50.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.49.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.48.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.48.0",
-        "pre": "false"
-      },
       {
         "tag": "v0.47.1",
         "pre": "false"
@@ -14731,15 +14686,15 @@
         "pre": "false"
       }
     ],
-    "last_sync_time": "2026-11-27 18:22:05 UTC",
+    "last_sync_time": "2026-12-01 11:50:58 UTC",
     "synced_images": {
       "latest": {
         "digest": "sha256:4583bb244dbb4464d8a632c75044d3b2f9fe44382b6a4b84d97995f473b823e4",
         "sync_time": "2026-11-26 17:03:45 UTC"
       },
       "nightly": {
-        "digest": "sha256:8758a6b0d1a1162b7165b3fbb42135996f55074062150faab7d5e3d3dfaa108d",
-        "sync_time": "2026-11-28 05:27:39 UTC"
+        "digest": "sha256:a5d13ee86961bef9e9cd15af5c518a50ffff69ddd8d861846ae97c255fb00317",
+        "sync_time": "2026-12-01 11:51:11 UTC"
       },
       "nightly-20261122": {
         "digest": "sha256:49cea0f9bd2c61951d3cb58e8da9a4a5347db4f61ffb2fbc36099ebf0d74a2be",
@@ -14792,6 +14747,30 @@
       "nightly-754672e": {
         "digest": "sha256:8758a6b0d1a1162b7165b3fbb42135996f55074062150faab7d5e3d3dfaa108d",
         "sync_time": "2026-11-28 05:27:53 UTC"
+      },
+      "nightly-1424230": {
+        "digest": "sha256:a5d13ee86961bef9e9cd15af5c518a50ffff69ddd8d861846ae97c255fb00317",
+        "sync_time": "2026-12-01 11:51:14 UTC"
+      },
+      "nightly-20261129": {
+        "digest": "sha256:f7e1d40ea2afc5bae656807e0c4edb38ef4798ff192fa0678be35dd161c3f6b3",
+        "sync_time": "2026-12-01 11:51:27 UTC"
+      },
+      "nightly-20261130": {
+        "digest": "sha256:a10add0467f6bab9e126812edd65d5e5c307c5b0a0fbef0e0cedd9aed6c568a9",
+        "sync_time": "2026-12-01 11:51:40 UTC"
+      },
+      "nightly-20261201": {
+        "digest": "sha256:a5d13ee86961bef9e9cd15af5c518a50ffff69ddd8d861846ae97c255fb00317",
+        "sync_time": "2026-12-01 11:51:42 UTC"
+      },
+      "nightly-bcf47cf": {
+        "digest": "sha256:a10add0467f6bab9e126812edd65d5e5c307c5b0a0fbef0e0cedd9aed6c568a9",
+        "sync_time": "2026-12-01 11:51:45 UTC"
+      },
+      "nightly-d3aab08": {
+        "digest": "sha256:f7e1d40ea2afc5bae656807e0c4edb38ef4798ff192fa0678be35dd161c3f6b3",
+        "sync_time": "2026-12-01 11:51:48 UTC"
       }
     }
   },
