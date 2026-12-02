@@ -4339,6 +4339,21 @@
     "last_repo_push": "2026-11-26T19:04:59Z",
     "baseline_time": "2026-11-26T13:17:18Z",
     "synced_releases": [
+      "v2.2.3",
+      "v2.2.4",
+      "v2.2.5",
+      "v2.3.0",
+      "v2.3.1",
+      "v2.3.2",
+      "v2.3.3",
+      "v2.3.4",
+      "v2.3.5",
+      "v2.3.6",
+      "v2.3.7",
+      "v2.3.8",
+      "v2.3.9",
+      "v2.4.0",
+      "v2.4.1",
       "v2.4.2",
       "v2.4.3",
       "v2.4.3.1",
@@ -4536,7 +4551,7 @@
       "v4.9.7"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-01 08:51:20 UTC",
+    "last_sync_time": "2026-12-02 15:35:57 UTC",
     "synced_images": {
       "latest": {
         "digest": "sha256:e15ffbbb182041c09a4086c423387dbd661ee83fce7f76afeabfd8c4aafc6c60",
