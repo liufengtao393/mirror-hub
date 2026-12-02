@@ -3608,6 +3608,7 @@
     "baseline_time": "2026-11-26T03:40:55Z",
     "synced_releases": [
       "4.8.9-alpha",
+      "v4.0",
       "v4.10.0",
       "v4.10.0-alpha",
       "v4.10.0-fix",
@@ -3716,6 +3717,11 @@
       "v4.17.4",
       "v4.17.5",
       "v4.17.6",
+      "v4.2",
+      "v4.2.1",
+      "v4.2.2",
+      "v4.3",
+      "v4.4",
       "v4.4.2",
       "v4.4.4",
       "v4.4.5",
@@ -3885,7 +3891,7 @@
       "v4.9.9-alpha"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-01 08:48:07 UTC",
+    "last_sync_time": "2026-12-02 15:31:35 UTC",
     "synced_images": {
       "latest": {
         "digest": "sha256:9a69de5ca23163c26a1896a4e131f7cdbfca47f6e55bad90accdf17c0ea26423",
@@ -3971,7 +3977,8 @@
         "digest": "sha256:c9e73490f59fe0756a25d23dada7d14413e3e53ac1a752e2b2c0b1ea275598a4",
         "sync_time": "2026-11-27 08:13:25 UTC"
       }
-    }
+    },
+    "history_completed": true
   },
   "chatgpt-next-web": {
     "gh_src": "Yidadaa/ChatGPT-Next-Web",
