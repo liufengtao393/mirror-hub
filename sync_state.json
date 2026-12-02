@@ -758,7 +758,7 @@
   "teable-deployment": {
     "gh_src": "teableio/teable-deployment",
     "docker_src": "none",
-    "last_repo_push": "2026-12-01T02:44:48Z",
+    "last_repo_push": "2026-12-02T03:57:22Z",
     "baseline_time": "2026-11-26T03:13:46Z",
     "synced_releases": [
       "v2026.10.0",
