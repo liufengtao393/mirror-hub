@@ -3799,6 +3799,7 @@
       "v4.17.4",
       "v4.17.5",
       "v4.17.6",
+      "v4.17.7",
       "v4.2",
       "v4.2.1",
       "v4.2.2",
@@ -3973,11 +3974,11 @@
       "v4.9.9-alpha"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-02 15:31:35 UTC",
+    "last_sync_time": "2026-12-04 14:58:58 UTC",
     "synced_images": {
       "latest": {
-        "digest": "sha256:9a69de5ca23163c26a1896a4e131f7cdbfca47f6e55bad90accdf17c0ea26423",
-        "sync_time": "2026-11-26 16:45:40 UTC"
+        "digest": "sha256:03727a287d55a75a3f3e40ae367b1f05a43b20b8a18417ee47376186a902f883",
+        "sync_time": "2026-12-04 14:59:07 UTC"
       },
       "v4.16.0": {
         "digest": "sha256:df5ab9dc2324931b8223185a0b29ccb052f7181984c586e1139fe653d72cad23",
