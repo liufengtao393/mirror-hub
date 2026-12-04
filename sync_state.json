@@ -5931,10 +5931,11 @@
       "v0.6.2",
       "v0.6.3",
       "v0.6.4",
-      "v0.6.5"
+      "v0.6.5",
+      "v0.7.0"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-03 23:29:41 UTC",
+    "last_sync_time": "2026-12-04 18:51:08 UTC",
     "history_completed": true
   },
   "cherry-studio-website": {
