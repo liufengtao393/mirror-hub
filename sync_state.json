@@ -1655,8 +1655,8 @@
         "sync_time": "2026-11-26 03:24:33 UTC"
       },
       "main": {
-        "digest": "sha256:df9d962908ab45da32156d3e379221a9fc864932657b0ecc1887e0f0ee809461",
-        "sync_time": "2026-12-05 00:46:37 UTC"
+        "digest": "sha256:efd8440801b069766ea4c8f7c5bd7d094d319a3a0402368bcfb7100e672a4f9a",
+        "sync_time": "2026-12-05 15:26:18 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:1b511035c17386b9175a9a2423cc0b720c180b07a830dcc81b45a836d1de81b0",
@@ -2017,6 +2017,22 @@
       "552817f54cfae1fff62b582b6605ae96f0a465dc": {
         "digest": "sha256:df9d962908ab45da32156d3e379221a9fc864932657b0ecc1887e0f0ee809461",
         "sync_time": "2026-12-05 00:46:28 UTC"
+      },
+      "390ed8a2ae89ce5fc865f717bc25e235b0e2bc27": {
+        "digest": "sha256:fa77f42b308dbf6e93b17d4f82a26dc7765ad49597eeca7097c3db3bf1a0de7e",
+        "sync_time": "2026-12-05 15:25:34 UTC"
+      },
+      "8394eb190b16544e0d6c8b005fd18d7f07a00e71": {
+        "digest": "sha256:efd8440801b069766ea4c8f7c5bd7d094d319a3a0402368bcfb7100e672a4f9a",
+        "sync_time": "2026-12-05 15:25:51 UTC"
+      },
+      "build-jina-combined-test-20261205-f87586f": {
+        "digest": "sha256:fa77f42b308dbf6e93b17d4f82a26dc7765ad49597eeca7097c3db3bf1a0de7e",
+        "sync_time": "2026-12-05 15:25:57 UTC"
+      },
+      "c352bd2ce7b2e4fa3870845439a2a01eabd1b96a": {
+        "digest": "sha256:7d9d6f26b0f822d3d666af83d0227d09b20d15aa4d1238ae7b754ef35e523058",
+        "sync_time": "2026-12-05 15:26:10 UTC"
       }
     }
   },
