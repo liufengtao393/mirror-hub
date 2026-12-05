@@ -7202,8 +7202,8 @@
     "docker_src": "library/redis",
     "synced_images": {
       "8.6-trixie": {
-        "digest": "sha256:876fabd22bbc477bbf0c8b1341f311ccaf7d948feb8db8e9d2a95c8d62d05e86",
-        "sync_time": "2026-11-27 03:11:08 UTC"
+        "digest": "sha256:04db9c1325d620974d7d295eb6f9e179d3daf06933d5e2ecfd4c690d2d40f3a0",
+        "sync_time": "2026-12-05 18:34:11 UTC"
       },
       "8.6.8": {
         "digest": "sha256:876fabd22bbc477bbf0c8b1341f311ccaf7d948feb8db8e9d2a95c8d62d05e86",
@@ -7234,8 +7234,8 @@
         "sync_time": "2026-12-05 04:05:59 UTC"
       },
       "latest": {
-        "digest": "sha256:b80ef1faddf9f0770ea4ee3da03b9d826dc3e566d541a5ae6c833acf80307212",
-        "sync_time": "2026-12-05 04:06:22 UTC"
+        "digest": "sha256:0bcd6f821eb9c2f05eb90b2442f3dde12785a76d006f57b1c524a2ced486ff96",
+        "sync_time": "2026-12-05 18:35:54 UTC"
       },
       "trixie": {
         "digest": "sha256:b80ef1faddf9f0770ea4ee3da03b9d826dc3e566d541a5ae6c833acf80307212",
@@ -7258,12 +7258,12 @@
         "sync_time": "2026-12-05 04:03:09 UTC"
       },
       "8.8.5-alpine": {
-        "digest": "sha256:83d8462d991ddfb50e6d9602c6b04392599574d3a7c29285b8e39736b1c59d75",
-        "sync_time": "2026-12-05 04:03:36 UTC"
+        "digest": "sha256:32fb980644407920ae4a8879ae4a92146b118f8efe9f512647f6700bfca01ca4",
+        "sync_time": "2026-12-05 18:35:26 UTC"
       },
       "8.8.5-alpine3.23": {
-        "digest": "sha256:83d8462d991ddfb50e6d9602c6b04392599574d3a7c29285b8e39736b1c59d75",
-        "sync_time": "2026-12-05 04:03:40 UTC"
+        "digest": "sha256:32fb980644407920ae4a8879ae4a92146b118f8efe9f512647f6700bfca01ca4",
+        "sync_time": "2026-12-05 18:35:33 UTC"
       },
       "8.8.5-trixie": {
         "digest": "sha256:86488e549a3aeba54833d859bb287b059d36d2bd382b03d054aac27cfdc58f5f",
@@ -7274,12 +7274,36 @@
         "sync_time": "2026-12-05 04:05:09 UTC"
       },
       "alpine3.22": {
-        "digest": "sha256:00e0f2a210464fdae2bcdb00ce41c14c9b76896ada82bf4964621c337898448a",
-        "sync_time": "2026-12-05 04:05:37 UTC"
+        "digest": "sha256:c64b96d6536e15e0ab770ad32fd52e8022ba87cd2c3bcc97c031e50a75176ad3",
+        "sync_time": "2026-12-05 18:35:45 UTC"
       },
       "alpine3.23": {
         "digest": "sha256:cce4ac3b0869ce89ce9e94fab437f323cf825e1fb66c42d4388f3068b94a46e1",
         "sync_time": "2026-12-05 04:05:42 UTC"
+      },
+      "8.6.9": {
+        "digest": "sha256:04db9c1325d620974d7d295eb6f9e179d3daf06933d5e2ecfd4c690d2d40f3a0",
+        "sync_time": "2026-12-05 18:34:19 UTC"
+      },
+      "8.6.9-alpine": {
+        "digest": "sha256:3e3576123ca0856a7060fae01421178e45f9965ebff00b012a934b2f34995e00",
+        "sync_time": "2026-12-05 18:34:47 UTC"
+      },
+      "8.6.9-alpine3.23": {
+        "digest": "sha256:3e3576123ca0856a7060fae01421178e45f9965ebff00b012a934b2f34995e00",
+        "sync_time": "2026-12-05 18:34:54 UTC"
+      },
+      "8.6.9-trixie": {
+        "digest": "sha256:04db9c1325d620974d7d295eb6f9e179d3daf06933d5e2ecfd4c690d2d40f3a0",
+        "sync_time": "2026-12-05 18:35:02 UTC"
+      },
+      "8.8-alpine": {
+        "digest": "sha256:32fb980644407920ae4a8879ae4a92146b118f8efe9f512647f6700bfca01ca4",
+        "sync_time": "2026-12-05 18:35:11 UTC"
+      },
+      "8.8-alpine3.23": {
+        "digest": "sha256:32fb980644407920ae4a8879ae4a92146b118f8efe9f512647f6700bfca01ca4",
+        "sync_time": "2026-12-05 18:35:19 UTC"
       }
     }
   },
