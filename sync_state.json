@@ -6922,6 +6922,10 @@
     "synced_releases": [],
     "failed_releases": [
       {
+        "tag": "3.0.0",
+        "pre": "false"
+      },
+      {
         "tag": "2.4.3",
         "pre": "false"
       },
@@ -7056,16 +7060,20 @@
         "sync_time": "2026-11-26 15:46:20 UTC"
       },
       "develop-latest": {
-        "digest": "sha256:1ec59490124c7c13980d8ce87db46593e3659abb95cf9766ec1bdbbe9b655ffc",
-        "sync_time": "2026-12-01 10:13:29 UTC"
+        "digest": "sha256:bed4c2bd106b6755b8e42de83be0c84d70941b9573e6012659e36b3e7a270e87",
+        "sync_time": "2026-12-05 04:02:17 UTC"
       },
       "latest": {
-        "digest": "sha256:304bebe22bf4c66d96d11bb746727492fa91637bd6deb807b2ef464f071c215c",
-        "sync_time": "2026-11-26 15:46:46 UTC"
+        "digest": "sha256:091db03b9022f0edcd79ebe2fdc3eafd470f2bfaa3bf16b983a32a4ea7707d3e",
+        "sync_time": "2026-12-05 04:02:21 UTC"
       },
       "2.3.1": {
         "digest": "sha256:496889c4fe22ee6b632698c3c74f7ccaee734c8002b5ebc8d194c5fcacffc98a",
         "sync_time": "2026-11-26 18:20:14 UTC"
+      },
+      "3.0.0": {
+        "digest": "sha256:091db03b9022f0edcd79ebe2fdc3eafd470f2bfaa3bf16b983a32a4ea7707d3e",
+        "sync_time": "2026-12-05 04:02:02 UTC"
       }
     }
   },
