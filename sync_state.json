@@ -9577,6 +9577,21 @@
     "last_repo_push": "2026-11-26T22:38:29Z",
     "baseline_time": "2026-11-26T16:24:55Z",
     "synced_releases": [
+      "v0.39.0",
+      "v0.40.0",
+      "v0.40.1",
+      "v0.41.0",
+      "v0.42.0",
+      "v0.42.1",
+      "v0.43.0",
+      "v0.43.1",
+      "v0.44.0",
+      "v0.45.0",
+      "v0.46.0",
+      "v0.47.0",
+      "v0.48.0",
+      "v0.49.0",
+      "v0.50.0",
       "v0.51.0",
       "v0.51.1",
       "v0.52.0",
@@ -9640,66 +9655,6 @@
       "v2.9.0"
     ],
     "failed_releases": [
-      {
-        "tag": "v0.50.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.49.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.48.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.47.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.46.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.45.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.44.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.43.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.43.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.42.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.42.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.41.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.40.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.40.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.39.0",
-        "pre": "false"
-      },
       {
         "tag": "v0.38.0",
         "pre": "false"
@@ -10031,7 +9986,7 @@
         "sync_time": "2026-11-27 18:02:38 UTC"
       }
     },
-    "last_sync_time": "2026-11-30 20:12:16 UTC"
+    "last_sync_time": "2026-12-05 04:21:29 UTC"
   },
   "proxmonitor": {
     "gh_src": "Fanju6/ProxMonitor",
