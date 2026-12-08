@@ -1834,8 +1834,8 @@
         "sync_time": "2026-11-26 03:24:33 UTC"
       },
       "main": {
-        "digest": "sha256:6dc66cea0ce906a8ff22cc930361d7cea66bba20c436c3f58a9a96a3ec6e6331",
-        "sync_time": "2026-12-07 18:22:44 UTC"
+        "digest": "sha256:a00b2ee433a0302d72e6161ad5adec3ed4704326535233a34c61b3ac6c2ba002",
+        "sync_time": "2026-12-08 06:24:21 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:1b511035c17386b9175a9a2423cc0b720c180b07a830dcc81b45a836d1de81b0",
@@ -2272,6 +2272,42 @@
       "d807690d115cb97a5f4a3c74ef9bad9fe4039070": {
         "digest": "sha256:d9b00e238770d8ae5b386ca0f3351ebca4e542bcacd9724ecc642534681804cf",
         "sync_time": "2026-12-07 18:22:39 UTC"
+      },
+      "38c74479d01283b56dc40222feb5c03906facf63": {
+        "digest": "sha256:a00b2ee433a0302d72e6161ad5adec3ed4704326535233a34c61b3ac6c2ba002",
+        "sync_time": "2026-12-08 06:22:45 UTC"
+      },
+      "3ae19d15f721322091127dc7fe753b488a358242": {
+        "digest": "sha256:70377fca368890fc4c41375b4a8677f6eff3b578bc891cd0e9c0557edda0a763",
+        "sync_time": "2026-12-08 06:22:56 UTC"
+      },
+      "43e0d23b221919241464834c54f3631584a9ad00": {
+        "digest": "sha256:1b07e881bc046bff37f100836eae03d174a58d0028165d1eb9436841b4ff6ddf",
+        "sync_time": "2026-12-08 06:23:09 UTC"
+      },
+      "53570ecd15e160a3a9828ad09014b7888f1c8627": {
+        "digest": "sha256:14dfcf87da4dd0caf94d5335e19fad066336a7bb69d9406446f52da08edc887d",
+        "sync_time": "2026-12-08 06:23:27 UTC"
+      },
+      "6a9695e21f3ec749fa88c26e693bbd5b6767291f": {
+        "digest": "sha256:b884cf932b3cb06f6bb0622bb8cebe68f0aef3030f2c12b217f535e3916e2922",
+        "sync_time": "2026-12-08 06:23:38 UTC"
+      },
+      "9d6769add53a283599bf509c283fbc3038804902": {
+        "digest": "sha256:1c933e13617988d6c9ccabb1d799f5a50ac6600c9a5a21af9f518102be126c1f",
+        "sync_time": "2026-12-08 06:23:50 UTC"
+      },
+      "b110a7dd748456bd397dd27358dadd12431d2266": {
+        "digest": "sha256:6eb6b53301fa7ee3ea789f1b103c64513bf89cd4a159f6db606c42fc5f7fa663",
+        "sync_time": "2026-12-08 06:24:01 UTC"
+      },
+      "build-fix-lts-1.17.x-loop-streaming": {
+        "digest": "sha256:14dfcf87da4dd0caf94d5335e19fad066336a7bb69d9406446f52da08edc887d",
+        "sync_time": "2026-12-08 06:24:05 UTC"
+      },
+      "f03eba092f305a671abb6c91ebe2c4042c15d796": {
+        "digest": "sha256:e6710446f5a597045e8d7df1ad329f3260764f6089099a7ed8d0e443681d904e",
+        "sync_time": "2026-12-08 06:24:16 UTC"
       }
     }
   },
