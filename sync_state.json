@@ -1888,8 +1888,8 @@
         "sync_time": "2026-11-26 03:24:33 UTC"
       },
       "main": {
-        "digest": "sha256:a00b2ee433a0302d72e6161ad5adec3ed4704326535233a34c61b3ac6c2ba002",
-        "sync_time": "2026-12-08 06:24:21 UTC"
+        "digest": "sha256:db331380b9da4ecae6374276e26042c13d08a1f815708c9f18ed2a1478bde065",
+        "sync_time": "2026-12-08 18:02:15 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:1b511035c17386b9175a9a2423cc0b720c180b07a830dcc81b45a836d1de81b0",
@@ -2362,6 +2362,42 @@
       "f03eba092f305a671abb6c91ebe2c4042c15d796": {
         "digest": "sha256:e6710446f5a597045e8d7df1ad329f3260764f6089099a7ed8d0e443681d904e",
         "sync_time": "2026-12-08 06:24:16 UTC"
+      },
+      "1d47441deedecf4ae2bc3f173cec111a260fad12": {
+        "digest": "sha256:4018cdb5364caf98fbff2aab14b84599c5ec5bebefcf38704e4cad1033befe96",
+        "sync_time": "2026-12-08 18:00:37 UTC"
+      },
+      "355f1423e3d3843c20f956b93f8879f61c6eadc9": {
+        "digest": "sha256:3ada4149e58fdf95887a2d58f5a735e394ec625d1e12a7982885605e5837d1bd",
+        "sync_time": "2026-12-08 18:00:52 UTC"
+      },
+      "509ac2c6868f24749da29055dc884008acccf054": {
+        "digest": "sha256:5c3650cbfc19f6c134e783b1595e8d90da74b2244559785ccf94b89658fb72bf",
+        "sync_time": "2026-12-08 18:01:06 UTC"
+      },
+      "a665e6b6635231cb930ba29c3086b92c813c394f": {
+        "digest": "sha256:7e6d22b1d5c7ad6779879db5bd8d71fd3aa170b851b425542d4a1cb073bf66de",
+        "sync_time": "2026-12-08 18:01:19 UTC"
+      },
+      "c723cba1133ec4e0c159662339ecf3636d073f1d": {
+        "digest": "sha256:2865aeaf2ddf1c3044981e75f20fdaa3912fbe61499cfc89ea85607ffbb16e21",
+        "sync_time": "2026-12-08 18:01:31 UTC"
+      },
+      "c835e4a1fd3b05c83f2c10b5105e102bc027c381": {
+        "digest": "sha256:db331380b9da4ecae6374276e26042c13d08a1f815708c9f18ed2a1478bde065",
+        "sync_time": "2026-12-08 18:01:46 UTC"
+      },
+      "deploy-agent": {
+        "digest": "sha256:2865aeaf2ddf1c3044981e75f20fdaa3912fbe61499cfc89ea85607ffbb16e21",
+        "sync_time": "2026-12-08 18:01:51 UTC"
+      },
+      "f19c4154bd843aae3bdb320815b3d2a989f17e75": {
+        "digest": "sha256:6b6435f51d192240b5ce6c364812523c2d43aa7d016d24a56f437c0ed7db9125",
+        "sync_time": "2026-12-08 18:02:04 UTC"
+      },
+      "feat-apprunner-phase-ii": {
+        "digest": "sha256:6b6435f51d192240b5ce6c364812523c2d43aa7d016d24a56f437c0ed7db9125",
+        "sync_time": "2026-12-08 18:02:09 UTC"
       }
     }
   },
