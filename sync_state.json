@@ -3014,7 +3014,22 @@
       "v0.13.1",
       "v0.13.1-patch.1",
       "v0.13.2",
+      "v0.3.0.0",
+      "v0.3.0.0-alpha.1",
+      "v0.3.0.0-alpha.2",
+      "v0.3.0.0-alpha.3",
+      "v0.3.0.0-alpha.4",
+      "v0.3.0.0-alpha.5",
+      "v0.3.0.0-alpha.6",
+      "v0.3.0.1",
+      "v0.3.0.1-alpha.1",
+      "v0.3.0.1-alpha.2",
+      "v0.3.0.1-alpha.3",
+      "v0.3.0.2",
       "v0.3.1.0",
+      "v0.3.1.0-alpha.1",
+      "v0.3.1.0-alpha.2",
+      "v0.3.1.0-alpha.3",
       "v0.3.1.0-alpha.4",
       "v0.3.1.0-alpha.5",
       "v0.3.1.1",
@@ -3376,66 +3391,6 @@
     ],
     "failed_releases": [
       {
-        "tag": "v0.3.1.0-alpha.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.1.0-alpha.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.1.0-alpha.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.1-alpha.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.1-alpha.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.1-alpha.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.0-alpha.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.0-alpha.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.0-alpha.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.0-alpha.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.0-alpha.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0.0-alpha.1",
-        "pre": "false"
-      },
-      {
         "tag": "v0.2.9.7",
         "pre": "false"
       },
@@ -3660,7 +3615,7 @@
         "pre": "false"
       }
     ],
-    "last_sync_time": "2026-12-07 18:33:00 UTC",
+    "last_sync_time": "2026-12-08 06:33:05 UTC",
     "synced_images": {
       "latest": {
         "digest": "sha256:3015ce453f9a0cc1b4f332e145b5006a813f0b9a03e7c7573fde9a6ae528f015",
