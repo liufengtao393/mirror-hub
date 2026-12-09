@@ -1932,12 +1932,12 @@
         "sync_time": "2026-11-26 03:24:30 UTC"
       },
       "latest": {
-        "digest": "sha256:70bfcf68a607a38d65fdc3b84a00386bd76413ffb293e2ab1fe5e6768f6b3efc",
-        "sync_time": "2026-11-26 03:24:33 UTC"
+        "digest": "sha256:a233595dd8afa811d97ad99bbf283093a073329a5fed3323b3b5f09f460ebac1",
+        "sync_time": "2026-12-09 03:34:00 UTC"
       },
       "main": {
-        "digest": "sha256:db331380b9da4ecae6374276e26042c13d08a1f815708c9f18ed2a1478bde065",
-        "sync_time": "2026-12-08 18:02:15 UTC"
+        "digest": "sha256:b51564827b9106d620ba66a7078d17fd64f44287239087edde63b8d964a62445",
+        "sync_time": "2026-12-09 03:34:04 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:1b511035c17386b9175a9a2423cc0b720c180b07a830dcc81b45a836d1de81b0",
@@ -1968,8 +1968,8 @@
         "sync_time": "2026-11-26 09:10:14 UTC"
       },
       "deploy-saas": {
-        "digest": "sha256:f4900d738bb8a03bd0fd40eb3cdaa8fdc8bcd801c90f6ab65aa1043f1dd08884",
-        "sync_time": "2026-12-04 14:42:12 UTC"
+        "digest": "sha256:e4ddebc44b60b214a889d0ea3bc915849ba117bd126bcbf36c4220cf7fd97913",
+        "sync_time": "2026-12-09 03:33:29 UTC"
       },
       "0b9fb0bcf8bbf9d75d373ce5ccebc66f22320ea5": {
         "digest": "sha256:4266fe0ccce7ae628edc60bd1dbfa922a671737db7229ab21f8b6aa56d0f10ad",
@@ -2446,6 +2446,38 @@
       "feat-apprunner-phase-ii": {
         "digest": "sha256:6b6435f51d192240b5ce6c364812523c2d43aa7d016d24a56f437c0ed7db9125",
         "sync_time": "2026-12-08 18:02:09 UTC"
+      },
+      "0822b74bc31cc7fb0977371930382a6636b4d90b": {
+        "digest": "sha256:156c93cba03547bde1f9d6767747e763cbee81560a865abc066ad2290d703efd",
+        "sync_time": "2026-12-09 03:32:35 UTC"
+      },
+      "092f6275291e21fd8542caee7e65db8758c79ead": {
+        "digest": "sha256:296936f9bf5b2c7d160a676d4260bb6622219ab731e80f517f69b1c6992b525c",
+        "sync_time": "2026-12-09 03:32:45 UTC"
+      },
+      "1c2184177293ba60b0490747e7f0e3ebd37cabb2": {
+        "digest": "sha256:e4ddebc44b60b214a889d0ea3bc915849ba117bd126bcbf36c4220cf7fd97913",
+        "sync_time": "2026-12-09 03:32:56 UTC"
+      },
+      "40eeec9590dd6e7cf474d05e5193d348bc3a72ca": {
+        "digest": "sha256:bd0f8b0121c05f15ddbf5144afbe29eb327b448677874562d440d15a49569e69",
+        "sync_time": "2026-12-09 03:33:10 UTC"
+      },
+      "5fe7b65c80069654fe214faa98c5d7695eb885ad": {
+        "digest": "sha256:9ec0d4c07f965c7bc9948049d28c400a737dc81c99d56c6b62850a428de926e3",
+        "sync_time": "2026-12-09 03:33:20 UTC"
+      },
+      "build-fix-loop-streaming-ee-3.12.1": {
+        "digest": "sha256:156c93cba03547bde1f9d6767747e763cbee81560a865abc066ad2290d703efd",
+        "sync_time": "2026-12-09 03:33:24 UTC"
+      },
+      "e7c7e6e8b56ac92d64308cbe5672e24e1ce233b4": {
+        "digest": "sha256:b51564827b9106d620ba66a7078d17fd64f44287239087edde63b8d964a62445",
+        "sync_time": "2026-12-09 03:33:39 UTC"
+      },
+      "e80dd420b0eb6c0ddbc1f617d056f277f7e25e1f": {
+        "digest": "sha256:f0e63d9fbb00e29bcc767749d7501f4e955560ed2152f4f2f0fd06c882623744",
+        "sync_time": "2026-12-09 03:33:50 UTC"
       }
     }
   },
