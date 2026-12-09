@@ -3282,6 +3282,21 @@
       "v0.13.1",
       "v0.13.1-patch.1",
       "v0.13.2",
+      "v0.2.0",
+      "v0.2.0.1",
+      "v0.2.0.2",
+      "v0.2.1.1",
+      "v0.2.2.0-alpha.10",
+      "v0.2.2.0-alpha.20",
+      "v0.2.2.0-alpha.24",
+      "v0.2.2.0-alpha.27",
+      "v0.2.2.1",
+      "v0.2.3.5",
+      "v0.2.4.0-alpha.9",
+      "v0.2.5.0",
+      "v0.2.5.1-alpha.2",
+      "v0.2.6.0-alpha.1",
+      "v0.2.7.0-alpha.7",
       "v0.2.7.1",
       "v0.2.7.1-alpha.11",
       "v0.2.7.2-alpha.7",
@@ -3689,66 +3704,6 @@
     ],
     "failed_releases": [
       {
-        "tag": "v0.2.7.0-alpha.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.6.0-alpha.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.5.1-alpha.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.5.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.4.0-alpha.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.3.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.2.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.2.0-alpha.27",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.2.0-alpha.24",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.2.0-alpha.20",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.2.0-alpha.10",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.1.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.0.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.0.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.0",
-        "pre": "false"
-      },
-      {
         "tag": "v0.1.3.2",
         "pre": "false"
       },
@@ -3793,7 +3748,7 @@
         "pre": "false"
       }
     ],
-    "last_sync_time": "2026-12-09 03:43:20 UTC",
+    "last_sync_time": "2026-12-09 20:23:41 UTC",
     "synced_images": {
       "latest": {
         "digest": "sha256:3015ce453f9a0cc1b4f332e145b5006a813f0b9a03e7c7573fde9a6ae528f015",
