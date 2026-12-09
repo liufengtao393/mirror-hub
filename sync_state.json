@@ -868,6 +868,7 @@
       "release.2026-12-03T06-02-04Z.4146",
       "release.2026-12-03T16-02-08Z.4158",
       "release.2026-12-06T21-15-34Z.4209",
+      "release.2026-12-08T14-03-22Z.4257",
       "v1.0.0-beta",
       "v1.1.0-beta",
       "v1.10.0",
@@ -888,11 +889,11 @@
       "v1.9.1"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-07 18:14:46 UTC",
+    "last_sync_time": "2026-12-09 03:23:39 UTC",
     "synced_images": {
       "latest": {
-        "digest": "sha256:5caab6da1be52cdb73456c15d5158c3adfc7a167f6b74dc7d092f04e9914a3a7",
-        "sync_time": "2026-12-07 18:15:07 UTC"
+        "digest": "sha256:72801497c61bcac1f544cefd51319cbb5ac80516ccc65c1de55a0326f0a992c3",
+        "sync_time": "2026-12-09 03:24:11 UTC"
       },
       "buildcache": {
         "digest": "sha256:fcb4584df396c162ee5ab20e7a4c77cfb988aa892a84fc04fb896484ebd54864",
