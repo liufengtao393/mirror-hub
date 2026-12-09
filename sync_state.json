@@ -693,6 +693,7 @@
       "v1.20.0",
       "v1.21.0",
       "v1.22.0",
+      "v1.22.1",
       "v1.3.0",
       "v1.3.1",
       "v1.4.0",
@@ -710,11 +711,12 @@
       "v1.9.1",
       "v2.0.0",
       "v2.0.0-rc.1",
-      "v2.0.0-rc.2"
+      "v2.0.0-rc.2",
+      "v2.1.0"
     ],
     "history_completed": true,
     "failed_releases": [],
-    "last_sync_time": "2026-12-02 15:03:43 UTC"
+    "last_sync_time": "2026-12-09 20:03:00 UTC"
   },
   "teable": {
     "gh_src": "teableio/teable",
