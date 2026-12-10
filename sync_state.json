@@ -2049,8 +2049,8 @@
         "sync_time": "2026-12-09 03:34:00 UTC"
       },
       "main": {
-        "digest": "sha256:bb7bc017aaae069b897b106cf917f39ff1177cc63be2f90e463a370b42db9dae",
-        "sync_time": "2026-12-09 20:15:07 UTC"
+        "digest": "sha256:d583290f0eaff31dd7d1113508f173ad5f73ab0e5f84954af39c73b37f3b21fb",
+        "sync_time": "2026-12-10 22:14:42 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:1b511035c17386b9175a9a2423cc0b720c180b07a830dcc81b45a836d1de81b0",
@@ -2557,8 +2557,8 @@
         "sync_time": "2026-12-08 18:02:04 UTC"
       },
       "feat-apprunner-phase-ii": {
-        "digest": "sha256:6b6435f51d192240b5ce6c364812523c2d43aa7d016d24a56f437c0ed7db9125",
-        "sync_time": "2026-12-08 18:02:09 UTC"
+        "digest": "sha256:6fde1b98d54baba401645230047bcb3b08b5b12380df4b814105100ac1d145d8",
+        "sync_time": "2026-12-10 22:14:36 UTC"
       },
       "0822b74bc31cc7fb0977371930382a6636b4d90b": {
         "digest": "sha256:156c93cba03547bde1f9d6767747e763cbee81560a865abc066ad2290d703efd",
@@ -2627,6 +2627,38 @@
       "f5e61f9361eef6f45174de6213933f1881e4bd3e": {
         "digest": "sha256:bb7bc017aaae069b897b106cf917f39ff1177cc63be2f90e463a370b42db9dae",
         "sync_time": "2026-12-09 20:15:02 UTC"
+      },
+      "1ba599b8a0ba66153c88d3f0732cfbd2eeb98257": {
+        "digest": "sha256:59b3060c3f42cc265bdce12873b66db937f70debef354bab3bbd1b721a2b3fda",
+        "sync_time": "2026-12-10 22:13:11 UTC"
+      },
+      "835135d5aa337f3da011d1d9f5d5730ff1fa3a63": {
+        "digest": "sha256:7853e5056c32fbe8a8e8d2e50feacfc38015071bc4720096005ec3e1fbb05c40",
+        "sync_time": "2026-12-10 22:13:24 UTC"
+      },
+      "935f38e869cc5837bdf17cf4a266ae5bd26b47cd": {
+        "digest": "sha256:45b05cada8530991eac53bcdb20fc3d9c55ebf531c1ed18dd3e48214069d264b",
+        "sync_time": "2026-12-10 22:13:36 UTC"
+      },
+      "99920da84d7cd3c441e3f3a69798ccfc5f5b3a4e": {
+        "digest": "sha256:6fde1b98d54baba401645230047bcb3b08b5b12380df4b814105100ac1d145d8",
+        "sync_time": "2026-12-10 22:13:48 UTC"
+      },
+      "a281f3aef71b5b93e048b142183a73f128054d63": {
+        "digest": "sha256:d583290f0eaff31dd7d1113508f173ad5f73ab0e5f84954af39c73b37f3b21fb",
+        "sync_time": "2026-12-10 22:14:00 UTC"
+      },
+      "build-mcp-shared-oauth": {
+        "digest": "sha256:59b3060c3f42cc265bdce12873b66db937f70debef354bab3bbd1b721a2b3fda",
+        "sync_time": "2026-12-10 22:14:05 UTC"
+      },
+      "d4cf9ba1f143dea4d0cea66975a064b4b5d592c5": {
+        "digest": "sha256:a161c5b1b82232b7779da6521a71f275b31600f42dfae7a3febdaf13d0346d81",
+        "sync_time": "2026-12-10 22:14:20 UTC"
+      },
+      "eb690800b60d2360a4e4b6b44d740379a417ffa0": {
+        "digest": "sha256:924cc25b4e43e637c994f40dd7c7d3e113b7ec8d46f6f6632c8f3f9567ce4579",
+        "sync_time": "2026-12-10 22:14:31 UTC"
       }
     }
   },
