@@ -4883,6 +4883,10 @@
     ],
     "failed_releases": [
       {
+        "tag": "v2.2.8",
+        "pre": "false"
+      },
+      {
         "tag": "v2.2.7",
         "pre": "false"
       },
