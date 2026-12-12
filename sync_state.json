@@ -16867,6 +16867,21 @@
     "last_repo_push": "2026-11-27T02:48:37Z",
     "baseline_time": "2026-11-27T04:03:21Z",
     "synced_releases": [
+      "stirling-pdf-chart-1.0.1",
+      "v0.28.0",
+      "v0.28.1",
+      "v0.28.2",
+      "v0.28.3",
+      "v0.29.0",
+      "v0.30.0",
+      "v0.30.1",
+      "v0.31.0",
+      "v0.31.1",
+      "v0.32.0",
+      "v0.33.0",
+      "v0.33.1",
+      "v0.34.0",
+      "v0.35.0",
       "v0.35.1",
       "v0.36.0",
       "v0.36.1",
@@ -16970,7 +16985,7 @@
       "v3.5.0"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-01 12:12:01 UTC",
+    "last_sync_time": "2026-12-12 03:02:18 UTC",
     "synced_images": {
       "3.5.0": {
         "digest": "sha256:f5a38801f2dd551c26d0089ee3ea48d86a565e3adb414cb31e974bc9562cb48a",
@@ -16985,8 +17000,8 @@
         "sync_time": "2026-11-27 04:08:33 UTC"
       },
       "alpha": {
-        "digest": "sha256:391e67061810d42f9e19753ac67a9188a9f71ff860b604ec3c395661e2d690ef",
-        "sync_time": "2026-12-01 12:12:15 UTC"
+        "digest": "sha256:779a69507bf3bb65c0ea2f2ccd3931565708aa26f0fb694bc2de5861d0e27813",
+        "sync_time": "2026-12-12 03:02:33 UTC"
       },
       "latest": {
         "digest": "sha256:f5a38801f2dd551c26d0089ee3ea48d86a565e3adb414cb31e974bc9562cb48a",
