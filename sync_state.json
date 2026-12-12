@@ -15672,7 +15672,12 @@
       "1.9.0",
       "1.9.1"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-11-27 18:22:37 UTC",
     "synced_images": {
       "1.37.3": {
@@ -15708,12 +15713,12 @@
         "sync_time": "2026-11-26 17:07:45 UTC"
       },
       "testing": {
-        "digest": "sha256:282027a0a1376b054be329ea41efc99cbe7a71d2d9c6a96d7e5beccc8cc154c2",
-        "sync_time": "2026-12-01 11:52:16 UTC"
+        "digest": "sha256:8341307fdaf3dc810f893b891e1942454ff7e4e1346ef4c11469a433916e4782",
+        "sync_time": "2026-12-12 02:39:53 UTC"
       },
       "testing-alpine": {
-        "digest": "sha256:049a88db192e0b10dbb89f11f19bd629337af7fe9088f826f8ff770d7c2042b0",
-        "sync_time": "2026-12-01 11:52:25 UTC"
+        "digest": "sha256:01059d543c14c3bc6731ba5694faef2a4b9f80ea767941016ad5fd746aae8382",
+        "sync_time": "2026-12-12 02:40:02 UTC"
       }
     },
     "history_completed": true
