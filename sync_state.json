@@ -9989,12 +9989,17 @@
       "v2.9.0-beta.3",
       "v2.9.1"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-11-27 20:20:39 UTC",
     "synced_images": {
       "latest": {
-        "digest": "sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b",
-        "sync_time": "2026-11-26 16:21:28 UTC"
+        "digest": "sha256:ba5419d52b77fc3e52d78418342ed27f009d9d36dbae790d12a5dfbbde1b4ab7",
+        "sync_time": "2026-12-12 01:38:44 UTC"
       }
     },
     "history_completed": true
