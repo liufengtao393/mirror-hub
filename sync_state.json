@@ -10517,12 +10517,16 @@
       {
         "tag": "v0.1.0",
         "pre": "true"
+      },
+      {
+        "tag": "null",
+        "pre": ""
       }
     ],
     "synced_images": {
       "latest": {
-        "digest": "sha256:189e03bb73bb86d7108fe81cbe2237c408cff2176b14cd7a39cc12a2ee8b2762",
-        "sync_time": "2026-11-26 16:27:35 UTC"
+        "digest": "sha256:1245337d448f53626d7dad60babd8971360ffc1feef7950a49664b6ba69d7002",
+        "sync_time": "2026-12-12 01:40:03 UTC"
       },
       "v2.13.0": {
         "digest": "sha256:c9c1d7b70006968d673a1073df048a3fdec73ccb54e182320b56bb911340f6f1",
