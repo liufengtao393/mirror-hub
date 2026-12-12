@@ -15837,7 +15837,12 @@
         "sync_time": "2026-11-27 18:23:02 UTC"
       }
     },
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-12-01 11:52:38 UTC"
   },
   "sure": {
