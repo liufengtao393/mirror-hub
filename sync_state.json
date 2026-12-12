@@ -15882,17 +15882,22 @@
       "v2026.11.30",
       "v2026.11.30-rc.2"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-12-01 11:54:34 UTC",
     "history_completed": true,
     "synced_images": {
       "latest": {
-        "digest": "sha256:1346cd53a7bf7d69f2c056b4b4b430fc6cdcc4bad8ae6adc2c5eea62149d5b3a",
-        "sync_time": "2026-11-26 17:10:22 UTC"
+        "digest": "sha256:987a1f01fc4509e86cfb0a608a246ec6d034d04cca9f708eb9cee3526abe04e6",
+        "sync_time": "2026-12-12 02:41:52 UTC"
       },
       "stable": {
-        "digest": "sha256:028986bfc868cd3d3ba58a82b85aa741700ecf7d3a1da29e2592f3278c533913",
-        "sync_time": "2026-12-01 11:54:42 UTC"
+        "digest": "sha256:e0b7770bfcbeb6ea02a9508bd53b12ee20822c1c43111c7e73a204210ab99d67",
+        "sync_time": "2026-12-12 02:42:10 UTC"
       },
       "0.6.0": {
         "digest": "sha256:e4afd7a78d70d71dac117bb9ffd442f8401efd09b19e20ffb224cfdfe55848b3",
