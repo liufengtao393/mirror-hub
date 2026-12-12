@@ -9660,7 +9660,12 @@
       "1.0.7",
       "1.0.7-preview.1"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-11-29 03:06:02 UTC",
     "synced_images": {
       "1.0.5": {
