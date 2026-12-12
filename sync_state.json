@@ -15973,25 +15973,30 @@
       "v4.2.8",
       "v4.2.9"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-11-26 17:13:46 UTC",
     "history_completed": true,
     "synced_images": {
       "beta": {
-        "digest": "sha256:41f4f2824299f2fb83a9d3df2865f5297adf11c77a0c57c593333e8ca3edb434",
-        "sync_time": "2026-11-28 05:30:18 UTC"
+        "digest": "sha256:131f9592342cba863d65ca27cd68da1ad1dedce5474353e21dcbc4ed5e1b35aa",
+        "sync_time": "2026-12-12 02:42:53 UTC"
       },
       "beta-aio": {
-        "digest": "sha256:ce5219435fc26eec2e746789f4febb40971cc363d24bf16ef38ab4aa1d626553",
-        "sync_time": "2026-11-28 05:30:52 UTC"
+        "digest": "sha256:25305bf24afbf5b759eacb9a4128e66ce32b054dec40d9e0d5002e451f4fb879",
+        "sync_time": "2026-12-12 02:43:18 UTC"
       },
       "beta-aria2": {
-        "digest": "sha256:c1e3006531ae1ccf13c7b382e56bf13c1613e2607aa3142b67186778402f9500",
-        "sync_time": "2026-11-28 05:31:24 UTC"
+        "digest": "sha256:116e0aaea977649e3ad94f654b148b38a9cd94a6d3744e5f350980727e370e25",
+        "sync_time": "2026-12-12 02:43:41 UTC"
       },
       "beta-ffmpeg": {
-        "digest": "sha256:4cd116af08e24256b39f0f2cb85df090e293b2918191483874f7b0d4e0d63fde",
-        "sync_time": "2026-11-28 05:31:58 UTC"
+        "digest": "sha256:f91f15ca02813a98646a1700d5d1558875e20ad33f744e3fd2c02373ff58f1ce",
+        "sync_time": "2026-12-12 02:44:08 UTC"
       },
       "latest": {
         "digest": "sha256:a014c4d7c9ea4960a57eb22d0541c1753d141016846e8e0f67f3547d573d4547",
