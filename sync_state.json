@@ -14994,6 +14994,10 @@
       {
         "tag": "v0.0.1",
         "pre": "false"
+      },
+      {
+        "tag": "null",
+        "pre": ""
       }
     ],
     "last_sync_time": "2026-12-01 11:48:25 UTC",
@@ -15031,8 +15035,8 @@
         "sync_time": "2026-11-26 16:59:17 UTC"
       },
       "canary": {
-        "digest": "sha256:cf825d96d280bc5ec4ee71f7bb1083635f9558489a39604881b5999051149e9b",
-        "sync_time": "2026-12-01 11:48:37 UTC"
+        "digest": "sha256:bb3b4634aa6bf9e6eb0e3ea1f6bd53faa7b58943fb14da215a5c1d59818821a5",
+        "sync_time": "2026-12-12 02:36:18 UTC"
       },
       "stable": {
         "digest": "sha256:544d36b5f2a0747addb16e320bd601fddf626e29d71ddcbd371c3443c2636274",
@@ -15041,6 +15045,10 @@
       "26.11.3": {
         "digest": "sha256:544d36b5f2a0747addb16e320bd601fddf626e29d71ddcbd371c3443c2636274",
         "sync_time": "2026-11-30 21:53:08 UTC"
+      },
+      "26.12.0-rc.1": {
+        "digest": "sha256:1d8b8c590ac34b38460f06ed85a75423552824f817d51003b6582bffe936eee9",
+        "sync_time": "2026-12-12 02:36:12 UTC"
       }
     }
   },
