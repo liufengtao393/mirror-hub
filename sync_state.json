@@ -6219,7 +6219,13 @@
     "docker_src": "none",
     "last_repo_push": "2026-11-27T02:24:02Z",
     "baseline_time": "2026-11-26T15:23:57Z",
-    "synced_releases": []
+    "synced_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "nocodb": {
     "gh_src": "nocodb/nocodb",
