@@ -7180,12 +7180,7 @@
       "v1.8.0-beta.3",
       "v1.9.0-beta.1"
     ],
-    "failed_releases": [
-      {
-        "tag": "null",
-        "pre": ""
-      }
-    ],
+    "failed_releases": [],
     "last_sync_time": "2026-11-28 06:02:41 UTC",
     "synced_images": {
       "latest": {
@@ -7229,7 +7224,14 @@
         "sync_time": "2026-11-26 15:40:03 UTC"
       }
     },
-    "history_completed": true
+    "history_completed": true,
+    "archived_dead": [
+      {
+        "tag": "null",
+        "archived_at": "2026-12-12 03:41:22 UTC",
+        "reason": "Confirmed HTTP 404 & no public mirror"
+      }
+    ]
   },
   "baserow": {
     "gh_src": "baserow/baserow",
