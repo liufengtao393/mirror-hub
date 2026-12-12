@@ -4951,6 +4951,7 @@
       "v4.11.9",
       "v4.12.0",
       "v4.12.1",
+      "v4.12.2",
       "v4.2.0",
       "v4.2.1",
       "v4.2.2",
@@ -5007,7 +5008,7 @@
       "v4.9.7"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-08 18:21:24 UTC",
+    "last_sync_time": "2026-12-12 21:55:55 UTC",
     "synced_images": {
       "latest": {
         "digest": "sha256:e15ffbbb182041c09a4086c423387dbd661ee83fce7f76afeabfd8c4aafc6c60",
