@@ -7180,7 +7180,12 @@
       "v1.8.0-beta.3",
       "v1.9.0-beta.1"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-11-28 06:02:41 UTC",
     "synced_images": {
       "latest": {
