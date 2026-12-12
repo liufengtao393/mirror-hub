@@ -7894,8 +7894,8 @@
         "sync_time": "2026-11-26 15:50:57 UTC"
       },
       "nightly": {
-        "digest": "sha256:48c89c29b77bd748d9e1101595273482e6b28bba6b0ac5404e0deebca147f4a9",
-        "sync_time": "2026-12-05 04:06:54 UTC"
+        "digest": "sha256:b3360596f05b9c537245435aedee48a8e945d650df464af44ae275d8bf00e17a",
+        "sync_time": "2026-12-12 01:29:54 UTC"
       },
       "nightly-20261121-6547aa6": {
         "digest": "sha256:cca736c111238096e16fb25e4a4b4a5309abd51c9a1385c2942ae6a29136808e",
@@ -7952,8 +7952,46 @@
       "nightly-20261204-2b606d9": {
         "digest": "sha256:48c89c29b77bd748d9e1101595273482e6b28bba6b0ac5404e0deebca147f4a9",
         "sync_time": "2026-12-05 04:07:41 UTC"
+      },
+      "nightly-20261207-62d8b0c": {
+        "digest": "sha256:d841987411fb9475e23fea264a591e85ed75a093187dc1d37ea25064e7bfbaa5",
+        "sync_time": "2026-12-12 01:30:03 UTC"
+      },
+      "nightly-20261208-b1d427a": {
+        "digest": "sha256:278baeea5f92dff1dc8624d42757ed90d357746fad47d7e2965cd8e2464a627e",
+        "sync_time": "2026-12-12 01:30:13 UTC"
+      },
+      "nightly-20261208-b576b9c": {
+        "digest": "sha256:e76c779b74ad696372698dcc07a052cfca2b717c4f9a5609958861c19f78d08c",
+        "sync_time": "2026-12-12 01:30:21 UTC"
+      },
+      "nightly-20261208-b61ef5b": {
+        "digest": "sha256:e2d95a8170131b7ff74925257e7c0d1ec496ec25034ca0d6f0091c4a5c9cf315",
+        "sync_time": "2026-12-12 01:30:41 UTC"
+      },
+      "nightly-20261209-5ed358d": {
+        "digest": "sha256:4f2006add0df7003e88bda9cea8f9eb625ce13e0e8809316c5670379f84666dd",
+        "sync_time": "2026-12-12 01:30:59 UTC"
+      },
+      "nightly-20261209-b3bca8b": {
+        "digest": "sha256:b09ea9fec8fac5546a3baac3c01270930acf8e1d8e781ed933bbffee40e33829",
+        "sync_time": "2026-12-12 01:31:08 UTC"
+      },
+      "nightly-20261209-bb4cf5a": {
+        "digest": "sha256:b3360596f05b9c537245435aedee48a8e945d650df464af44ae275d8bf00e17a",
+        "sync_time": "2026-12-12 01:31:11 UTC"
+      },
+      "nightly-20261209-de8e74f": {
+        "digest": "sha256:979a706c3188240880c3ab2d267212c17f948f2eb42b9b55d0d80752722e7538",
+        "sync_time": "2026-12-12 01:31:20 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "minio-last-full-ui": {
     "gh_src": "minio/minio",
