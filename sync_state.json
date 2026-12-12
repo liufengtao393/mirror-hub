@@ -9994,12 +9994,7 @@
       "v2.9.0-beta.3",
       "v2.9.1"
     ],
-    "failed_releases": [
-      {
-        "tag": "null",
-        "pre": ""
-      }
-    ],
+    "failed_releases": [],
     "last_sync_time": "2026-11-27 20:20:39 UTC",
     "synced_images": {
       "latest": {
@@ -10007,7 +10002,14 @@
         "sync_time": "2026-12-12 01:38:44 UTC"
       }
     },
-    "history_completed": true
+    "history_completed": true,
+    "archived_dead": [
+      {
+        "tag": "null",
+        "archived_at": "2026-12-12 03:48:10 UTC",
+        "reason": "Confirmed HTTP 404 & no public mirror"
+      }
+    ]
   },
   "nginx": {
     "gh_src": "nginx/nginx",
