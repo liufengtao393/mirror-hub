@@ -10622,7 +10622,13 @@
       "v1.0.1",
       "v1.0.0"
     ],
-    "history_completed": true
+    "history_completed": true,
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "siyuan": {
     "gh_src": "siyuan-note/siyuan",
