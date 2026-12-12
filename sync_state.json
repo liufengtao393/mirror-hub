@@ -9834,7 +9834,13 @@
         "digest": "sha256:30b908b63d5f3dea301107ca0716fafb1ae9087992d95c4e63e0d4debae10e07",
         "sync_time": "2026-11-26 16:17:03 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "caddy": {
     "gh_src": "caddyserver/caddy",
