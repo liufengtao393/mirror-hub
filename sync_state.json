@@ -14815,7 +14815,12 @@
       "v3.8.8",
       "v3.8.9"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-11-27 18:14:20 UTC",
     "synced_images": {
       "build-40950426073-1-verified": {
