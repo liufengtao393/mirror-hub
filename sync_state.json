@@ -6205,7 +6205,12 @@
       "v0.6.5",
       "v0.7.0"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-12-04 18:51:08 UTC",
     "history_completed": true
   },
