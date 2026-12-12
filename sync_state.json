@@ -17322,6 +17322,22 @@
     "synced_releases": [],
     "failed_releases": [
       {
+        "tag": "1.142.0",
+        "pre": "false"
+      },
+      {
+        "tag": "1.141.0",
+        "pre": "false"
+      },
+      {
+        "tag": "1.140.0",
+        "pre": "false"
+      },
+      {
+        "tag": "1.139.0",
+        "pre": "false"
+      },
+      {
         "tag": "1.138.0",
         "pre": "false"
       },
@@ -18334,6 +18350,22 @@
       "1.138.0": {
         "digest": "sha256:11d4ec1e0c52f61c81b54aff3176143b47bc3be2641593b7261c75c78476bf39",
         "sync_time": "2026-12-01 12:51:37 UTC"
+      },
+      "1.139.0": {
+        "digest": "sha256:a3b42fa6e2dcb6f380a737d2a30eaae357ecdf53f30f43c65a64c65ba23ae2a6",
+        "sync_time": "2026-12-12 03:40:25 UTC"
+      },
+      "1.140.0": {
+        "digest": "sha256:ed7e5cdf6399aa0527dac46e290861a2a3bca4ed8a0809b9d15fb2bd054f26f4",
+        "sync_time": "2026-12-12 03:40:44 UTC"
+      },
+      "1.141.0": {
+        "digest": "sha256:0b569b457151f1643f04d916ba2585c25ea643eba360db1016b8f7e2c5743334",
+        "sync_time": "2026-12-12 03:40:55 UTC"
+      },
+      "1.142.0": {
+        "digest": "sha256:dd3fc559ab2267739667eaf5ac078e6f35f8faa8cdd71d33a0a8c1aba49a4000",
+        "sync_time": "2026-12-12 03:41:06 UTC"
       }
     }
   },
