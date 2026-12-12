@@ -10178,7 +10178,13 @@
         "digest": "sha256:135de872db3b1a80befa2f7dd5ab85ff373dfb2c5e6741e28632c693fee2da12",
         "sync_time": "2026-11-26 16:24:38 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "pocket-id": {
     "gh_src": "pocket-id/pocket-id",
