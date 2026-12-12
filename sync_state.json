@@ -944,7 +944,12 @@
       "v1.9.0",
       "v1.9.1"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-12-11 22:59:48 UTC",
     "synced_images": {
       "latest": {
