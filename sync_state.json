@@ -17266,8 +17266,8 @@
     "synced_releases": [],
     "synced_images": {
       "latest": {
-        "digest": "sha256:e7c9c8763777840443d53f2a7303e125b968aa9d4156c957879bf248eef50f71",
-        "sync_time": "2026-11-27 04:13:55 UTC"
+        "digest": "sha256:163b4dd42c6a93351b98b50c6b5a54d395bd5e347016948bee313b74e22ac996",
+        "sync_time": "2026-12-12 03:10:21 UTC"
       },
       "5.5.7": {
         "digest": "sha256:afe32fc9805cd102f493c9675bc51042948f09b8bb9df3a3af1b2f8550c02ffe",
