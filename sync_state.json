@@ -17305,7 +17305,13 @@
         "digest": "sha256:128f16e58a54926802a11b9fbce6df893654ecc24c39e601e56247058f71b5e2",
         "sync_time": "2026-11-27 04:09:43 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "convertx-zh": {
     "gh_src": "Firfr/convertx-zh",
