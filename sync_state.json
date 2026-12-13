@@ -22497,6 +22497,18 @@
     "synced_releases": [],
     "failed_releases": [
       {
+        "tag": "v1.115.0-dev.2",
+        "pre": "true"
+      },
+      {
+        "tag": "v1.113.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.112.5",
+        "pre": "false"
+      },
+      {
         "tag": "v1.114.0-rc.3",
         "pre": "true"
       },
@@ -29027,8 +29039,8 @@
     ],
     "synced_images": {
       "latest": {
-        "digest": "sha256:c4f105ce8091b5db83d35af2a6774002e446ee72b5969761be475cb9f096993a",
-        "sync_time": "2026-12-12 02:29:12 UTC"
+        "digest": "sha256:64fa7b0363586fbf7bb4498d602cc41fe1b9419d2dda0851a3ff269ff11a3dbb",
+        "sync_time": "2026-12-13 01:06:28 UTC"
       },
       "main": {
         "digest": "sha256:bd4e99454c632f16e33d66c5c63f07bccb1ec3ca6202dfc3c37492aa1fe9a366",
@@ -29039,8 +29051,8 @@
         "sync_time": "2026-11-28 10:27:22 UTC"
       },
       "main-latest": {
-        "digest": "sha256:54285b0f73689b1e1cc6788d9880d494a17e7460a962c84df94596f75d260cee",
-        "sync_time": "2026-12-12 02:29:44 UTC"
+        "digest": "sha256:19f8eb4a5b8c6436d99e2d352c80ef96eff56d6f9059cef25a7d9b64ad26dd60",
+        "sync_time": "2026-12-13 01:06:54 UTC"
       },
       "main-v1.10.0": {
         "digest": "sha256:3c981907aa16fcd01b9385e10850527d4e74e0fb4077728674a789716a0a9570",
