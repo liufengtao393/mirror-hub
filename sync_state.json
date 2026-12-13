@@ -16208,7 +16208,13 @@
         "digest": "sha256:b207c474ff5436ef7c69ad7cce0c509e25c6f27fb597bbe93984e5ed8ace7a61",
         "sync_time": "2026-11-26 17:15:35 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "verysync": {
     "gh_src": "Jonnyan404/verysync",
