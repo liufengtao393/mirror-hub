@@ -9807,7 +9807,8 @@
       "1.0.5",
       "1.0.6",
       "1.0.7",
-      "1.0.7-preview.1"
+      "1.0.7-preview.1",
+      "1.1.0-preview.1"
     ],
     "failed_releases": [
       {
@@ -9815,7 +9816,7 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-11-29 03:06:02 UTC",
+    "last_sync_time": "2026-12-13 23:53:24 UTC",
     "synced_images": {
       "1.0.5": {
         "digest": "sha256:b81d16a90ee25bd9511280127ca1471788c6e874cf0f0da759645f46b2dc1d74",
