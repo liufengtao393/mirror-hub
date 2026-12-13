@@ -19036,6 +19036,21 @@
     "last_repo_push": "2026-11-27T04:52:39Z",
     "baseline_time": "2026-11-27T04:56:25Z",
     "synced_releases": [
+      "v0.14.1",
+      "v0.14.2",
+      "v0.14.3",
+      "v0.14.4",
+      "v0.14.5",
+      "v0.15.0",
+      "v0.16.0",
+      "v0.16.1",
+      "v0.17.0",
+      "v0.18.0",
+      "v0.19.0",
+      "v0.20.0",
+      "v0.21.0",
+      "v0.22.0",
+      "v0.23.0",
       "v0.23.1",
       "v0.24.0",
       "v0.25.0",
@@ -19117,11 +19132,11 @@
       "v0.65.0"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-01 13:01:44 UTC",
+    "last_sync_time": "2026-12-13 01:39:47 UTC",
     "synced_images": {
       "develop": {
-        "digest": "sha256:74c1e314a0bc06cdddc4960c297ade8ef3063530b85c9ba37c3600b0d25ff55e",
-        "sync_time": "2026-12-01 13:02:06 UTC"
+        "digest": "sha256:166fc212d13b08326b054cbc74262969219dcd02fdfa7cf8c6d16084f1b7c5bd",
+        "sync_time": "2026-12-13 01:40:09 UTC"
       },
       "latest": {
         "digest": "sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4",
@@ -19164,8 +19179,8 @@
         "sync_time": "2026-11-27 19:24:08 UTC"
       },
       "pr-6222": {
-        "digest": "sha256:060301878594c55a36562f8538197cbef83355aa5417bbc71776d3f221b201f0",
-        "sync_time": "2026-12-01 13:02:28 UTC"
+        "digest": "sha256:be4a989632968c7cf560da1619b0415c606db8a836ad290e94cf9d24f0f20b2f",
+        "sync_time": "2026-12-13 01:40:32 UTC"
       },
       "pr-6473": {
         "digest": "sha256:470315b073251b176a9c3c0d06574e84200fbe594a71c6b3f06e4cf6028fcac1",
@@ -19206,6 +19221,38 @@
       "pr-6601": {
         "digest": "sha256:dee7aedf8c4b1e4c8fb5815666fdcb14736cc4ea90f44520ae16af158f08c669",
         "sync_time": "2026-12-01 13:04:18 UTC"
+      },
+      "pr-6648": {
+        "digest": "sha256:b117a728e032a0767ab0d60106c61afcf1c832cc7204488d92e4d0c7c021af22",
+        "sync_time": "2026-12-13 01:40:52 UTC"
+      },
+      "pr-6706": {
+        "digest": "sha256:eaa02a1b12d0fa4437d06b1bbb2b54c2096c4727bb0ec2da33beec461ffe0960",
+        "sync_time": "2026-12-13 01:41:14 UTC"
+      },
+      "pr-6710": {
+        "digest": "sha256:f28888301dd7dee45e8942fb38b26603bef407388aefefef46885baa3451d434",
+        "sync_time": "2026-12-13 01:41:35 UTC"
+      },
+      "pr-6712": {
+        "digest": "sha256:ce97fff07b89b76679277e037b6a0b6224d329b29983ea0e039b7561c35cec0c",
+        "sync_time": "2026-12-13 01:41:56 UTC"
+      },
+      "pr-6713": {
+        "digest": "sha256:76eefc0e85b152e73bdfad3c7a1277109ec5d85922d56a6c541c6275b22863b8",
+        "sync_time": "2026-12-13 01:42:17 UTC"
+      },
+      "pr-6715": {
+        "digest": "sha256:651dc5b28ccea27afe47f2886911885ddb3020fd804b625a8d4e028362d3af10",
+        "sync_time": "2026-12-13 01:42:39 UTC"
+      },
+      "pr-6716": {
+        "digest": "sha256:33f43f7336884a6131e73b06d41e8ebf25a3a29c070688ff071488bc09fe122e",
+        "sync_time": "2026-12-13 01:42:59 UTC"
+      },
+      "pr-6719": {
+        "digest": "sha256:46986ffa7eea634080c545a00c073b52316387e5b673b6eadcef9ce16615d042",
+        "sync_time": "2026-12-13 01:43:28 UTC"
       }
     }
   },
