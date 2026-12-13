@@ -3978,7 +3978,12 @@
       "v1.0.0-rc.7",
       "v1.0.0-rc.8"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-12-10 22:24:27 UTC",
     "synced_images": {
       "latest": {
