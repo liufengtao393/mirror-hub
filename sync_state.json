@@ -17542,7 +17542,13 @@
     "docker_src": "none",
     "last_repo_push": "2026-11-26T17:10:41Z",
     "baseline_time": "2026-11-27T04:14:05Z",
-    "synced_releases": []
+    "synced_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "xiaoya-tvbox": {
     "gh_src": "power721/alist-tvbox",
