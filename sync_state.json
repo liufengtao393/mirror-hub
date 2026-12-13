@@ -14993,8 +14993,8 @@
         "sync_time": "2026-11-26 16:56:12 UTC"
       },
       "latest": {
-        "digest": "sha256:db5f52a93641c14c5803b8a3baf941aa305a5103ccc31b0fde9ff23ded10b4cb",
-        "sync_time": "2026-11-26 16:56:17 UTC"
+        "digest": "sha256:6b39239a2c74787c3cea8505091fd568cb659e614525d03cbec4941b0a02ff64",
+        "sync_time": "2026-12-13 01:11:28 UTC"
       },
       "v3.8.10": {
         "digest": "sha256:ef25260311db10b639c24313aba7bc596ecc1cb05c8852f6aa7bb2acf8865359",
@@ -15011,6 +15011,14 @@
       "v3.8.9": {
         "digest": "sha256:2a7e08cf9ca977b3e54eecc06a70232f1ae4f5cbf723b71501556508ba9e2ca7",
         "sync_time": "2026-11-26 16:56:38 UTC"
+      },
+      "build-48948809877-1-verified": {
+        "digest": "sha256:6b39239a2c74787c3cea8505091fd568cb659e614525d03cbec4941b0a02ff64",
+        "sync_time": "2026-12-13 01:11:24 UTC"
+      },
+      "v3.9.0": {
+        "digest": "sha256:6b39239a2c74787c3cea8505091fd568cb659e614525d03cbec4941b0a02ff64",
+        "sync_time": "2026-12-13 01:11:35 UTC"
       }
     },
     "history_completed": true
