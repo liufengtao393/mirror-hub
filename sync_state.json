@@ -1450,8 +1450,8 @@
         "sync_time": "2026-12-11 23:09:10 UTC"
       },
       "main": {
-        "digest": "sha256:688dbc3b0d47bca7882bd7233165813817374d0f383db2f4d49263d5a964ca19",
-        "sync_time": "2026-12-12 21:44:27 UTC"
+        "digest": "sha256:c9fcb36701a09f08cdfe11bd23658b3a14d8ce8ab35b6a0cd40c8630cf8412c1",
+        "sync_time": "2026-12-13 21:06:27 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:51e583ab02aa4c755b47d981836e4dc337073c6844dbebea18d43d52af5cff17",
@@ -2124,6 +2124,42 @@
       "c92bce784352307bac8fb50d3ee9fecb77280e0e": {
         "digest": "sha256:f5f3c5847b4184d71803571f739defc9145820f8a0d028c293e217de43487a80",
         "sync_time": "2026-12-12 21:44:22 UTC"
+      },
+      "1d0521d7f83938c9dd56d432c3610b37e6970603": {
+        "digest": "sha256:38649c18289f6793c86ce42eeb73d5e217ef863970553f7f54fa0f7573288f62",
+        "sync_time": "2026-12-13 21:04:10 UTC"
+      },
+      "1e17da8bd1b4d160431a9d9cee933c7acf0b91d5": {
+        "digest": "sha256:1d7a636a9941bcd4b3172e218df6f61110c10616206fa80a5328d9b74ed5c114",
+        "sync_time": "2026-12-13 21:04:32 UTC"
+      },
+      "2911a95bd2df0b8dfc7a8ae9ddc3a092014d19a9": {
+        "digest": "sha256:3ec8f1c9803569bf4dc83d126db2ab0bc8321bb12bd63572f31c3cfa35588fcd",
+        "sync_time": "2026-12-13 21:04:42 UTC"
+      },
+      "40bf682bea4b8a6b01d24a95f3ec9346d076c223": {
+        "digest": "sha256:121075210b4f1248ceb17982e4f0d5dfc1d54b10913cdc15e5f5e77ce5faa0ec",
+        "sync_time": "2026-12-13 21:04:52 UTC"
+      },
+      "481544d22c8eb09de38896a86cb72f1fe0d62d04": {
+        "digest": "sha256:12d5439cbe0d4b61eb5228d41adb8e483b71ddf646b4321b949168fc1ed5bfe5",
+        "sync_time": "2026-12-13 21:05:24 UTC"
+      },
+      "7eddba8d306903dc283bcc5bf098279a74c12891": {
+        "digest": "sha256:afb3d660ebaaf712cdc9b5d235b63e0ceec342f87244b5b08afce2e6d0837c8e",
+        "sync_time": "2026-12-13 21:05:54 UTC"
+      },
+      "fa34054254ecdc030656487b5f5e67b43feb18e8": {
+        "digest": "sha256:c9fcb36701a09f08cdfe11bd23658b3a14d8ce8ab35b6a0cd40c8630cf8412c1",
+        "sync_time": "2026-12-13 21:06:12 UTC"
+      },
+      "hotfix-1.20.0-fix.11": {
+        "digest": "sha256:afb3d660ebaaf712cdc9b5d235b63e0ceec342f87244b5b08afce2e6d0837c8e",
+        "sync_time": "2026-12-13 21:06:17 UTC"
+      },
+      "hotfix-1.21.0-fix.4": {
+        "digest": "sha256:12d5439cbe0d4b61eb5228d41adb8e483b71ddf646b4321b949168fc1ed5bfe5",
+        "sync_time": "2026-12-13 21:06:21 UTC"
       }
     }
   },
