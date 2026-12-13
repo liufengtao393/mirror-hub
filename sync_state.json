@@ -16268,7 +16268,13 @@
         "digest": "sha256:6ef12fb4228ac83e165a466df7f7b20af1f1e6cc5ebdb5a724534c84a26748d6",
         "sync_time": "2026-11-26 17:16:27 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "wps-office": {
     "gh_src": "linuxserver/docker-wps-office",
