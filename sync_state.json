@@ -17529,7 +17529,13 @@
         "digest": "sha256:bb25e73dafd996add45c2d73f934a3e57ab8582f9a439f5b35df6eb3f9f3ccb2",
         "sync_time": "2026-11-27 18:48:05 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "lunatv-config": {
     "gh_src": "hafrey1/LunaTV-config",
