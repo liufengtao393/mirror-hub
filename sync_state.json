@@ -17034,7 +17034,12 @@
       "v1.6.3",
       "v1.7.0-alpha.0"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-12-12 02:56:10 UTC",
     "history_completed": true
   },
