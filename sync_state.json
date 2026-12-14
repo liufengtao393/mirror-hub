@@ -10388,6 +10388,21 @@
     "last_repo_push": "2026-11-26T22:38:29Z",
     "baseline_time": "2026-11-26T16:24:55Z",
     "synced_releases": [
+      "v0.30.0",
+      "v0.31.0",
+      "v0.32.0",
+      "v0.33.0",
+      "v0.34.0",
+      "v0.35.0",
+      "v0.35.1",
+      "v0.35.2",
+      "v0.35.3",
+      "v0.35.4",
+      "v0.35.5",
+      "v0.35.6",
+      "v0.36.0",
+      "v0.37.0",
+      "v0.38.0",
       "v0.39.0",
       "v0.40.0",
       "v0.40.1",
@@ -10463,69 +10478,11 @@
       "v2.6.2",
       "v2.7.0",
       "v2.8.0",
-      "v2.9.0"
+      "v2.9.0",
+      "v3.0.0",
+      "v3.1.0"
     ],
     "failed_releases": [
-      {
-        "tag": "v0.38.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.37.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.36.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.35.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.35.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.35.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.35.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.35.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.35.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.35.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.34.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.33.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.32.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.31.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.30.0",
-        "pre": "false"
-      },
       {
         "tag": "v0.29.0",
         "pre": "false"
@@ -10721,8 +10678,8 @@
     ],
     "synced_images": {
       "latest": {
-        "digest": "sha256:1245337d448f53626d7dad60babd8971360ffc1feef7950a49664b6ba69d7002",
-        "sync_time": "2026-12-12 01:40:03 UTC"
+        "digest": "sha256:89d9e93bd17d938421e803efa8b36053586718e261dcb4417be010abb823d958",
+        "sync_time": "2026-12-14 00:00:34 UTC"
       },
       "v2.13.0": {
         "digest": "sha256:c9c1d7b70006968d673a1073df048a3fdec73ccb54e182320b56bb911340f6f1",
@@ -10801,7 +10758,7 @@
         "sync_time": "2026-11-27 18:02:38 UTC"
       }
     },
-    "last_sync_time": "2026-12-05 04:21:29 UTC"
+    "last_sync_time": "2026-12-14 00:00:23 UTC"
   },
   "proxmonitor": {
     "gh_src": "Fanju6/ProxMonitor",
