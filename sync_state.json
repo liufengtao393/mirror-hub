@@ -29938,6 +29938,8 @@
     "synced_releases": [
       "plugins/wasm-go/v1.3.2",
       "plugins/wasm-go/v1.3.5",
+      "plugins/wasm-go/v1.4.0",
+      "plugins/wasm-go/v1.4.2",
       "plugins/wasm-go/v1.4.3",
       "v0.5.0",
       "v0.5.1",
@@ -29967,8 +29969,17 @@
       "v1.3.6",
       "v1.4.0",
       "v1.4.0-rc.1",
+      "v1.4.1",
+      "v1.4.2",
+      "v2.0.0",
+      "v2.0.0-rc.1",
+      "v2.0.1",
+      "v2.0.2",
+      "v2.0.3",
+      "v2.0.4",
       "v2.0.5",
       "v2.0.6",
+      "v2.0.6-rc.1",
       "v2.0.6-rc.2",
       "v2.0.6-rc.3",
       "v2.0.7",
@@ -30003,50 +30014,6 @@
     ],
     "failed_releases": [
       {
-        "tag": "v2.0.6-rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v2.0.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v2.0.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v2.0.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v2.0.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v2.0.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v2.0.0-rc.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.4.2",
-        "pre": "false"
-      },
-      {
-        "tag": "plugins/wasm-go/v1.4.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.4.1",
-        "pre": "false"
-      },
-      {
-        "tag": "plugins/wasm-go/v1.4.0",
-        "pre": "false"
-      },
-      {
         "tag": "null",
         "pre": ""
       }
@@ -30057,7 +30024,7 @@
         "sync_time": "2026-12-01 11:32:00 UTC"
       }
     },
-    "last_sync_time": "2026-12-10 01:22:58 UTC"
+    "last_sync_time": "2026-12-14 00:59:03 UTC"
   },
   "locus": {
     "gh_src": "ChrisMack32/Locus",
