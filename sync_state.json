@@ -7750,8 +7750,8 @@
         "sync_time": "2026-11-26 15:46:20 UTC"
       },
       "develop-latest": {
-        "digest": "sha256:aba5dc488fe3031ef9ad6f9b47902cfdd91f9dce536a739c4b9caee71adf4b7f",
-        "sync_time": "2026-12-15 03:51:13 UTC"
+        "digest": "sha256:eb9e3631c1adeac06398def90756b6067442104bb1f189e3e051da85af401084",
+        "sync_time": "2026-12-16 04:42:59 UTC"
       },
       "latest": {
         "digest": "sha256:ff8413e14a27a9fe8052f040801434bbbb3bb86f4c92674d02716010f410ed25",
