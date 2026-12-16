@@ -15907,12 +15907,12 @@
         "sync_time": "2026-11-26 17:07:45 UTC"
       },
       "testing": {
-        "digest": "sha256:8341307fdaf3dc810f893b891e1942454ff7e4e1346ef4c11469a433916e4782",
-        "sync_time": "2026-12-12 02:39:53 UTC"
+        "digest": "sha256:02ac4cc517737e27e5d3d6480b8240e65884b3809f74e32bf1cdb7b1503c51e9",
+        "sync_time": "2026-12-16 06:28:34 UTC"
       },
       "testing-alpine": {
-        "digest": "sha256:01059d543c14c3bc6731ba5694faef2a4b9f80ea767941016ad5fd746aae8382",
-        "sync_time": "2026-12-12 02:40:02 UTC"
+        "digest": "sha256:5659ec8f0199a006ae85351edb8dede4ad3996a72a4f71ea0cded46eebc6d41e",
+        "sync_time": "2026-12-16 06:28:44 UTC"
       }
     },
     "history_completed": true
