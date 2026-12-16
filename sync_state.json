@@ -10929,7 +10929,22 @@
       "v3.8.12-beta.1",
       "v3.8.12-beta.2",
       "v3.8.12-beta.3",
+      "v3.8.5",
+      "v3.8.6",
+      "v3.8.6-alpha.1",
+      "v3.8.6-alpha.10",
+      "v3.8.6-alpha.2",
+      "v3.8.6-alpha.3",
+      "v3.8.6-alpha.4",
+      "v3.8.6-alpha.5",
+      "v3.8.6-alpha.6",
+      "v3.8.6-alpha.7",
+      "v3.8.6-alpha.8",
+      "v3.8.6-alpha.9",
+      "v3.8.6-beta.1",
+      "v3.8.6-beta.2",
       "v3.8.7",
+      "v3.8.7-alpha.1",
       "v3.8.7-alpha.2",
       "v3.8.7-alpha.3",
       "v3.8.7-alpha.4",
@@ -11007,6 +11022,10 @@
       "v3.9.0-rc.3",
       "v3.9.1-alpha.1",
       "v3.9.1-alpha.10",
+      "v3.9.1-alpha.11",
+      "v3.9.1-alpha.12",
+      "v3.9.1-alpha.13",
+      "v3.9.1-alpha.14",
       "v3.9.1-alpha.2",
       "v3.9.1-alpha.3",
       "v3.9.1-alpha.4",
@@ -14661,66 +14680,6 @@
         "pre": ""
       },
       {
-        "tag": "v3.8.7-alpha.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v3.8.6-beta.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-beta.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.9",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.10",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.8",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.7",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.6",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.5",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.4",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.3",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.2",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.6-alpha.1",
-        "pre": "true"
-      },
-      {
-        "tag": "v3.8.5",
-        "pre": "false"
-      },
-      {
         "tag": "v3.8.5-beta.5",
         "pre": "true"
       },
@@ -14845,7 +14804,7 @@
         "pre": "false"
       }
     ],
-    "last_sync_time": "2026-12-14 01:38:21 UTC",
+    "last_sync_time": "2026-12-16 06:18:47 UTC",
     "synced_images": {
       "build-45845686916-1-amd64": {
         "digest": "sha256:00157edd54571df527537ba62688a3f4c9b5ac9c8bbb76883e82b7db6fb4a3cf",
@@ -14860,20 +14819,20 @@
         "sync_time": "2026-11-26 16:44:20 UTC"
       },
       "buildcache-release-v2-amd64": {
-        "digest": "sha256:fadbd6f4c4980bdb2241914050899541cf2f2901377dc2a8863ae4e804c74659",
-        "sync_time": "2026-12-13 01:09:26 UTC"
+        "digest": "sha256:c2bf71a576ebe51f1015b286bb04e4b34ef073a8fb196be65b5c920f25a8a82d",
+        "sync_time": "2026-12-16 06:19:26 UTC"
       },
       "buildcache-release-v2-arm64": {
-        "digest": "sha256:3d8d2e1ba9f796907eb835e9284c0e01cce9b88503c42abb61616f7cbb4ab3f6",
-        "sync_time": "2026-12-13 01:09:44 UTC"
+        "digest": "sha256:293e5c8978da65ed10d4a7e83e45c98b5032e800bccd951752aa0ba3b6228f37",
+        "sync_time": "2026-12-16 06:19:52 UTC"
       },
       "buildcache-release-v2-armv7": {
-        "digest": "sha256:4b559ea0ce80009dbee2bf187ff5fa46a879118ff2f9017aaae81e20af61d5d3",
-        "sync_time": "2026-12-13 01:10:06 UTC"
+        "digest": "sha256:dd11aa8f71dd9609599a6e1ea7c973ecb3752014f4ba6489617e6b92c2855c43",
+        "sync_time": "2026-12-16 06:20:12 UTC"
       },
       "buildcache-release-v2-armv8": {
-        "digest": "sha256:83608d8aed3d898982cf73ea3d1cc553c3dde4da6ead4de1dc06bd510216a7f0",
-        "sync_time": "2026-12-13 01:10:28 UTC"
+        "digest": "sha256:908a67a3bb77b668fc1514cddf1a0446c1ed42d0dce04492bcf8ab68c749d7f5",
+        "sync_time": "2026-12-16 06:20:34 UTC"
       },
       "latest": {
         "digest": "sha256:2fec11cb76d476a25cec446e5267e0bb39de5fef43a87c893d35ed5fa8ab0589",
@@ -14966,6 +14925,30 @@
       "v3.9.1-alpha.6": {
         "digest": "sha256:4eaf20b1b4028b0d60f7bc4e5fcedfeb4844e1ff64f46a2f0ee31984f43d53bd",
         "sync_time": "2026-12-13 01:10:43 UTC"
+      },
+      "v3.9.1-alpha.10": {
+        "digest": "sha256:69b146dffae0ee384a75dd6ef743980b11656cbecce40c4ab18a22452c0aff68",
+        "sync_time": "2026-12-16 06:20:40 UTC"
+      },
+      "v3.9.1-alpha.11": {
+        "digest": "sha256:13883029ac6209b661a9e5b3c59d5cb4c56cdfbc09dc67787bedeb5240008c9a",
+        "sync_time": "2026-12-16 06:20:44 UTC"
+      },
+      "v3.9.1-alpha.12": {
+        "digest": "sha256:6b6746369766eb6d8670af504f57bf87def4d0f7d0ebbaf72072c57db4cb92ff",
+        "sync_time": "2026-12-16 06:20:48 UTC"
+      },
+      "v3.9.1-alpha.13": {
+        "digest": "sha256:f22a56ff13c7c0c677f0dc1ed7b87348d48389c5e3d260bb3b817528c01846e6",
+        "sync_time": "2026-12-16 06:20:52 UTC"
+      },
+      "v3.9.1-alpha.14": {
+        "digest": "sha256:08b59b3124451c6c4e928cd5fc918f70818d34ef8d3d33df06f516027ffc1d41",
+        "sync_time": "2026-12-16 06:20:56 UTC"
+      },
+      "v3.9.1-alpha.9": {
+        "digest": "sha256:f81bdb25ea6e9e852899f8007a73cb5aee0f2eb34508a3796bcbfc1861284e71",
+        "sync_time": "2026-12-16 06:21:00 UTC"
       }
     }
   },
