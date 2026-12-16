@@ -17027,7 +17027,8 @@
       "v1.6.1",
       "v1.6.2",
       "v1.6.3",
-      "v1.7.0-alpha.0"
+      "v1.7.0-alpha.0",
+      "v1.7.0-alpha.1"
     ],
     "failed_releases": [
       {
@@ -17035,7 +17036,7 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-12-12 02:56:10 UTC",
+    "last_sync_time": "2026-12-16 06:42:15 UTC",
     "history_completed": true
   },
   "s-pdf": {
