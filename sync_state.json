@@ -7699,14 +7699,6 @@
     "synced_releases": [],
     "failed_releases": [
       {
-        "tag": "3.0.0",
-        "pre": "false"
-      },
-      {
-        "tag": "2.4.3",
-        "pre": "false"
-      },
-      {
         "tag": "2.4.2",
         "pre": "false"
       },
@@ -7804,6 +7796,18 @@
       },
       {
         "tag": "2.0.0",
+        "pre": "false"
+      },
+      {
+        "tag": "3.0.1",
+        "pre": "false"
+      },
+      {
+        "tag": "3.0.0",
+        "pre": "false"
+      },
+      {
+        "tag": "2.4.3",
         "pre": "false"
       }
     ],
