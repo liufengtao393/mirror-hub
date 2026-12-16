@@ -15021,7 +15021,8 @@
       "v3.8.6",
       "v3.8.7",
       "v3.8.8",
-      "v3.8.9"
+      "v3.8.9",
+      "v3.9.0"
     ],
     "failed_releases": [
       {
@@ -15029,7 +15030,7 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-11-27 18:14:20 UTC",
+    "last_sync_time": "2026-12-16 06:22:01 UTC",
     "synced_images": {
       "build-40950426073-1-verified": {
         "digest": "sha256:2a7e08cf9ca977b3e54eecc06a70232f1ae4f5cbf723b71501556508ba9e2ca7",
