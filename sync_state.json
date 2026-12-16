@@ -15096,6 +15096,12 @@
       "26.11.1",
       "26.11.2",
       "26.11.3",
+      "26.12.0-rc.1",
+      "v0.0.1",
+      "v0.1.0",
+      "v0.1.1",
+      "v0.1.2",
+      "v0.1.3",
       "v0.10.0",
       "v0.10.1",
       "v0.10.2",
@@ -15193,31 +15199,11 @@
     ],
     "failed_releases": [
       {
-        "tag": "v0.1.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.1.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.1.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.1.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.0.1",
-        "pre": "false"
-      },
-      {
         "tag": "null",
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-12-01 11:48:25 UTC",
+    "last_sync_time": "2026-12-16 06:23:37 UTC",
     "synced_images": {
       "26.10": {
         "digest": "sha256:fbc6ef8e9e0b377377f0d71d426d6192a9a0f08a8e3e35bec3557a43f4399260",
@@ -15252,8 +15238,8 @@
         "sync_time": "2026-11-26 16:59:17 UTC"
       },
       "canary": {
-        "digest": "sha256:26e150415f5b67d11f2486c0d215e865e5d63a48959e9fb9add63b28f144214c",
-        "sync_time": "2026-12-13 01:12:33 UTC"
+        "digest": "sha256:ff4d213907543479b8fca3f751404aa6e17907255d50f21b30f53a0f60672cc2",
+        "sync_time": "2026-12-16 06:23:54 UTC"
       },
       "stable": {
         "digest": "sha256:544d36b5f2a0747addb16e320bd601fddf626e29d71ddcbd371c3443c2636274",
