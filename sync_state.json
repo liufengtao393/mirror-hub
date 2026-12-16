@@ -15261,6 +15261,21 @@
     "last_repo_push": "2026-11-27T01:52:45Z",
     "baseline_time": "2026-11-26T17:01:35Z",
     "synced_releases": [
+      "v0.40.2",
+      "v0.41.0",
+      "v0.42.0",
+      "v0.42.1",
+      "v0.42.2",
+      "v0.43.0",
+      "v0.43.1",
+      "v0.43.2",
+      "v0.43.3",
+      "v0.44.0",
+      "v0.45.0",
+      "v0.46.0",
+      "v0.46.1",
+      "v0.47.0",
+      "v0.47.1",
       "v0.48.0",
       "v0.48.1",
       "v0.49.0",
@@ -15362,66 +15377,6 @@
       "v1.9.2"
     ],
     "failed_releases": [
-      {
-        "tag": "v0.47.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.47.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.46.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.46.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.45.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.44.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.43.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.43.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.43.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.43.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.42.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.42.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.42.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.41.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.40.2",
-        "pre": "false"
-      },
       {
         "tag": "v0.40.1",
         "pre": "false"
@@ -15655,15 +15610,15 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-12-01 11:50:58 UTC",
+    "last_sync_time": "2026-12-16 06:26:08 UTC",
     "synced_images": {
       "latest": {
         "digest": "sha256:4583bb244dbb4464d8a632c75044d3b2f9fe44382b6a4b84d97995f473b823e4",
         "sync_time": "2026-11-26 17:03:45 UTC"
       },
       "nightly": {
-        "digest": "sha256:a68983d596a9e8766ffd3e91feaf34b918294472ec1d28b72c4c43f9dfd3e9e6",
-        "sync_time": "2026-12-13 01:14:17 UTC"
+        "digest": "sha256:0ec885e86719b009fcaa6612ba90e6e1f1a17197552b518619f04242c5b3811b",
+        "sync_time": "2026-12-16 06:26:29 UTC"
       },
       "nightly-20261122": {
         "digest": "sha256:49cea0f9bd2c61951d3cb58e8da9a4a5347db4f61ffb2fbc36099ebf0d74a2be",
@@ -15780,6 +15735,38 @@
       "nightly-20261212": {
         "digest": "sha256:a68983d596a9e8766ffd3e91feaf34b918294472ec1d28b72c4c43f9dfd3e9e6",
         "sync_time": "2026-12-13 01:14:24 UTC"
+      },
+      "nightly-1f70e0d": {
+        "digest": "sha256:fce67cf2d1818df6e130eeffa3b98729e381195017c42a66c0d7ea8e7d49741d",
+        "sync_time": "2026-12-16 06:27:13 UTC"
+      },
+      "nightly-20261213": {
+        "digest": "sha256:9cc88f6539157d83f9fbfb792f7d928ab262516a16592e24953fb63c058571ad",
+        "sync_time": "2026-12-16 06:27:28 UTC"
+      },
+      "nightly-20261214": {
+        "digest": "sha256:fce67cf2d1818df6e130eeffa3b98729e381195017c42a66c0d7ea8e7d49741d",
+        "sync_time": "2026-12-16 06:27:31 UTC"
+      },
+      "nightly-20261215": {
+        "digest": "sha256:f0697bfa68a5d3743ec830bd5c4c6b42934dcd2d9933408b9ee79e34f5f60844",
+        "sync_time": "2026-12-16 06:27:46 UTC"
+      },
+      "nightly-20261216": {
+        "digest": "sha256:0ec885e86719b009fcaa6612ba90e6e1f1a17197552b518619f04242c5b3811b",
+        "sync_time": "2026-12-16 06:27:50 UTC"
+      },
+      "nightly-3c8630f": {
+        "digest": "sha256:f0697bfa68a5d3743ec830bd5c4c6b42934dcd2d9933408b9ee79e34f5f60844",
+        "sync_time": "2026-12-16 06:27:53 UTC"
+      },
+      "nightly-805537b": {
+        "digest": "sha256:0ec885e86719b009fcaa6612ba90e6e1f1a17197552b518619f04242c5b3811b",
+        "sync_time": "2026-12-16 06:27:57 UTC"
+      },
+      "nightly-9d19b06": {
+        "digest": "sha256:9cc88f6539157d83f9fbfb792f7d928ab262516a16592e24953fb63c058571ad",
+        "sync_time": "2026-12-16 06:28:01 UTC"
       }
     }
   },
