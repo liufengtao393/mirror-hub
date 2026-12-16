@@ -16074,7 +16074,11 @@
       "v2026.11.23-alpha",
       "v2026.11.25-alpha",
       "v2026.11.30",
-      "v2026.11.30-rc.2"
+      "v2026.11.30-rc.2",
+      "v2026.12.11-alpha",
+      "v2026.12.15-alpha",
+      "v2026.12.8-alpha",
+      "v2026.12.9"
     ],
     "failed_releases": [
       {
@@ -16082,12 +16086,12 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-12-01 11:54:34 UTC",
+    "last_sync_time": "2026-12-16 06:31:10 UTC",
     "history_completed": true,
     "synced_images": {
       "latest": {
-        "digest": "sha256:987a1f01fc4509e86cfb0a608a246ec6d034d04cca9f708eb9cee3526abe04e6",
-        "sync_time": "2026-12-12 02:41:52 UTC"
+        "digest": "sha256:b31dd0adc26ff70591ad11f7e1d87c2af587119377df65825704cb4ba7cec145",
+        "sync_time": "2026-12-16 06:31:19 UTC"
       },
       "stable": {
         "digest": "sha256:e0b7770bfcbeb6ea02a9508bd53b12ee20822c1c43111c7e73a204210ab99d67",
