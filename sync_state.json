@@ -2486,8 +2486,8 @@
         "sync_time": "2026-12-11 23:10:35 UTC"
       },
       "main": {
-        "digest": "sha256:56855edd7484f2da03442289d05878551bb5b44137159f483d63b8ef3edc3a6e",
-        "sync_time": "2026-12-17 12:39:01 UTC"
+        "digest": "sha256:eab00e03924f3d13d229de7104283926cf03a0e453a8bf7c546f1ce10cac10a2",
+        "sync_time": "2026-12-17 22:05:50 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:1b511035c17386b9175a9a2423cc0b720c180b07a830dcc81b45a836d1de81b0",
@@ -3336,6 +3336,34 @@
       "feat-apprunner-managed-rat": {
         "digest": "sha256:f981f9e2765e55250798ac60b5714c4de4aa514950d22995de5f41d7519e3cab",
         "sync_time": "2026-12-17 12:38:56 UTC"
+      },
+      "52f23e1b830417aa98450eb2135187af2e8a2cff": {
+        "digest": "sha256:f021e738e7b7217dfa77159a962e634b1543d241b0e64c043bfa4df7049fc836",
+        "sync_time": "2026-12-17 22:04:20 UTC"
+      },
+      "6868de4a600d3501b0fd14923435a67a7e3bbd55": {
+        "digest": "sha256:aa6dcdfb0e3792e872dc0826bec51bca17501ce428eeb7f89eb0332761890f06",
+        "sync_time": "2026-12-17 22:04:32 UTC"
+      },
+      "69bdb48323e0059e03df211480e3ea26dfa2b0f1": {
+        "digest": "sha256:eab00e03924f3d13d229de7104283926cf03a0e453a8bf7c546f1ce10cac10a2",
+        "sync_time": "2026-12-17 22:04:51 UTC"
+      },
+      "8bfd4a481ed08e16fa147fadb48123e216eea70f": {
+        "digest": "sha256:26b08d51d556e68d55e7748dbf17fdb972c13508c351f3fe4320a515cd5b4c3a",
+        "sync_time": "2026-12-17 22:05:07 UTC"
+      },
+      "91fb2d764a2e439a100062efe6f8425f7b307a0e": {
+        "digest": "sha256:fb91f662db17e7c79c07146599f7541fa527a0622d31966798a219e47dd02fe5",
+        "sync_time": "2026-12-17 22:05:18 UTC"
+      },
+      "fd5395b5e0e1f6a037f0aa2137a37a9bcec87900": {
+        "digest": "sha256:9555917653c98ddc9ef7ac5b710336e7db59aba70899dafdfd1e60a34c2cbace",
+        "sync_time": "2026-12-17 22:05:30 UTC"
+      },
+      "fe7849c35275ad3d60901f8b72a8a0fd939f40a7": {
+        "digest": "sha256:15151e923e8794c39f5470e2a9ae3e5a8a4e70d34356dc67ae1abe401a0e976e",
+        "sync_time": "2026-12-17 22:05:44 UTC"
       }
     }
   },
