@@ -7718,6 +7718,18 @@
     "synced_releases": [],
     "failed_releases": [
       {
+        "tag": "3.0.1",
+        "pre": "false"
+      },
+      {
+        "tag": "3.0.0",
+        "pre": "false"
+      },
+      {
+        "tag": "2.4.3",
+        "pre": "false"
+      },
+      {
         "tag": "2.4.2",
         "pre": "false"
       },
@@ -7816,18 +7828,6 @@
       {
         "tag": "2.0.0",
         "pre": "false"
-      },
-      {
-        "tag": "3.0.1",
-        "pre": "false"
-      },
-      {
-        "tag": "3.0.0",
-        "pre": "false"
-      },
-      {
-        "tag": "2.4.3",
-        "pre": "false"
       }
     ],
     "synced_images": {
@@ -7860,8 +7860,8 @@
         "sync_time": "2026-11-26 15:46:20 UTC"
       },
       "develop-latest": {
-        "digest": "sha256:eb9e3631c1adeac06398def90756b6067442104bb1f189e3e051da85af401084",
-        "sync_time": "2026-12-16 04:42:59 UTC"
+        "digest": "sha256:47de55032897c3f4dd5f87ebe0711fa340b8da82e92814d457a2d060c00ca560",
+        "sync_time": "2026-12-17 03:41:47 UTC"
       },
       "latest": {
         "digest": "sha256:ff8413e14a27a9fe8052f040801434bbbb3bb86f4c92674d02716010f410ed25",
