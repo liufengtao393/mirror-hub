@@ -3672,6 +3672,22 @@
       "3.9.2-tensorrt": {
         "digest": "sha256:276589871519a0da3da6f4f1f70ec1c3562853a08be842b2175ba45fe40f65c7",
         "sync_time": "2026-11-26 03:27:41 UTC"
+      },
+      "3.10.0-cpu": {
+        "digest": "sha256:58b4d71521eb3e2361662a00777569aafbaf226cd8699d81acd0f3e726743f3f",
+        "sync_time": "2026-12-17 12:42:30 UTC"
+      },
+      "3.10.0-cuda": {
+        "digest": "sha256:7449594dca86033ca2cf08e672290e1ffebc40d6358986d5fea080eaef3c73f9",
+        "sync_time": "2026-12-17 12:43:07 UTC"
+      },
+      "3.10.0-rocm": {
+        "digest": "sha256:aefeea9307c724dce3aa99b30898ff19d6bafa5c2456551f67314a2a6d4cc067",
+        "sync_time": "2026-12-17 12:44:21 UTC"
+      },
+      "3.10.0-tensorrt": {
+        "digest": "sha256:b5dfea4b83527cde96706478e0c2b64be3ca7454b3dc13f39c9d2d76d32a23b6",
+        "sync_time": "2026-12-17 12:45:40 UTC"
       }
     },
     "failed_releases": [],
