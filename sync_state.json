@@ -2443,8 +2443,8 @@
         "sync_time": "2026-12-11 23:10:35 UTC"
       },
       "main": {
-        "digest": "sha256:9bdf83c460cf30c0f6b12f5802cc6e6738db4f81df2dafe5554a1525ea18cfee",
-        "sync_time": "2026-12-16 17:00:20 UTC"
+        "digest": "sha256:56855edd7484f2da03442289d05878551bb5b44137159f483d63b8ef3edc3a6e",
+        "sync_time": "2026-12-17 12:39:01 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:1b511035c17386b9175a9a2423cc0b720c180b07a830dcc81b45a836d1de81b0",
@@ -3257,6 +3257,42 @@
       "fee0b0b6a419d9ffe9c173291265430825d06ddb": {
         "digest": "sha256:a66ce0c05dcf6417cac9285c3cb4b5c641233a134f278981516eae251126774c",
         "sync_time": "2026-12-16 17:00:01 UTC"
+      },
+      "0957e9787b68cb325640ba387f818c3ba555db82": {
+        "digest": "sha256:f8495e662cdd9dfa09006dced2b154229bd72ee65b4db67f62a705b979039e37",
+        "sync_time": "2026-12-17 12:37:13 UTC"
+      },
+      "2a854d36d99083475b885ab8b98b5be4c9b33264": {
+        "digest": "sha256:7bf46a87a3a303225043b3922ec8fce70f7105e11d151d085cc16e7126052ed1",
+        "sync_time": "2026-12-17 12:37:25 UTC"
+      },
+      "695c7e7ee546f469f044f23d36b4ab955c502c1d": {
+        "digest": "sha256:93a4ba133dfbbe3359e6a3a99afde884b8061012400229890633a1c10064a3dc",
+        "sync_time": "2026-12-17 12:37:36 UTC"
+      },
+      "6e1b551ab042b2a31c01ca64b8cf6dcb29084278": {
+        "digest": "sha256:56855edd7484f2da03442289d05878551bb5b44137159f483d63b8ef3edc3a6e",
+        "sync_time": "2026-12-17 12:37:49 UTC"
+      },
+      "809df2ac454857e636b3f005dc8dd7c487ae8d9a": {
+        "digest": "sha256:0a0af69587157100ebea45236d73a89a0e118c679bd19cf9187936ad9d10bc3d",
+        "sync_time": "2026-12-17 12:38:09 UTC"
+      },
+      "da0c0738b626eef63de95d56470d7a9506a9816a": {
+        "digest": "sha256:f981f9e2765e55250798ac60b5714c4de4aa514950d22995de5f41d7519e3cab",
+        "sync_time": "2026-12-17 12:38:20 UTC"
+      },
+      "eb84500e9e2c7483ad479c4a51aa5e197ea06394": {
+        "digest": "sha256:444d2475c72792cc7dba3ae1e4db3817c003f632ddbb645c3b50c3337c958bb6",
+        "sync_time": "2026-12-17 12:38:37 UTC"
+      },
+      "f2e483a01c4842ae5848dd6c0e8b69c9be83fae9": {
+        "digest": "sha256:3da1d60c6e9d51f0075eb2c8bd954159baa7d6cf46c32e95ea810c8070fb48d0",
+        "sync_time": "2026-12-17 12:38:51 UTC"
+      },
+      "feat-apprunner-managed-rat": {
+        "digest": "sha256:f981f9e2765e55250798ac60b5714c4de4aa514950d22995de5f41d7519e3cab",
+        "sync_time": "2026-12-17 12:38:56 UTC"
       }
     }
   },
