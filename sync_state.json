@@ -8396,8 +8396,8 @@
         "sync_time": "2026-11-26 15:50:57 UTC"
       },
       "nightly": {
-        "digest": "sha256:9fc25eef4914f72eda8b416fe30b1f9dfb210ecef77cd395eadfdc443d36c6e5",
-        "sync_time": "2026-12-15 03:52:56 UTC"
+        "digest": "sha256:db72fa7babf79c986298c699786a2219343ee86f05d29ea578963178de77a58d",
+        "sync_time": "2026-12-17 03:54:59 UTC"
       },
       "nightly-20261121-6547aa6": {
         "digest": "sha256:cca736c111238096e16fb25e4a4b4a5309abd51c9a1385c2942ae6a29136808e",
@@ -8494,6 +8494,14 @@
       "nightly-20261214-6f5f0e4": {
         "digest": "sha256:9fc25eef4914f72eda8b416fe30b1f9dfb210ecef77cd395eadfdc443d36c6e5",
         "sync_time": "2026-12-15 03:53:11 UTC"
+      },
+      "nightly-20261216-2c3fb66": {
+        "digest": "sha256:3a77a05564c4ba51171d22492c782d4b0ffbe1c919992b9560aae74026a6f1fa",
+        "sync_time": "2026-12-17 03:55:20 UTC"
+      },
+      "nightly-20261216-d44d596": {
+        "digest": "sha256:db72fa7babf79c986298c699786a2219343ee86f05d29ea578963178de77a58d",
+        "sync_time": "2026-12-17 03:55:25 UTC"
       }
     },
     "failed_releases": [
