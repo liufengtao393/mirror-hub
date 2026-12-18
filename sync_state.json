@@ -16500,7 +16500,8 @@
         "archived_at": "2026-12-13 02:18:31 UTC",
         "reason": "Confirmed HTTP 404 & no public mirror"
       }
-    ]
+    ],
+    "history_completed": true
   },
   "verysync": {
     "gh_src": "Jonnyan404/verysync",
