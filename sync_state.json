@@ -10176,7 +10176,8 @@
       "1.0.6",
       "1.0.7",
       "1.0.7-preview.1",
-      "1.1.0-preview.1"
+      "1.1.0-preview.1",
+      "1.1.0-preview.2"
     ],
     "failed_releases": [
       {
@@ -10184,7 +10185,7 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-12-13 23:53:24 UTC",
+    "last_sync_time": "2026-12-18 00:55:02 UTC",
     "synced_images": {
       "1.0.5": {
         "digest": "sha256:b81d16a90ee25bd9511280127ca1471788c6e874cf0f0da759645f46b2dc1d74",
@@ -10225,6 +10226,14 @@
       "latest-glibc": {
         "digest": "sha256:a5d5067b6461a2b027df02984cd939947b154ad58ca3e05d5f141193c81a53de",
         "sync_time": "2026-11-26 16:15:51 UTC"
+      },
+      "1.1.0-preview.2": {
+        "digest": "sha256:a290febf4140d508415685840eb05d17db732bd7c9383dd58ba66414dc3b5807",
+        "sync_time": "2026-12-18 00:55:16 UTC"
+      },
+      "1.1.0-preview.2-glibc": {
+        "digest": "sha256:f7deb06e094e1c378b821988a2ca7c9cde1a763e1b959fa85b5582fc1baab28a",
+        "sync_time": "2026-12-18 00:55:33 UTC"
       }
     },
     "history_completed": true
