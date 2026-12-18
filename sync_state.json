@@ -5639,357 +5639,10 @@
     "baseline_time": "2026-11-26T13:29:17Z",
     "synced_releases": [
       "v1.5.7-rc.2",
+      "v1.6.0-beta.1",
       "v2.0.11"
     ],
     "failed_releases": [
-      {
-        "tag": "v0.8.18",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.17",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.16",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.15",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.13",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.12",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.11",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.10",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.8.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.16",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.15",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.14",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.13",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.12",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.11",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.10",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.7.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.14",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.13",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.12",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.11",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.10",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.6.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.5.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.4.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.3.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.9",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.2.0",
-        "pre": "false"
-      },
       {
         "tag": "v2.2.8",
         "pre": "false"
@@ -6423,10 +6076,6 @@
         "pre": "true"
       },
       {
-        "tag": "v1.6.0-beta.1",
-        "pre": "true"
-      },
-      {
         "tag": "v1.5.7",
         "pre": "false"
       },
@@ -6837,9 +6486,357 @@
       {
         "tag": "v0.8.19",
         "pre": "false"
+      },
+      {
+        "tag": "v0.8.18",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.17",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.16",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.15",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.13",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.12",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.11",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.10",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.8.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.16",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.15",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.14",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.13",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.12",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.11",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.10",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.7.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.14",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.13",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.12",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.11",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.10",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.6.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.5.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.4.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.3.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.9",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.8",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.6",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v0.2.0",
+        "pre": "false"
       }
     ],
-    "last_sync_time": "2026-11-27 02:55:37 UTC"
+    "last_sync_time": "2026-12-18 00:23:12 UTC"
   },
   "cherry-studio-app": {
     "gh_src": "CherryHQ/cherry-studio-app",
