@@ -16485,20 +16485,20 @@
     "history_completed": true,
     "synced_images": {
       "beta": {
-        "digest": "sha256:131f9592342cba863d65ca27cd68da1ad1dedce5474353e21dcbc4ed5e1b35aa",
-        "sync_time": "2026-12-12 02:42:53 UTC"
+        "digest": "sha256:195574121bf836160657830ad9b4e0d33d8088381df14a590276b3ca59459a18",
+        "sync_time": "2026-12-18 15:55:37 UTC"
       },
       "beta-aio": {
-        "digest": "sha256:25305bf24afbf5b759eacb9a4128e66ce32b054dec40d9e0d5002e451f4fb879",
-        "sync_time": "2026-12-12 02:43:18 UTC"
+        "digest": "sha256:153caf16e0a7f425bc3f770caa71fdb4dfe6655ee77adf1c2503bd38a5682c01",
+        "sync_time": "2026-12-18 15:56:10 UTC"
       },
       "beta-aria2": {
-        "digest": "sha256:116e0aaea977649e3ad94f654b148b38a9cd94a6d3744e5f350980727e370e25",
-        "sync_time": "2026-12-12 02:43:41 UTC"
+        "digest": "sha256:5939014baa767268cef485c7b600323a622567d6bc12e7ebf3580ffdf7c436d9",
+        "sync_time": "2026-12-18 15:56:34 UTC"
       },
       "beta-ffmpeg": {
-        "digest": "sha256:f91f15ca02813a98646a1700d5d1558875e20ad33f744e3fd2c02373ff58f1ce",
-        "sync_time": "2026-12-12 02:44:08 UTC"
+        "digest": "sha256:52c9acd90ebae28c0cee73a132242070e1505fdcd61f281d95e8ef08b9e6dd01",
+        "sync_time": "2026-12-18 15:57:01 UTC"
       },
       "latest": {
         "digest": "sha256:a014c4d7c9ea4960a57eb22d0541c1753d141016846e8e0f67f3547d573d4547",
