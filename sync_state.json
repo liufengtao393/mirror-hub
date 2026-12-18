@@ -7857,12 +7857,16 @@
         "sync_time": "2026-11-26 15:35:06 UTC"
       },
       "latest": {
-        "digest": "sha256:f843d5aa8daa3bf6556a2e5ef210658af1b3c2103fba59010fb000cbdb770759",
-        "sync_time": "2026-11-26 15:35:11 UTC"
+        "digest": "sha256:21ad9b7518dce838a8c858a642405b2341f1f795b0ac5f5f98e4c89fbdde9d11",
+        "sync_time": "2026-12-18 14:31:53 UTC"
       },
       "2026.08.2": {
         "digest": "sha256:4b760f0d25471fb49707d515f161d9d36b49c88e7ecbe25eded774af385be5a9",
         "sync_time": "2026-11-26 18:16:55 UTC"
+      },
+      "2026.12.0": {
+        "digest": "sha256:21ad9b7518dce838a8c858a642405b2341f1f795b0ac5f5f98e4c89fbdde9d11",
+        "sync_time": "2026-12-18 14:31:48 UTC"
       }
     }
   },
