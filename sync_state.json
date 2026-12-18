@@ -15571,8 +15571,8 @@
         "sync_time": "2026-11-26 16:59:17 UTC"
       },
       "canary": {
-        "digest": "sha256:f24d24fdd850f309f3fc2d575040f0f6673edea868e7a1695118e241ba73f926",
-        "sync_time": "2026-12-18 02:22:27 UTC"
+        "digest": "sha256:5aad6ade3cec3d5623599ebafac2392378aed7df35dba46bc0266cb415f98d7d",
+        "sync_time": "2026-12-18 15:50:00 UTC"
       },
       "stable": {
         "digest": "sha256:544d36b5f2a0747addb16e320bd601fddf626e29d71ddcbd371c3443c2636274",
