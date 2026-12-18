@@ -10809,6 +10809,8 @@
     "last_repo_push": "2026-11-26T22:38:29Z",
     "baseline_time": "2026-11-26T16:24:55Z",
     "synced_releases": [
+      "v0.1.0",
+      "v0.1.1",
       "v0.1.2",
       "v0.1.3",
       "v0.10.0",
@@ -10951,14 +10953,6 @@
     ],
     "failed_releases": [
       {
-        "tag": "v0.1.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.1.0",
-        "pre": "true"
-      },
-      {
         "tag": "null",
         "pre": ""
       }
@@ -11045,7 +11039,7 @@
         "sync_time": "2026-11-27 18:02:38 UTC"
       }
     },
-    "last_sync_time": "2026-12-17 04:12:24 UTC"
+    "last_sync_time": "2026-12-18 00:57:14 UTC"
   },
   "proxmonitor": {
     "gh_src": "Fanju6/ProxMonitor",
