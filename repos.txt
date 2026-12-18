@@ -429,15 +429,15 @@ SideStore/SideStore | none | sidestore | 10
 # ==============================================================================
 # 十二、聊天机器人框架与即时通讯协议
 # ==============================================================================
-# X. 跨平台聊天机器人框架 - 支持官方 QQ、Telegram 等多协议适配及插件市场的机器人开发框架
+# 1. 跨平台聊天机器人框架 - 支持官方 QQ、Telegram 等多协议适配及插件市场的机器人开发框架
 # 源仓库 | 镜像地址 | 目标仓库 | 标签数量
 LuckyLilliaDev/LuckyLilliaBot | none | luckylilliabot | 10
 
-# X. NTQQ 机器人协议端 - 基于 NTQQ 的现代化 OneBot 协议实现（历史归档版，Docker 镜像需通过 Release 的 tar 包手动导入）
+# 2. NTQQ 机器人协议端 - 基于 NTQQ 的现代化 OneBot 协议实现（历史归档版，Docker 镜像需通过 Release 的 tar 包手动导入）
 # 源仓库 | 镜像地址 | 目标仓库 | 标签数量
 XingYunStar/NapCatQQ | none | napcatqq | 10
 
-# X. 跨平台聊天机器人框架 - 支持 QQ、Telegram、飞书、Discord 等多平台及海量插件生态的机器人框架
+# 3. 跨平台聊天机器人框架 - 支持 QQ、Telegram、飞书、Discord 等多平台及海量插件生态的机器人框架
 # 源仓库 | 镜像地址 | 目标仓库 | 标签数量
 koishijs/koishi | koishijs/koishi | koishi | 10
 
