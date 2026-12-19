@@ -19792,8 +19792,12 @@
         "sync_time": "2026-11-27 05:03:01 UTC"
       },
       "latest": {
-        "digest": "sha256:4682a379f3b420afcbe0439ae2a78b2641748a96df60b9cfbec9600c804885fe",
-        "sync_time": "2026-11-27 05:03:04 UTC"
+        "digest": "sha256:28f5bb49c3805274c02f9993d166c0fa3c8df3ea13f38391c32942abea31b235",
+        "sync_time": "2026-12-19 15:31:58 UTC"
+      },
+      "2.8.3": {
+        "digest": "sha256:28f5bb49c3805274c02f9993d166c0fa3c8df3ea13f38391c32942abea31b235",
+        "sync_time": "2026-12-19 15:31:54 UTC"
       }
     }
   },
