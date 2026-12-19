@@ -23799,6 +23799,10 @@
     "synced_releases": [],
     "failed_releases": [
       {
+        "tag": "v1.114.2",
+        "pre": "false"
+      },
+      {
         "tag": "v1.116.0-dev.1",
         "pre": "true"
       },
