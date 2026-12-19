@@ -1223,7 +1223,7 @@
   "teable-deployment": {
     "gh_src": "teableio/teable-deployment",
     "docker_src": "none",
-    "last_repo_push": "2026-12-17T03:06:54Z",
+    "last_repo_push": "2026-12-19T07:27:08Z",
     "baseline_time": "2026-11-26T03:13:46Z",
     "synced_releases": [
       "v2026.10.0",
@@ -1294,6 +1294,8 @@
       "v2026.12.18",
       "v2026.12.19",
       "v2026.12.2",
+      "v2026.12.20",
+      "v2026.12.21",
       "v2026.12.3",
       "v2026.12.4",
       "v2026.12.5",
@@ -1418,7 +1420,7 @@
       "v2026.9.9"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-16 02:05:37 UTC",
+    "last_sync_time": "2026-12-19 11:34:36 UTC",
     "history_completed": true
   },
   "dify-api": {
