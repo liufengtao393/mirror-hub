@@ -3944,6 +3944,7 @@
       "3.1.1",
       "3.1.2",
       "3.10.0",
+      "3.10.1",
       "3.2.0",
       "3.3.0",
       "3.3.1",
@@ -4025,10 +4026,26 @@
       "3.10.0-tensorrt": {
         "digest": "sha256:b5dfea4b83527cde96706478e0c2b64be3ca7454b3dc13f39c9d2d76d32a23b6",
         "sync_time": "2026-12-17 12:45:40 UTC"
+      },
+      "3.10.1-cpu": {
+        "digest": "sha256:3b7ec7865fdb52076ab89775bf29f0f9ca603a81a4b1f1f493150777002f29f4",
+        "sync_time": "2026-12-19 21:10:36 UTC"
+      },
+      "3.10.1-cuda": {
+        "digest": "sha256:c2d786c57470ec3b312afa31224456d6b877296272dcca8689be12ee51bf3d36",
+        "sync_time": "2026-12-19 21:10:58 UTC"
+      },
+      "3.10.1-rocm": {
+        "digest": "sha256:8516bb50c0218c266e7ff3076257e1ccad01e5fc4bdde6ad7c6222f1ee5943c3",
+        "sync_time": "2026-12-19 21:11:42 UTC"
+      },
+      "3.10.1-tensorrt": {
+        "digest": "sha256:16116fee0318afe6c04ea275d99d661ea555c2cb363a58fee8226075e92b29bf",
+        "sync_time": "2026-12-19 21:12:45 UTC"
       }
     },
     "failed_releases": [],
-    "last_sync_time": "2026-12-17 00:08:07 UTC"
+    "last_sync_time": "2026-12-19 21:10:15 UTC"
   },
   "one-api": {
     "gh_src": "songquanpeng/one-api",
