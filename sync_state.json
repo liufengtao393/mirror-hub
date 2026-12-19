@@ -10870,16 +10870,16 @@
         "sync_time": "2026-12-19 13:18:08 UTC"
       },
       "mainline-perl": {
-        "digest": "sha256:bfc177eb8c0238c163379ee0ea1d285b802dd8ab2ca6b7596cdc383a83d271b9",
-        "sync_time": "2026-12-19 13:17:44 UTC"
+        "digest": "sha256:80e849af5c4451783be37d205560e6f731b34db6e2c01b69961dd874f29f56e8",
+        "sync_time": "2026-12-19 23:32:04 UTC"
       },
       "mainline-trixie-perl": {
-        "digest": "sha256:bfc177eb8c0238c163379ee0ea1d285b802dd8ab2ca6b7596cdc383a83d271b9",
-        "sync_time": "2026-12-19 13:17:53 UTC"
+        "digest": "sha256:80e849af5c4451783be37d205560e6f731b34db6e2c01b69961dd874f29f56e8",
+        "sync_time": "2026-12-19 23:32:10 UTC"
       },
       "perl": {
-        "digest": "sha256:bfc177eb8c0238c163379ee0ea1d285b802dd8ab2ca6b7596cdc383a83d271b9",
-        "sync_time": "2026-12-19 13:17:57 UTC"
+        "digest": "sha256:80e849af5c4451783be37d205560e6f731b34db6e2c01b69961dd874f29f56e8",
+        "sync_time": "2026-12-19 23:32:17 UTC"
       },
       "stable-alpine": {
         "digest": "sha256:f0727776f9401cbf050049551a438f4a5343b007220b14c9432af54a0bb9a849",
@@ -10890,16 +10890,16 @@
         "sync_time": "2026-12-11 01:37:15 UTC"
       },
       "stable-perl": {
-        "digest": "sha256:8656bfa7ff92e1440cc1140e6e06a5614eed1655a2cc556f5a621a43e32bc102",
-        "sync_time": "2026-12-19 13:18:14 UTC"
+        "digest": "sha256:f90d4369cea0803729479fb13a756e0104c8f7edc35573197197e4e263e7b458",
+        "sync_time": "2026-12-19 23:32:26 UTC"
       },
       "stable-trixie-perl": {
-        "digest": "sha256:8656bfa7ff92e1440cc1140e6e06a5614eed1655a2cc556f5a621a43e32bc102",
-        "sync_time": "2026-12-19 13:18:22 UTC"
+        "digest": "sha256:f90d4369cea0803729479fb13a756e0104c8f7edc35573197197e4e263e7b458",
+        "sync_time": "2026-12-19 23:32:33 UTC"
       },
       "trixie-perl": {
-        "digest": "sha256:bfc177eb8c0238c163379ee0ea1d285b802dd8ab2ca6b7596cdc383a83d271b9",
-        "sync_time": "2026-12-19 13:18:30 UTC"
+        "digest": "sha256:80e849af5c4451783be37d205560e6f731b34db6e2c01b69961dd874f29f56e8",
+        "sync_time": "2026-12-19 23:32:39 UTC"
       },
       "1.30-alpine-slim": {
         "digest": "sha256:2192246648c6f5e77d39051cc572201eca0eb006a4bad0347eeab4768415b682",
@@ -10988,6 +10988,22 @@
       "mainline-trixie": {
         "digest": "sha256:d7651a0bea498cc758e97b83fd83bfd43971169f4a5ef8009ccda1cec48813e7",
         "sync_time": "2026-12-19 13:17:48 UTC"
+      },
+      "1.31-perl": {
+        "digest": "sha256:80e849af5c4451783be37d205560e6f731b34db6e2c01b69961dd874f29f56e8",
+        "sync_time": "2026-12-19 23:31:37 UTC"
+      },
+      "1.31-trixie-perl": {
+        "digest": "sha256:80e849af5c4451783be37d205560e6f731b34db6e2c01b69961dd874f29f56e8",
+        "sync_time": "2026-12-19 23:31:44 UTC"
+      },
+      "1.31.11-perl": {
+        "digest": "sha256:18ebabc564bee4b7b408e897ff699edb4bc8e5ca85a0e9eaa57e8a255c19c69c",
+        "sync_time": "2026-12-19 23:31:50 UTC"
+      },
+      "1.31.11-trixie-perl": {
+        "digest": "sha256:18ebabc564bee4b7b408e897ff699edb4bc8e5ca85a0e9eaa57e8a255c19c69c",
+        "sync_time": "2026-12-19 23:31:56 UTC"
       }
     }
   },
