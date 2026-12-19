@@ -1161,8 +1161,8 @@
     "last_sync_time": "2026-12-16 02:04:57 UTC",
     "synced_images": {
       "latest": {
-        "digest": "sha256:f83e60106b92320a6f69ac437be8ae1a3f39c4013e754b2ab2e644838f7345fa",
-        "sync_time": "2026-12-16 02:05:17 UTC"
+        "digest": "sha256:ae0689258a3f321e5b6c24fc2df7f8e0f1d9cacec46a2c8fc8c78d4706d7dacd",
+        "sync_time": "2026-12-19 07:56:18 UTC"
       },
       "buildcache": {
         "digest": "sha256:fcb4584df396c162ee5ab20e7a4c77cfb988aa892a84fc04fb896484ebd54864",
