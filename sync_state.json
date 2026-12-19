@@ -17402,6 +17402,21 @@
     "baseline_time": "2026-11-27T04:03:21Z",
     "synced_releases": [
       "stirling-pdf-chart-1.0.1",
+      "v0.19.1",
+      "v0.20.0",
+      "v0.20.1",
+      "v0.20.2",
+      "v0.21.0",
+      "v0.22.0",
+      "v0.22.1",
+      "v0.22.2",
+      "v0.22.3",
+      "v0.22.4",
+      "v0.22.5",
+      "v0.22.6",
+      "v0.22.7",
+      "v0.22.8",
+      "v0.23.0",
       "v0.23.1",
       "v0.24.0",
       "v0.24.1",
@@ -17538,66 +17553,6 @@
     ],
     "failed_releases": [
       {
-        "tag": "v0.23.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.22.8",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.22.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.22.6",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.22.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.22.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.22.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.22.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.22.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.22.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.21.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.20.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.20.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.20.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v0.19.1",
-        "pre": "false"
-      },
-      {
         "tag": "v0.19.0",
         "pre": "false"
       },
@@ -17606,7 +17561,7 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-12-18 16:16:35 UTC",
+    "last_sync_time": "2026-12-19 03:15:10 UTC",
     "synced_images": {
       "3.5.0": {
         "digest": "sha256:f5a38801f2dd551c26d0089ee3ea48d86a565e3adb414cb31e974bc9562cb48a",
@@ -17621,8 +17576,8 @@
         "sync_time": "2026-11-27 04:08:33 UTC"
       },
       "alpha": {
-        "digest": "sha256:1f792da6849c51132753647d3fd43290cc01fb8c2883c4ab0d78e72daa0317aa",
-        "sync_time": "2026-12-18 16:17:02 UTC"
+        "digest": "sha256:9af83b361b066935b6a7e097ff604c3b10e40ead230eabad6c1f09401334ab49",
+        "sync_time": "2026-12-19 03:15:29 UTC"
       },
       "latest": {
         "digest": "sha256:0f41c2a866925e049394adcc1cd00347501038ee30cacddf4b3a74fb0aae9660",
