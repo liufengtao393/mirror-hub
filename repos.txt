@@ -440,4 +440,5 @@ XingYunStar/NapCatQQ | none | napcatqq | 10
 # 3. 跨平台聊天机器人框架 - 支持 QQ、Telegram、飞书、Discord 等多平台及海量插件生态的机器人框架
 # 源仓库 | 镜像地址 | 目标仓库 | 标签数量
 koishijs/koishi | koishijs/koishi | koishi | 10
+Rodert/qq-versions | none | qq-versions | 10
 
