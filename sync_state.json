@@ -20851,6 +20851,15 @@
     "last_repo_push": "2026-11-26T22:15:59Z",
     "baseline_time": "2026-11-27T05:24:09Z",
     "synced_releases": [
+      "0.5",
+      "1.81",
+      "1.82",
+      "1.83",
+      "1.90",
+      "1.91",
+      "1.92",
+      "1.93",
+      "2.00",
       "2.01",
       "2.02",
       "2.03",
@@ -20929,7 +20938,7 @@
       "4.1.5"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-13 02:01:17 UTC",
+    "last_sync_time": "2026-12-19 15:46:11 UTC",
     "synced_images": {
       "4.1.0": {
         "digest": "sha256:3f75efdb5203efb4daecec06f1ecd728b488fc537651df0ba7dca94a3e39b6e4",
@@ -20952,10 +20961,11 @@
         "sync_time": "2026-11-27 05:25:08 UTC"
       },
       "latest": {
-        "digest": "sha256:3a8ecd4ebbc9ec657ccddba674a067db20eb28a25d61146698580d724599c7cb",
-        "sync_time": "2026-11-27 05:25:12 UTC"
+        "digest": "sha256:1e4550fd5a2ad828a77b80f7ebdebf1d28d1b442f6047a9dd4c307e4a3666a2a",
+        "sync_time": "2026-12-19 15:46:28 UTC"
       }
-    }
+    },
+    "history_completed": true
   },
   "xunlei": {
     "gh_src": "cnk3x/xunlei",
