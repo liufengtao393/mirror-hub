@@ -21035,8 +21035,8 @@
     "synced_releases": [],
     "synced_images": {
       "latest": {
-        "digest": "sha256:356aaa6fe19ecd22fc9f5b9613e72796992a051992388d373ef2780969f1a203",
-        "sync_time": "2026-12-13 02:01:55 UTC"
+        "digest": "sha256:f4f83f25fd248791bcc552c6a56b830229656262021be13ed7c25e9b2b45b848",
+        "sync_time": "2026-12-19 15:46:53 UTC"
       }
     }
   },
