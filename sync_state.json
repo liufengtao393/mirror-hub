@@ -22674,7 +22674,13 @@
       "v2.8.2",
       "v2.8.0"
     ],
-    "history_completed": true
+    "history_completed": true,
+    "failed_releases": [
+      {
+        "tag": "v2.11.38",
+        "pre": "false"
+      }
+    ]
   },
   "ffmpeg": {
     "gh_src": "FFmpeg/FFmpeg",
