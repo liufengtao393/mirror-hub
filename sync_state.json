@@ -10433,12 +10433,12 @@
     ],
     "failed_releases": [
       {
-        "tag": "null",
-        "pre": ""
-      },
-      {
         "tag": "1.1.0",
         "pre": "false"
+      },
+      {
+        "tag": "null",
+        "pre": ""
       }
     ],
     "last_sync_time": "2026-12-18 00:55:02 UTC",
