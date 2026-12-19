@@ -16862,6 +16862,10 @@
       "11.1.0.11723-ls142",
       "11.1.0.11723-ls143",
       "11.1.0.11723-ls144",
+      "11.1.0.11723-ls89",
+      "11.1.0.11723-ls90",
+      "11.1.0.11723-ls91",
+      "11.1.0.11723-ls92",
       "11.1.0.11723-ls93",
       "11.1.0.11723-ls94",
       "11.1.0.11723-ls95",
@@ -16877,6 +16881,17 @@
       "12.1.2.29183-1-ls201",
       "12.1.2.29183-1-ls202",
       "12.1.2.29183-1-ls203",
+      "chinese-2024-12-13-ls85",
+      "chinese-2024-12-13-ls86",
+      "chinese-2024-12-20-ls87",
+      "chinese-2024-12-20-ls88",
+      "chinese-2024-12-27-ls89",
+      "chinese-2025-01-03-ls90",
+      "chinese-2025-01-03-ls91",
+      "chinese-2025-01-10-ls92",
+      "chinese-2025-01-10-ls93",
+      "chinese-2025-01-17-ls94",
+      "chinese-2025-01-19-ls95",
       "chinese-2025-01-24-ls96",
       "chinese-2025-01-24-ls97",
       "chinese-2025-01-31-ls100",
@@ -16925,66 +16940,6 @@
       "chinese-2025-07-12-ls141"
     ],
     "failed_releases": [
-      {
-        "tag": "chinese-2025-01-19-ls95",
-        "pre": "true"
-      },
-      {
-        "tag": "chinese-2025-01-17-ls94",
-        "pre": "true"
-      },
-      {
-        "tag": "11.1.0.11723-ls92",
-        "pre": "false"
-      },
-      {
-        "tag": "chinese-2025-01-10-ls93",
-        "pre": "true"
-      },
-      {
-        "tag": "chinese-2025-01-10-ls92",
-        "pre": "true"
-      },
-      {
-        "tag": "11.1.0.11723-ls91",
-        "pre": "false"
-      },
-      {
-        "tag": "chinese-2025-01-03-ls91",
-        "pre": "true"
-      },
-      {
-        "tag": "chinese-2025-01-03-ls90",
-        "pre": "true"
-      },
-      {
-        "tag": "chinese-2024-12-27-ls89",
-        "pre": "true"
-      },
-      {
-        "tag": "11.1.0.11723-ls90",
-        "pre": "false"
-      },
-      {
-        "tag": "chinese-2024-12-20-ls88",
-        "pre": "true"
-      },
-      {
-        "tag": "chinese-2024-12-20-ls87",
-        "pre": "true"
-      },
-      {
-        "tag": "11.1.0.11723-ls89",
-        "pre": "false"
-      },
-      {
-        "tag": "chinese-2024-12-13-ls86",
-        "pre": "true"
-      },
-      {
-        "tag": "chinese-2024-12-13-ls85",
-        "pre": "true"
-      },
       {
         "tag": "chinese-2024-12-10-ls84",
         "pre": "true"
@@ -17246,7 +17201,7 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-12-18 16:04:45 UTC",
+    "last_sync_time": "2026-12-19 03:08:29 UTC",
     "synced_images": {
       "chinese-2025-07-11-ls137": {
         "digest": "sha256:47ef90057a7b19e19e3add9e88849e1da480f5480814fe7c2e89f689139fd7c7",
