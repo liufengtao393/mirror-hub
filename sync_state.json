@@ -18013,218 +18013,6 @@
     "synced_releases": [],
     "failed_releases": [
       {
-        "tag": "0.4.16",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.15",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.14",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.13",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.12",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.11",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.10",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.9",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.8",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.7",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.6",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.5",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.4",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.3",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.2",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.1",
-        "pre": "false"
-      },
-      {
-        "tag": "0.4.0",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.11",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.10",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.9",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.7",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.6",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.5",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.4",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.3",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.2",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.1",
-        "pre": "false"
-      },
-      {
-        "tag": "0.3.0",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.31",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.30",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.29",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.28",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.27",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.26",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.25",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.23",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.22",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.21",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.20",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.19",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.18",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.17",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.7",
-        "pre": "false"
-      },
-      {
-        "tag": "0.2.0",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.0.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.7.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.7",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.5",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.4",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.3",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.2",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.1.1",
-        "pre": "false"
-      },
-      {
-        "tag": "v1.1",
-        "pre": "false"
-      },
-      {
         "tag": "null",
         "pre": ""
       },
@@ -19015,6 +18803,218 @@
       {
         "tag": "0.4.17",
         "pre": "false"
+      },
+      {
+        "tag": "0.4.16",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.15",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.14",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.13",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.12",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.11",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.10",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.9",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.8",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.7",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.6",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.5",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.4",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.3",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.2",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.1",
+        "pre": "false"
+      },
+      {
+        "tag": "0.4.0",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.11",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.10",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.9",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.7",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.6",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.5",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.4",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.3",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.2",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.1",
+        "pre": "false"
+      },
+      {
+        "tag": "0.3.0",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.31",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.30",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.29",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.28",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.27",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.26",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.25",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.23",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.22",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.21",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.20",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.19",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.18",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.17",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.7",
+        "pre": "false"
+      },
+      {
+        "tag": "0.2.0",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.0.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.7.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.7",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.5",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.4",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.3",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.2",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.1.1",
+        "pre": "false"
+      },
+      {
+        "tag": "v1.1",
+        "pre": "false"
       }
     ],
     "synced_images": {
@@ -19039,20 +19039,20 @@
         "sync_time": "2026-11-27 04:43:56 UTC"
       },
       "host": {
-        "digest": "sha256:b6d280ca2d698fb2ee215de710e24291210b9f20b1491b8b8a754d6e53d7fc5e",
-        "sync_time": "2026-12-13 01:29:28 UTC"
+        "digest": "sha256:0de3aca02d9a7669fef24adb5a79cb9bf52778ec8d3a5bbc3bc16594c01171c5",
+        "sync_time": "2026-12-19 04:07:22 UTC"
       },
       "hostmode": {
-        "digest": "sha256:b6d280ca2d698fb2ee215de710e24291210b9f20b1491b8b8a754d6e53d7fc5e",
-        "sync_time": "2026-12-13 01:29:32 UTC"
+        "digest": "sha256:0de3aca02d9a7669fef24adb5a79cb9bf52778ec8d3a5bbc3bc16594c01171c5",
+        "sync_time": "2026-12-19 04:07:27 UTC"
       },
       "latest": {
-        "digest": "sha256:8a53bf9da4953b10916a6189c9c04c349666bcd05b2b8ad1fc4bd6c1ce232fa6",
-        "sync_time": "2026-12-13 01:29:36 UTC"
+        "digest": "sha256:c42f999998abd224fc94a00d171913763ce7041ff92efb1d53ffb9a55e94657a",
+        "sync_time": "2026-12-19 04:07:31 UTC"
       },
       "native": {
-        "digest": "sha256:4e25e34a86e4c80f26eb1c0fbf28ee111cc6a9d92c28a5d54035f2ab63e28814",
-        "sync_time": "2026-12-13 01:29:48 UTC"
+        "digest": "sha256:06ac7e98f217643b18e80b03f7017c6209fb1dab3e22b66fa368917412319724",
+        "sync_time": "2026-12-19 04:07:43 UTC"
       },
       "native-host": {
         "digest": "sha256:25f60e38d4d2576e3259edffa6dde1ce96394710b5f4fb35580b0981c788aaf3",
@@ -19085,6 +19085,14 @@
       "1.143.1": {
         "digest": "sha256:8a53bf9da4953b10916a6189c9c04c349666bcd05b2b8ad1fc4bd6c1ce232fa6",
         "sync_time": "2026-12-13 01:29:09 UTC"
+      },
+      "1.144.0": {
+        "digest": "sha256:ed2998c3988b1e65ef3dc0b822240a250c7168dfbbcda40daa8da570f02ed718",
+        "sync_time": "2026-12-19 04:06:57 UTC"
+      },
+      "1.145.0": {
+        "digest": "sha256:c42f999998abd224fc94a00d171913763ce7041ff92efb1d53ffb9a55e94657a",
+        "sync_time": "2026-12-19 04:07:09 UTC"
       }
     }
   },
