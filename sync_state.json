@@ -22343,6 +22343,7 @@
       "v3.10.0",
       "v3.10.2",
       "v3.11.0",
+      "v3.12.0",
       "v3.2.0",
       "v3.2.5",
       "v3.2.6",
@@ -22361,11 +22362,11 @@
       "v3.9.0"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-11-27 19:47:38 UTC",
+    "last_sync_time": "2026-12-19 16:02:01 UTC",
     "synced_images": {
       "latest": {
-        "digest": "sha256:1628adbd9bed680d25d6f714bef4a20f132105f4612ea294952f6665dad32e5b",
-        "sync_time": "2026-11-27 05:39:17 UTC"
+        "digest": "sha256:5c7afa4188dcc2220b3f8a19993b0a8c8f9ff1804803259d3dad2595bc7c9ed5",
+        "sync_time": "2026-12-19 16:02:07 UTC"
       },
       "v3.10.0": {
         "digest": "sha256:ef90d07ea00cf3b76bcd37e7c5025d73788dc188894c6a741c22776a83c2c556",
