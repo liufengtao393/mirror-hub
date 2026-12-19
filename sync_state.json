@@ -19807,10 +19807,11 @@
     "last_repo_push": "2026-11-26T04:53:51Z",
     "baseline_time": "2026-11-27T05:03:10Z",
     "synced_releases": [
-      "v1.0.0"
+      "v1.0.0",
+      "v1.1.0"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-11-27 05:03:15 UTC",
+    "last_sync_time": "2026-12-19 15:32:09 UTC",
     "history_completed": true
   },
   "komga": {
