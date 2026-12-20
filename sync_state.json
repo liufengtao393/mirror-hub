@@ -30913,7 +30913,21 @@
   },
   "locus": {
     "gh_src": "ChrisMack32/Locus",
-    "docker_src": "none"
+    "docker_src": "none",
+    "baseline_time": "2026-12-20T16:08:31Z",
+    "synced_releases": [
+      "{",
+      "\t\"message\": \"API rate limit exceeded for user ID 203526171. If you reach out to GitHub Support for help, please include the request ID 0440:2E2DF0:970E8D:1AECF29:6B27FD7F and timestamp 2026-12-20 16:08:31 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\\/\\/docs.github.com\\/en\\/site-policy\\/github-terms\\/github-terms-of-service)\",",
+      "\t\"documentation_url\": \"https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting\",",
+      "\t\"status\": \"403\"",
+      "}"
+    ],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "sidestore": {
     "gh_src": "SideStore/SideStore",
