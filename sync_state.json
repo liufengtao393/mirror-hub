@@ -19669,12 +19669,17 @@
       "v0.9.2",
       "v0.9.3"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-12-19 15:27:56 UTC",
     "synced_images": {
       "develop": {
-        "digest": "sha256:0dd5a8b7669d03edee54f0e7615182404a650ee089762130ae0a0e40cdbd6298",
-        "sync_time": "2026-12-19 15:28:16 UTC"
+        "digest": "sha256:5503f6cbfb946a4b21930ae5516d9c7ee5c77b8a143a5c847d58f3b93b5ed767",
+        "sync_time": "2026-12-20 15:21:02 UTC"
       },
       "latest": {
         "digest": "sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4",
@@ -19717,8 +19722,8 @@
         "sync_time": "2026-11-27 19:24:08 UTC"
       },
       "pr-6222": {
-        "digest": "sha256:8d6b979e87c30a2c6c7123268eb5319a41884f1337ca2cc291c0d6ed90b8e222",
-        "sync_time": "2026-12-19 15:28:39 UTC"
+        "digest": "sha256:07c461f8d22df67b37bc37efb52a4a8cf55c35151570721759813e9092846c1d",
+        "sync_time": "2026-12-20 15:21:22 UTC"
       },
       "pr-6473": {
         "digest": "sha256:470315b073251b176a9c3c0d06574e84200fbe594a71c6b3f06e4cf6028fcac1",
@@ -19821,8 +19826,32 @@
         "sync_time": "2026-12-19 15:31:01 UTC"
       },
       "pr-6778": {
-        "digest": "sha256:46237948e92a606f225f98c4b4549ee39c6f73ad802798b0eeb020d2c64756a2",
-        "sync_time": "2026-12-19 15:31:23 UTC"
+        "digest": "sha256:bec38e707c70e4de9af625a1b2688ee4421776428fed341ecea02d5371ab1a6f",
+        "sync_time": "2026-12-20 15:22:28 UTC"
+      },
+      "pr-6726": {
+        "digest": "sha256:ff24ae31b6a6247f1d3ed0f3c55d6795a071e2efe986a9b055f62f7d79a034e9",
+        "sync_time": "2026-12-20 15:21:46 UTC"
+      },
+      "pr-6751": {
+        "digest": "sha256:ea7160e7844067f6db54398f705aaf2d459575beb911204deadf5931c862c1ee",
+        "sync_time": "2026-12-20 15:22:06 UTC"
+      },
+      "pr-6783": {
+        "digest": "sha256:a3e4d8dcd4519e2f01598985aaf4b3ad5342c4e1a223478db3a614374c62d64b",
+        "sync_time": "2026-12-20 15:22:49 UTC"
+      },
+      "pr-6784": {
+        "digest": "sha256:527fcea812978f447a30cf3aebf51f4f9a638a13d0cb3566ae919ccb37d800e5",
+        "sync_time": "2026-12-20 15:23:07 UTC"
+      },
+      "pr-6785": {
+        "digest": "sha256:b60f15f78204c66a296191f2fa3005cf4e334ef3b0a9b231aba19251c641bab7",
+        "sync_time": "2026-12-20 15:23:29 UTC"
+      },
+      "pr-6788": {
+        "digest": "sha256:5f0caf23c3f8464a30b1a7c539a01d30d815b0bfad1479d13d8ca769879fce8e",
+        "sync_time": "2026-12-20 15:23:48 UTC"
       }
     }
   },
