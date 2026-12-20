@@ -19906,7 +19906,13 @@
         "digest": "sha256:28f5bb49c3805274c02f9993d166c0fa3c8df3ea13f38391c32942abea31b235",
         "sync_time": "2026-12-19 15:31:54 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "reader": {
     "gh_src": "hectorqin/reader",
