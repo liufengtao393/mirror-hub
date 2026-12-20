@@ -16388,12 +16388,12 @@
         "sync_time": "2026-11-26 17:07:45 UTC"
       },
       "testing": {
-        "digest": "sha256:02ac4cc517737e27e5d3d6480b8240e65884b3809f74e32bf1cdb7b1503c51e9",
-        "sync_time": "2026-12-16 06:28:34 UTC"
+        "digest": "sha256:2c6085c1ce22e02a18eb67ba1555ff5becb6e2160c4b1caabe6c736dfc2f1782",
+        "sync_time": "2026-12-20 00:47:09 UTC"
       },
       "testing-alpine": {
-        "digest": "sha256:5659ec8f0199a006ae85351edb8dede4ad3996a72a4f71ea0cded46eebc6d41e",
-        "sync_time": "2026-12-16 06:28:44 UTC"
+        "digest": "sha256:9268833a57966f39cc61bca19dee928f65ff3c530107b3044057b49766787292",
+        "sync_time": "2026-12-20 00:47:22 UTC"
       }
     },
     "history_completed": true
