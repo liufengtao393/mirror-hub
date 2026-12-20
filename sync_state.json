@@ -21079,7 +21079,12 @@
       "4.1.4",
       "4.1.5"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-12-19 15:46:11 UTC",
     "synced_images": {
       "4.1.0": {
