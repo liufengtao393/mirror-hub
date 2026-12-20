@@ -20784,12 +20784,17 @@
       "libtorrentv1-release-5.1.4_v1.2.20-ls112",
       "libtorrentv1-release-5.2.0_v1.2.20-ls113"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-12-19 15:43:21 UTC",
     "synced_images": {
       "latest": {
-        "digest": "sha256:28815c59056685ecaa8a5daa56c632912093f834268f29763bb51c48600167fc",
-        "sync_time": "2026-12-19 15:43:32 UTC"
+        "digest": "sha256:af8cc154ff9011302b023e3e9b62366e6c5abaadacb9cbb18b8c346a2802835e",
+        "sync_time": "2026-12-20 15:25:51 UTC"
       },
       "unstable--ls223": {
         "digest": "sha256:36a7aefe831cd56cddccce6bbab81d8e914ec4d9dc54c6a8c740b2179e53a29f",
