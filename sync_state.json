@@ -24150,7 +24150,13 @@
         "digest": "sha256:2c0ad9f4308753a55230d89405d597ae1dd6e439386b5c3e4d18a73d306dbb63",
         "sync_time": "2026-11-27 06:10:48 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "litellm": {
     "gh_src": "BerriAI/litellm",
