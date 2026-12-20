@@ -21172,7 +21172,13 @@
         "digest": "sha256:1f9e61b8c96b3c903ba706d72edfca595584abb722cccf4f0010e277a7c6ce0f",
         "sync_time": "2026-11-27 05:25:33 UTC"
       }
-    }
+    },
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "iyuuplus": {
     "gh_src": "ledccn/IYUUPlus",
