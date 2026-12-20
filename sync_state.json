@@ -11306,7 +11306,8 @@
       "v2.9.0",
       "v3.0.0",
       "v3.1.0",
-      "v3.2.0"
+      "v3.2.0",
+      "v3.3.0"
     ],
     "failed_releases": [
       {
@@ -11316,8 +11317,8 @@
     ],
     "synced_images": {
       "latest": {
-        "digest": "sha256:991ce5abd0f42214ae9f1d988860bcf86e3bdfec0abd9c6236fcba8e3719cba1",
-        "sync_time": "2026-12-17 04:12:31 UTC"
+        "digest": "sha256:61e663242502fd0db1207219b3837ac08e6cfa3b82c5391b22852a5fd758aa75",
+        "sync_time": "2026-12-20 23:06:53 UTC"
       },
       "v2.13.0": {
         "digest": "sha256:c9c1d7b70006968d673a1073df048a3fdec73ccb54e182320b56bb911340f6f1",
@@ -11396,7 +11397,7 @@
         "sync_time": "2026-11-27 18:02:38 UTC"
       }
     },
-    "last_sync_time": "2026-12-18 00:57:14 UTC"
+    "last_sync_time": "2026-12-20 23:06:47 UTC"
   },
   "proxmonitor": {
     "gh_src": "Fanju6/ProxMonitor",
