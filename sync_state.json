@@ -31042,5 +31042,23 @@
         "sync_time": "2026-12-20 16:10:49 UTC"
       }
     }
+  },
+  "qq-versions": {
+    "gh_src": "Rodert/qq-versions",
+    "docker_src": "none",
+    "baseline_time": "2026-12-20T16:10:57Z",
+    "synced_releases": [
+      "{",
+      "\t\"message\": \"API rate limit exceeded for user ID 203526171. If you reach out to GitHub Support for help, please include the request ID 0440:301A79:9C329A:C5017F:6B27FE11 and timestamp 2026-12-20 16:10:57 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\\/\\/docs.github.com\\/en\\/site-policy\\/github-terms\\/github-terms-of-service)\",",
+      "\t\"documentation_url\": \"https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting\",",
+      "\t\"status\": \"403\"",
+      "}"
+    ],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   }
 }
