@@ -20177,7 +20177,12 @@
       "v0.0.8",
       "v0.0.9"
     ],
-    "failed_releases": [],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
     "last_sync_time": "2026-11-27 19:30:19 UTC",
     "history_completed": true
   },
