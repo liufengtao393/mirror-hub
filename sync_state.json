@@ -30982,5 +30982,65 @@
         "pre": ""
       }
     ]
+  },
+  "koishi": {
+    "gh_src": "koishijs/koishi",
+    "docker_src": "koishijs/koishi",
+    "baseline_time": "2026-12-20T16:09:28Z",
+    "synced_releases": [
+      "{",
+      "\t\"message\": \"API rate limit exceeded for user ID 203526171. If you reach out to GitHub Support for help, please include the request ID 0440:301A79:9C1E1E:C4E704:6B27FDB8 and timestamp 2026-12-20 16:09:28 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\\/\\/docs.github.com\\/en\\/site-policy\\/github-terms\\/github-terms-of-service)\",",
+      "\t\"documentation_url\": \"https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting\",",
+      "\t\"status\": \"403\"",
+      "}"
+    ],
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ],
+    "synced_images": {
+      "latest": {
+        "digest": "sha256:5f8b1ea86b0af2b92a56fd3be032074fb98716fe09a4bdfa93d74e14fc130612",
+        "sync_time": "2026-12-20 16:09:45 UTC"
+      },
+      "latest-lite": {
+        "digest": "sha256:85ab7acbb5d12372403a4075a87ab4c5b5f9786dccd243035a87cf49306bbc27",
+        "sync_time": "2026-12-20 16:09:50 UTC"
+      },
+      "v1.14.6": {
+        "digest": "sha256:3c6e892443f58def26ba9fe8625261588504601fb090c75e2738f3967f89064c",
+        "sync_time": "2026-12-20 16:10:05 UTC"
+      },
+      "v1.14.6-lite": {
+        "digest": "sha256:b5cc4d44a4431366036c608222642cbc95b58b84c6508fa48f39e5b1e7d553a0",
+        "sync_time": "2026-12-20 16:10:11 UTC"
+      },
+      "v1.14.7": {
+        "digest": "sha256:a4fb9d545b20163d76296048f76a334070df11a058c5bb506d5d94141547d800",
+        "sync_time": "2026-12-20 16:10:22 UTC"
+      },
+      "v1.14.7-lite": {
+        "digest": "sha256:a88129d2184b3db4759ab639a0ea53e82f824e9d268968d3897bd6c13d07cd03",
+        "sync_time": "2026-12-20 16:10:27 UTC"
+      },
+      "v1.15.0": {
+        "digest": "sha256:5ca9ad9f1a21ec2fb5e7e89717f348d113ea62707e41fcdc2dede3632308b6d5",
+        "sync_time": "2026-12-20 16:10:39 UTC"
+      },
+      "v1.15.0-lite": {
+        "digest": "sha256:dcbf4891613a4d8f9fa12b983e321b6e51cc2831bbddb6443be6b03e99c64155",
+        "sync_time": "2026-12-20 16:10:45 UTC"
+      },
+      "v1.16.0": {
+        "digest": "sha256:5f8b1ea86b0af2b92a56fd3be032074fb98716fe09a4bdfa93d74e14fc130612",
+        "sync_time": "2026-12-20 16:10:47 UTC"
+      },
+      "v1.16.0-lite": {
+        "digest": "sha256:85ab7acbb5d12372403a4075a87ab4c5b5f9786dccd243035a87cf49306bbc27",
+        "sync_time": "2026-12-20 16:10:49 UTC"
+      }
+    }
   }
 }
