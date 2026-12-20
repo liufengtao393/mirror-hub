@@ -24115,7 +24115,13 @@
       "v1.0.1",
       "V1.0.0"
     ],
-    "history_completed": true
+    "history_completed": true,
+    "failed_releases": [
+      {
+        "tag": "null",
+        "pre": ""
+      }
+    ]
   },
   "zirconlegend": {
     "gh_src": "livse000/zircon-legend-server-main",
