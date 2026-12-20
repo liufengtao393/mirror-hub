@@ -8700,8 +8700,8 @@
         "sync_time": "2026-11-29 02:52:32 UTC"
       },
       "15-alpine3.24": {
-        "digest": "sha256:b47f89df623f210d4984b1a96daba75ef504f14f5f1944eaf027acef6eb0ee19",
-        "sync_time": "2026-12-11 01:30:34 UTC"
+        "digest": "sha256:8f2be9a53c1d8ac9b05479dfd67b7e9fcf50c121994507b010049dd17d56d7cb",
+        "sync_time": "2026-12-20 22:52:15 UTC"
       },
       "15.20-alpine": {
         "digest": "sha256:71280c83ff4f237f613c69f706729310e1ab65f70f6c06824bc53ba6b7480875",
@@ -8712,8 +8712,8 @@
         "sync_time": "2026-11-29 02:52:54 UTC"
       },
       "15.20-alpine3.24": {
-        "digest": "sha256:b47f89df623f210d4984b1a96daba75ef504f14f5f1944eaf027acef6eb0ee19",
-        "sync_time": "2026-12-11 01:30:42 UTC"
+        "digest": "sha256:8f2be9a53c1d8ac9b05479dfd67b7e9fcf50c121994507b010049dd17d56d7cb",
+        "sync_time": "2026-12-20 22:52:20 UTC"
       },
       "18.7-alpine3.25": {
         "digest": "sha256:5a7b763f3942d5a6fb42d1d966db8b86de69dfb6ebe7a95670231bc110622a9d",
