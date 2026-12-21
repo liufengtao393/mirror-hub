@@ -4012,6 +4012,7 @@
       "v0.16.78",
       "v0.16.79",
       "v0.16.8",
+      "v0.16.80",
       "v0.16.9",
       "v0.3.0",
       "v0.4.1",
@@ -4051,8 +4052,8 @@
     "history_completed": true,
     "synced_images": {
       "latest": {
-        "digest": "sha256:29ef249e26b2096dc2e62fccef051ef54846c50834fd729fd226aa06a1c3d44f",
-        "sync_time": "2026-12-20 11:51:26 UTC"
+        "digest": "sha256:4977657e95c6c11d03e638ab87d6ec160affbd007cefe5ceaf46b33cbc0bb324",
+        "sync_time": "2026-12-21 14:19:48 UTC"
       },
       "v0.16.36": {
         "digest": "sha256:95a5eeba5690d1bce247ef8f75a9abb61bc782d99d9b7caf15cbeead8ed503b7",
@@ -4103,8 +4104,8 @@
         "sync_time": "2026-11-27 01:40:44 UTC"
       },
       "main": {
-        "digest": "sha256:3ef5499bc5320339f179b10a076be6d6c2162dcb3fc33b50e14722e47a881e3e",
-        "sync_time": "2026-12-20 11:51:35 UTC"
+        "digest": "sha256:37d1cea49f1ca61568f3139717560ab429310cea66eaccc9b057bdbd5a1c69ac",
+        "sync_time": "2026-12-21 14:19:59 UTC"
       },
       "sha-1da10bf": {
         "digest": "sha256:990694d35c6ecae1c7d602fc0d49d859ca571214f8862e37c2f988205d9ee5c2",
@@ -4140,7 +4141,7 @@
       }
     },
     "failed_releases": [],
-    "last_sync_time": "2026-12-20 11:51:21 UTC"
+    "last_sync_time": "2026-12-21 14:19:40 UTC"
   },
   "agent-reach": {
     "gh_src": "Panniantong/Agent-Reach",
