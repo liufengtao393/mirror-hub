@@ -8439,6 +8439,10 @@
     "synced_releases": [],
     "failed_releases": [
       {
+        "tag": "3.0.2",
+        "pre": "false"
+      },
+      {
         "tag": "3.0.1",
         "pre": "false"
       },
@@ -8581,8 +8585,8 @@
         "sync_time": "2026-11-26 15:46:20 UTC"
       },
       "develop-latest": {
-        "digest": "sha256:9225157b4ed0d3a01a9491e8205e09cb8d2c9a8db5c838b8b8dffaa77c45d067",
-        "sync_time": "2026-12-19 01:38:50 UTC"
+        "digest": "sha256:84adefb2cce9264844ff648efa6cfa248f61bc64ee0ef4819a4f2f5c16afdbba",
+        "sync_time": "2026-12-21 17:53:52 UTC"
       },
       "latest": {
         "digest": "sha256:0e69c80d50a508ad39b12837523b02ed86c95fd707ab757c9defcadf04411977",
