@@ -4292,11 +4292,12 @@
       "v1.5.0",
       "v1.6.0",
       "v1.6.1",
-      "v1.6.2"
+      "v1.6.2",
+      "v1.6.3"
     ],
     "history_completed": true,
     "failed_releases": [],
-    "last_sync_time": "2026-12-12 21:47:58 UTC"
+    "last_sync_time": "2026-12-22 13:45:56 UTC"
   },
   "facefusion": {
     "gh_src": "facefusion/facefusion",
