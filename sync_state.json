@@ -6222,6 +6222,10 @@
     ],
     "failed_releases": [
       {
+        "tag": "v2.2.10",
+        "pre": "false"
+      },
+      {
         "tag": "v2.2.9",
         "pre": "false"
       },
