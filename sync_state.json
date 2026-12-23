@@ -7622,6 +7622,10 @@
     "synced_releases": [],
     "failed_releases": [
       {
+        "tag": "null",
+        "pre": ""
+      },
+      {
         "tag": "2026.12.0",
         "pre": "false"
       },
@@ -8448,10 +8452,6 @@
       {
         "tag": "v0.4.2",
         "pre": "false"
-      },
-      {
-        "tag": "null",
-        "pre": ""
       }
     ],
     "synced_images": {
