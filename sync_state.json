@@ -3026,8 +3026,8 @@
         "sync_time": "2026-12-11 23:10:35 UTC"
       },
       "main": {
-        "digest": "sha256:a4ae882837f09023de3d193a56b4ec686114b67067bd82f62961ff81d73d1b1d",
-        "sync_time": "2026-12-23 22:54:19 UTC"
+        "digest": "sha256:769b4186980cb257d56f4ca34fa9e20565576aacfc5eca2c6986979f4ad7d310",
+        "sync_time": "2026-12-24 13:27:25 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:1b511035c17386b9175a9a2423cc0b720c180b07a830dcc81b45a836d1de81b0",
@@ -4150,8 +4150,8 @@
         "sync_time": "2026-12-22 23:06:07 UTC"
       },
       "build-apprunner-phase-ii": {
-        "digest": "sha256:86120ab5cda319ba0c4d672a68a7eca88ce2a8384f397816954f9959818ab1d4",
-        "sync_time": "2026-12-22 23:06:25 UTC"
+        "digest": "sha256:80de31502d04901e9a8c6122b59c23bc2e67b13079d3c0e3780e9830a3bf1374",
+        "sync_time": "2026-12-24 13:27:03 UTC"
       },
       "d24f206f995ee54902e1ff9e786ef65139956e9b": {
         "digest": "sha256:86120ab5cda319ba0c4d672a68a7eca88ce2a8384f397816954f9959818ab1d4",
@@ -4228,6 +4228,38 @@
       "f236fa01aa63716f42fd1e6877e8f598e054df8a": {
         "digest": "sha256:22b5e771a97a38d1925d97d7cd389dc2e8e003892a10dd6e69cae38a33460c85",
         "sync_time": "2026-12-23 22:54:15 UTC"
+      },
+      "1f6391f5c360af2f36b99dd2f5b976ad6161e519": {
+        "digest": "sha256:e337699ff0e5a93af8e00b0e8cd91f93dced02e75a3d09875d389564e3c0659c",
+        "sync_time": "2026-12-24 13:26:03 UTC"
+      },
+      "331220fa3bbfd38094a561fbea31b87d741f3561": {
+        "digest": "sha256:769b4186980cb257d56f4ca34fa9e20565576aacfc5eca2c6986979f4ad7d310",
+        "sync_time": "2026-12-24 13:26:11 UTC"
+      },
+      "64f0a5f99133de4f38857711027b33f787c81710": {
+        "digest": "sha256:80de31502d04901e9a8c6122b59c23bc2e67b13079d3c0e3780e9830a3bf1374",
+        "sync_time": "2026-12-24 13:26:50 UTC"
+      },
+      "6578d487a51b443908b0a1eb186100761dfeac28": {
+        "digest": "sha256:88221540f8f9ce3ddeb9ec8e5d955d3a87e259354ccd1557a304a9ca6309f419",
+        "sync_time": "2026-12-24 13:26:55 UTC"
+      },
+      "8233852ae6a2fa785ef2c23182ee3d47c8ee5cb4": {
+        "digest": "sha256:ca8f7260d4c85e3ff19b3d802501be76ef567112513e586b03cb58c2e58f215d",
+        "sync_time": "2026-12-24 13:27:01 UTC"
+      },
+      "c19a9b21e270d8e3003e109906025b1ca5993c76": {
+        "digest": "sha256:304194ddd5a3332207f6653a7275d7caa5e55d9d51da6921b896f52c9de86dc0",
+        "sync_time": "2026-12-24 13:27:08 UTC"
+      },
+      "dba9af9a684dcf6f8e142ae25329493067b6752c": {
+        "digest": "sha256:e2cf4b4610eea64de1a742a1fd11860a6cf59f22d70b11818368c2f2733926bf",
+        "sync_time": "2026-12-24 13:27:13 UTC"
+      },
+      "e0235210ace53cdde59c2b4e9be46aa5d2232da3": {
+        "digest": "sha256:822802e38c1d97640b3c6fafb05daff1950bf913119386ea96a7cb7916cde954",
+        "sync_time": "2026-12-24 13:27:21 UTC"
       }
     }
   },
