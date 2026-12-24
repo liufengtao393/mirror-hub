@@ -18260,8 +18260,8 @@
         "sync_time": "2026-11-27 04:13:39 UTC"
       },
       "unstable": {
-        "digest": "sha256:55a1064ef8432282b8e3729879fe872154282833a2455ee44dff0e75910d33e6",
-        "sync_time": "2026-12-18 16:24:36 UTC"
+        "digest": "sha256:ef02eb18e9d3ef14eb5f1a0fd92e195417856bed6df6e5abd30528244257e65c",
+        "sync_time": "2026-12-24 03:20:11 UTC"
       },
       "2026113016": {
         "digest": "sha256:e3eb540b9f4b06f58bb3d718b474c30eed6b58a68468a75ab760a6b05ac63fa3",
@@ -18298,6 +18298,18 @@
       "2026121421-arm64": {
         "digest": "sha256:c434417497ba9fa5ad746c0978dad0188f9858cf91fff653c7c8a4f89e5a64d7",
         "sync_time": "2026-12-18 16:24:32 UTC"
+      },
+      "2026122112": {
+        "digest": "sha256:ef02eb18e9d3ef14eb5f1a0fd92e195417856bed6df6e5abd30528244257e65c",
+        "sync_time": "2026-12-24 03:20:01 UTC"
+      },
+      "2026122112-amd64": {
+        "digest": "sha256:b56132f44d30082387a7acfbd792c103bcac3c96c2a776b5fca67e3d620534aa",
+        "sync_time": "2026-12-24 03:20:04 UTC"
+      },
+      "2026122112-arm64": {
+        "digest": "sha256:1667a3c0d7dc3f19bf754fce98a0c17499632ee9249561c5acc527e3935af6c6",
+        "sync_time": "2026-12-24 03:20:07 UTC"
       }
     }
   },
