@@ -15689,20 +15689,20 @@
         "sync_time": "2026-11-26 16:44:20 UTC"
       },
       "buildcache-release-v2-amd64": {
-        "digest": "sha256:7e9f3fccec5c4ba21e3b181f945e28bca60bc1510ba1b8b89e6d310c31ec4a1b",
-        "sync_time": "2026-12-20 23:56:25 UTC"
+        "digest": "sha256:236fac0d80a84e972a1481c9586763ce820f66d74f132e5705bf728b0345454f",
+        "sync_time": "2026-12-24 02:57:30 UTC"
       },
       "buildcache-release-v2-arm64": {
-        "digest": "sha256:e802ff93f679185a605e2df8dcdd760747db388db76e2c5d69ef9f1f62ad3038",
-        "sync_time": "2026-12-20 23:56:36 UTC"
+        "digest": "sha256:965f456ddde4b90693b4e14a99a554e16a2af036ba604b51770b1e85b1174a34",
+        "sync_time": "2026-12-24 02:57:51 UTC"
       },
       "buildcache-release-v2-armv7": {
-        "digest": "sha256:bfdb5f01e695b7132fe74b393284530276a6673ffd69f2c0af6289dee814af2d",
-        "sync_time": "2026-12-20 23:56:49 UTC"
+        "digest": "sha256:a71098d0c6c847e0ccac99ade05d551350b1bb10dad2d44865df7fe60d3266e8",
+        "sync_time": "2026-12-24 02:58:11 UTC"
       },
       "buildcache-release-v2-armv8": {
-        "digest": "sha256:5022889eee24fa16b434b471bffbf2d0b2c925f2c6534e37263d5e3f6390f269",
-        "sync_time": "2026-12-20 23:57:08 UTC"
+        "digest": "sha256:41cb87fc8fca7b19d113fae67b348792cf93d0a68d4e793a409926857a442289",
+        "sync_time": "2026-12-24 02:58:31 UTC"
       },
       "latest": {
         "digest": "sha256:2fec11cb76d476a25cec446e5267e0bb39de5fef43a87c893d35ed5fa8ab0589",
@@ -15855,6 +15855,26 @@
       "v3.9.1-beta.8": {
         "digest": "sha256:37dfe5fcedb1c7a6251632184456c0a6bc8e0d2f18b2f4728d93786ad6af968e",
         "sync_time": "2026-12-20 23:57:18 UTC"
+      },
+      "v3.9.1-beta.9": {
+        "digest": "sha256:b7e2476d6a252c159046cc5d75f1ed39e40cd5c5e3392f4484bf80fbfeab7bfa",
+        "sync_time": "2026-12-24 02:58:48 UTC"
+      },
+      "v3.9.1-rc.1": {
+        "digest": "sha256:7e7ac129e21af1c66ad7a93d42e7f11496ecd210f1dc87a0f8852b01afe2cf8a",
+        "sync_time": "2026-12-24 02:59:02 UTC"
+      },
+      "v3.9.1-rc.2": {
+        "digest": "sha256:1a745b86b6ceb816d7a772f6b477d5d34253105d2141e7311194ac4289030d25",
+        "sync_time": "2026-12-24 02:59:18 UTC"
+      },
+      "v3.9.1-rc.3": {
+        "digest": "sha256:90123532bd5caa6de20d3c0b7738caa3503528421cf21079199a0b62b7d02fc2",
+        "sync_time": "2026-12-24 02:59:34 UTC"
+      },
+      "v3.9.1-rc.4": {
+        "digest": "sha256:a9dc6a254f870822ff76e96a1a93a77c8f72745926778f9abbef4fe3a472b533",
+        "sync_time": "2026-12-24 02:59:40 UTC"
       }
     }
   },
