@@ -1681,6 +1681,7 @@
       "1.2.0",
       "1.20.0",
       "1.21.0",
+      "1.21.1",
       "1.3.0",
       "1.3.1",
       "1.4.0",
@@ -1700,7 +1701,7 @@
       "1.9.2"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-11 23:06:06 UTC",
+    "last_sync_time": "2026-12-25 13:18:09 UTC",
     "history_completed": true,
     "synced_images": {
       "1bdc159cd09eecebb649a077260bf62f1eff797a": {
@@ -1740,12 +1741,12 @@
         "sync_time": "2026-11-26 03:23:08 UTC"
       },
       "latest": {
-        "digest": "sha256:9b695216a19781423c88a1498d9e8350139d510e7ec47e74ffc234d242c6300a",
-        "sync_time": "2026-12-11 23:09:10 UTC"
+        "digest": "sha256:e7d9b9d287abba816d9cbfe070194af7d0c59d291d667f11ed8485363b262942",
+        "sync_time": "2026-12-25 13:20:02 UTC"
       },
       "main": {
-        "digest": "sha256:ea8bbc209db3d433d4303f2d05c022857527434b27604b7e758384d3601452d0",
-        "sync_time": "2026-12-24 22:48:04 UTC"
+        "digest": "sha256:33b4b971f06dc08245f9fa35962d0d2a93bfd4d0afd15247c44861468fd8f781",
+        "sync_time": "2026-12-25 13:20:06 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:51e583ab02aa4c755b47d981836e4dc337073c6844dbebea18d43d52af5cff17",
@@ -1776,8 +1777,8 @@
         "sync_time": "2026-12-03 19:41:25 UTC"
       },
       "deploy-saas": {
-        "digest": "sha256:18cfd40690e0a3b668e7906a706083dced0f9b7a0e68aede9462b815cc68e707",
-        "sync_time": "2026-12-22 23:04:17 UTC"
+        "digest": "sha256:05384dee6e3dda6c19daa4c0995637fb10bdb026c7ebe89a27eb4aaa810b7eaa",
+        "sync_time": "2026-12-25 13:19:51 UTC"
       },
       "0b9fb0bcf8bbf9d75d373ce5ccebc66f22320ea5": {
         "digest": "sha256:2a32a3a93b39f06a763e41ca78a1de3aa5de6ba362d56cd0382c3945bd8efdd1",
@@ -3014,6 +3015,38 @@
       "e99325792a76bbd1af3ef5acf23378abf510e5c6": {
         "digest": "sha256:e2b7aaf201d50eb2c976bb7255c1268e3f15b8266011b0927abd4841574a062e",
         "sync_time": "2026-12-24 22:48:01 UTC"
+      },
+      "492aaff314088ee8e818a279efbda01f410a2d65": {
+        "digest": "sha256:43c0e0fceeedf99fcb3f7eb8f19c23c4737ab6c98de863eb6c63923ba39fb9af",
+        "sync_time": "2026-12-25 13:18:49 UTC"
+      },
+      "4f39df9f42fa63811638140ccf1f41768800e3d1": {
+        "digest": "sha256:33b4b971f06dc08245f9fa35962d0d2a93bfd4d0afd15247c44861468fd8f781",
+        "sync_time": "2026-12-25 13:18:58 UTC"
+      },
+      "600de3b3f889b25ae289cc5116bc8cd9ce7c79c4": {
+        "digest": "sha256:50fe567ff6f3c483bec1fe2b04a77038ba831e6b1b5fad513e18fc12564d57c7",
+        "sync_time": "2026-12-25 13:19:05 UTC"
+      },
+      "8a322cbe66cb85d422ded4334c47438c4aa7e632": {
+        "digest": "sha256:9d66b6c058313cb34f60ea97878964ce600114ed1e5df7d29d5ce5f0e188aef4",
+        "sync_time": "2026-12-25 13:19:11 UTC"
+      },
+      "8bb345fd10557838ea94edb6e70b7d4a2e287a35": {
+        "digest": "sha256:06868026fa9c25441b9e1282ef73dc6b1c90e1944c4504506baf3a83b228bdb4",
+        "sync_time": "2026-12-25 13:19:17 UTC"
+      },
+      "ad35c22d9fe8f847a906b0156aefe57f51ba9ac2": {
+        "digest": "sha256:722cc15706ee3580655b22f025eeca46c2d1a382ae7bc0a354784ab4ee5e2008",
+        "sync_time": "2026-12-25 13:19:24 UTC"
+      },
+      "b4275b060f6e9c600e8881db6942ce126eb09ab8": {
+        "digest": "sha256:05384dee6e3dda6c19daa4c0995637fb10bdb026c7ebe89a27eb4aaa810b7eaa",
+        "sync_time": "2026-12-25 13:19:47 UTC"
+      },
+      "fc0865ed146cb71a94b6af09328525a5562fa69d": {
+        "digest": "sha256:92bab4937bf1d2fcc338370a51c57a0675eb9a4f23673f4fa69512e20adaa0a2",
+        "sync_time": "2026-12-25 13:19:58 UTC"
       }
     }
   },
