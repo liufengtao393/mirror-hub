@@ -11328,12 +11328,12 @@
         "sync_time": "2026-12-11 01:37:15 UTC"
       },
       "stable-perl": {
-        "digest": "sha256:f90d4369cea0803729479fb13a756e0104c8f7edc35573197197e4e263e7b458",
-        "sync_time": "2026-12-19 23:32:26 UTC"
+        "digest": "sha256:ce19b4fca0fc70ae4e03b71d56d3be6703f458e6a778ce87c7380b37550be5e5",
+        "sync_time": "2026-12-25 03:12:49 UTC"
       },
       "stable-trixie-perl": {
-        "digest": "sha256:f90d4369cea0803729479fb13a756e0104c8f7edc35573197197e4e263e7b458",
-        "sync_time": "2026-12-19 23:32:33 UTC"
+        "digest": "sha256:ce19b4fca0fc70ae4e03b71d56d3be6703f458e6a778ce87c7380b37550be5e5",
+        "sync_time": "2026-12-25 03:12:53 UTC"
       },
       "trixie-perl": {
         "digest": "sha256:80e849af5c4451783be37d205560e6f731b34db6e2c01b69961dd874f29f56e8",
@@ -11380,28 +11380,28 @@
         "sync_time": "2026-12-13 00:12:05 UTC"
       },
       "1.30-perl": {
-        "digest": "sha256:5c24807b2cef7773adafbb5e153ff487aff81457d1151d8e92c60111ec049cdc",
-        "sync_time": "2026-12-15 04:13:25 UTC"
+        "digest": "sha256:ce19b4fca0fc70ae4e03b71d56d3be6703f458e6a778ce87c7380b37550be5e5",
+        "sync_time": "2026-12-25 03:12:29 UTC"
       },
       "1.30-trixie-perl": {
-        "digest": "sha256:5c24807b2cef7773adafbb5e153ff487aff81457d1151d8e92c60111ec049cdc",
-        "sync_time": "2026-12-15 04:13:31 UTC"
+        "digest": "sha256:ce19b4fca0fc70ae4e03b71d56d3be6703f458e6a778ce87c7380b37550be5e5",
+        "sync_time": "2026-12-25 03:12:33 UTC"
       },
       "1.30.9": {
         "digest": "sha256:3365b0811db5367912f2591c660ec6b4ec3795f3a9e02f675104d1bd25bbb652",
         "sync_time": "2026-12-22 04:04:41 UTC"
       },
       "1.30.9-perl": {
-        "digest": "sha256:5c24807b2cef7773adafbb5e153ff487aff81457d1151d8e92c60111ec049cdc",
-        "sync_time": "2026-12-15 04:13:46 UTC"
+        "digest": "sha256:ce19b4fca0fc70ae4e03b71d56d3be6703f458e6a778ce87c7380b37550be5e5",
+        "sync_time": "2026-12-25 03:12:39 UTC"
       },
       "1.30.9-trixie": {
         "digest": "sha256:3365b0811db5367912f2591c660ec6b4ec3795f3a9e02f675104d1bd25bbb652",
         "sync_time": "2026-12-22 04:04:48 UTC"
       },
       "1.30.9-trixie-perl": {
-        "digest": "sha256:5c24807b2cef7773adafbb5e153ff487aff81457d1151d8e92c60111ec049cdc",
-        "sync_time": "2026-12-15 04:14:00 UTC"
+        "digest": "sha256:ce19b4fca0fc70ae4e03b71d56d3be6703f458e6a778ce87c7380b37550be5e5",
+        "sync_time": "2026-12-25 03:12:43 UTC"
       },
       "stable-trixie": {
         "digest": "sha256:3365b0811db5367912f2591c660ec6b4ec3795f3a9e02f675104d1bd25bbb652",
