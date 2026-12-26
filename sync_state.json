@@ -8083,7 +8083,8 @@
       "v0.6.5",
       "v0.7.0",
       "v0.7.1",
-      "v0.7.2"
+      "v0.7.2",
+      "v0.7.3"
     ],
     "failed_releases": [
       {
@@ -8091,7 +8092,7 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2026-12-18 21:13:04 UTC",
+    "last_sync_time": "2026-12-26 15:37:37 UTC",
     "history_completed": true
   },
   "cherry-studio-website": {
