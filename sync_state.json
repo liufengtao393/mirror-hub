@@ -8994,8 +8994,8 @@
     "last_sync_time": "2026-11-28 06:02:41 UTC",
     "synced_images": {
       "latest": {
-        "digest": "sha256:5f800c81870813399272278c7fece10f11e84c793e60e9f7d125f64ba5febd44",
-        "sync_time": "2026-11-26 15:37:28 UTC"
+        "digest": "sha256:36d0cfb40ca78f80272e02e6df551402579a5e253b73bf6f47253f68bd4b730f",
+        "sync_time": "2026-12-26 02:06:01 UTC"
       },
       "v1.10.0-beta.2_1994": {
         "digest": "sha256:986d1da1c5aa9d8897831874c4118bb30bbae456adb3acf95026e057d9861801",
@@ -9032,6 +9032,10 @@
       "v1.9.0-beta_1948": {
         "digest": "sha256:e21e4c7805b2a9ea13c0d9a21416b726aa71127af33633211b67ac2ec5501371",
         "sync_time": "2026-11-26 15:40:03 UTC"
+      },
+      "v1.14.0-beta.1_2037": {
+        "digest": "sha256:36d0cfb40ca78f80272e02e6df551402579a5e253b73bf6f47253f68bd4b730f",
+        "sync_time": "2026-12-26 02:06:09 UTC"
       }
     },
     "history_completed": true,
