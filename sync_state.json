@@ -9436,20 +9436,20 @@
     "docker_src": "library/postgres",
     "synced_images": {
       "18": {
-        "digest": "sha256:ee424c089b6914364967a22e5a14775073126c4ac9e6b4b2e377d48dfea46f4f",
-        "sync_time": "2026-12-19 01:39:54 UTC"
+        "digest": "sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc",
+        "sync_time": "2026-12-27 01:40:59 UTC"
       },
       "18-trixie": {
-        "digest": "sha256:ee424c089b6914364967a22e5a14775073126c4ac9e6b4b2e377d48dfea46f4f",
-        "sync_time": "2026-12-19 01:40:01 UTC"
+        "digest": "sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc",
+        "sync_time": "2026-12-27 01:41:04 UTC"
       },
       "18.7": {
-        "digest": "sha256:ee424c089b6914364967a22e5a14775073126c4ac9e6b4b2e377d48dfea46f4f",
-        "sync_time": "2026-12-19 01:40:08 UTC"
+        "digest": "sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc",
+        "sync_time": "2026-12-27 01:41:09 UTC"
       },
       "18.7-trixie": {
-        "digest": "sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579",
-        "sync_time": "2026-12-19 13:06:24 UTC"
+        "digest": "sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc",
+        "sync_time": "2026-12-27 01:41:13 UTC"
       },
       "19": {
         "digest": "sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6",
@@ -9476,20 +9476,20 @@
         "sync_time": "2026-12-23 03:11:08 UTC"
       },
       "15": {
-        "digest": "sha256:868b5ee219026c0f34c99d696d4494ccb3705cf1a18bed1e0b9de64d9c011ccd",
-        "sync_time": "2026-11-27 03:09:01 UTC"
+        "digest": "sha256:5d4ebd8c2a83b1322d09de54bbc5cf9aa452dad0437209204f6410603599b538",
+        "sync_time": "2026-12-27 01:40:37 UTC"
       },
       "15-trixie": {
-        "digest": "sha256:868b5ee219026c0f34c99d696d4494ccb3705cf1a18bed1e0b9de64d9c011ccd",
-        "sync_time": "2026-11-27 03:09:06 UTC"
+        "digest": "sha256:5d4ebd8c2a83b1322d09de54bbc5cf9aa452dad0437209204f6410603599b538",
+        "sync_time": "2026-12-27 01:40:42 UTC"
       },
       "15.20": {
-        "digest": "sha256:868b5ee219026c0f34c99d696d4494ccb3705cf1a18bed1e0b9de64d9c011ccd",
-        "sync_time": "2026-11-27 03:09:11 UTC"
+        "digest": "sha256:5d4ebd8c2a83b1322d09de54bbc5cf9aa452dad0437209204f6410603599b538",
+        "sync_time": "2026-12-27 01:40:47 UTC"
       },
       "15.20-trixie": {
-        "digest": "sha256:868b5ee219026c0f34c99d696d4494ccb3705cf1a18bed1e0b9de64d9c011ccd",
-        "sync_time": "2026-11-27 03:09:16 UTC"
+        "digest": "sha256:5d4ebd8c2a83b1322d09de54bbc5cf9aa452dad0437209204f6410603599b538",
+        "sync_time": "2026-12-27 01:40:52 UTC"
       },
       "16": {
         "digest": "sha256:8c56a5f8982cf54400049fdfa1887ac6c3894f9a3c2e1c96646a69a7b9751084",
