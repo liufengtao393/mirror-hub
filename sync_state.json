@@ -9666,8 +9666,8 @@
     "docker_src": "library/redis",
     "synced_images": {
       "8.6-trixie": {
-        "digest": "sha256:fb2b6bc9e520d6d7ccd753cfde65f052ef1ae0ac0ab3443611e07ae813da96ac",
-        "sync_time": "2026-12-19 13:07:54 UTC"
+        "digest": "sha256:e0de997defaaabb49d516e372f130bbf7d214f57fc164cbe616fd04073f8eed8",
+        "sync_time": "2026-12-27 01:41:52 UTC"
       },
       "8.6.8": {
         "digest": "sha256:876fabd22bbc477bbf0c8b1341f311ccaf7d948feb8db8e9d2a95c8d62d05e86",
@@ -9678,12 +9678,12 @@
         "sync_time": "2026-11-27 03:11:16 UTC"
       },
       "8.8": {
-        "digest": "sha256:ef1f11f58200523aa62f1838b1e8021d13f3a451dfaafc18623e9ba21008bbf4",
-        "sync_time": "2026-12-19 13:08:20 UTC"
+        "digest": "sha256:31a130963a44952ac344ca5e260334c491e5d69a8f93e38cd1654a2b300be0e1",
+        "sync_time": "2026-12-27 01:42:06 UTC"
       },
       "8.8-trixie": {
-        "digest": "sha256:ef1f11f58200523aa62f1838b1e8021d13f3a451dfaafc18623e9ba21008bbf4",
-        "sync_time": "2026-12-19 13:08:24 UTC"
+        "digest": "sha256:31a130963a44952ac344ca5e260334c491e5d69a8f93e38cd1654a2b300be0e1",
+        "sync_time": "2026-12-27 01:42:10 UTC"
       },
       "8.8.4": {
         "digest": "sha256:20ffc84326887d4d951e0d173c790f105a2daa836d1610ca126cbae27d617894",
@@ -9714,8 +9714,8 @@
         "sync_time": "2026-11-27 03:10:58 UTC"
       },
       "8.6": {
-        "digest": "sha256:4c41cbb77010dfba6ef03ec6c76c031f898cc4e619c9223860deb1ccf8a13728",
-        "sync_time": "2026-12-12 01:28:25 UTC"
+        "digest": "sha256:e0de997defaaabb49d516e372f130bbf7d214f57fc164cbe616fd04073f8eed8",
+        "sync_time": "2026-12-27 01:41:49 UTC"
       },
       "8.8.5": {
         "digest": "sha256:86488e549a3aeba54833d859bb287b059d36d2bd382b03d054aac27cfdc58f5f",
@@ -9770,8 +9770,8 @@
         "sync_time": "2026-12-05 18:35:19 UTC"
       },
       "8.8.6": {
-        "digest": "sha256:ef1f11f58200523aa62f1838b1e8021d13f3a451dfaafc18623e9ba21008bbf4",
-        "sync_time": "2026-12-19 13:08:27 UTC"
+        "digest": "sha256:31a130963a44952ac344ca5e260334c491e5d69a8f93e38cd1654a2b300be0e1",
+        "sync_time": "2026-12-27 01:42:14 UTC"
       },
       "8.8.6-alpine": {
         "digest": "sha256:f2a81bb5cd94f961ba0975cad64f47f2c0bf4efc2b360ce77b5422092b728a73",
@@ -9782,8 +9782,8 @@
         "sync_time": "2026-12-08 21:58:27 UTC"
       },
       "8.8.6-trixie": {
-        "digest": "sha256:ef1f11f58200523aa62f1838b1e8021d13f3a451dfaafc18623e9ba21008bbf4",
-        "sync_time": "2026-12-19 13:08:31 UTC"
+        "digest": "sha256:31a130963a44952ac344ca5e260334c491e5d69a8f93e38cd1654a2b300be0e1",
+        "sync_time": "2026-12-27 01:42:17 UTC"
       },
       "8": {
         "digest": "sha256:1a83f8503a70bf0197c8a1dbf96a12ade5954714e9170955cc6e9159431b7a71",
@@ -9810,8 +9810,8 @@
         "sync_time": "2026-12-23 03:11:50 UTC"
       },
       "8.4.10-trixie": {
-        "digest": "sha256:1a9eab349209e064c133339947c33b8cb6ff99283705ac28bd156297eb98fbd7",
-        "sync_time": "2026-12-12 01:27:59 UTC"
+        "digest": "sha256:fdc8bf9f4cee312e8ecf1a4b16f1d7b1880039927a01cf7850c35ed0b0edcea7",
+        "sync_time": "2026-12-27 01:41:43 UTC"
       },
       "8.6-alpine": {
         "digest": "sha256:5624857f9a20b7d187dcf8d14b2aa7a5e4bf853ffb8658ceb83b6dfa74d6ab22",
@@ -9822,8 +9822,8 @@
         "sync_time": "2026-12-12 01:28:52 UTC"
       },
       "8.6.10": {
-        "digest": "sha256:fb2b6bc9e520d6d7ccd753cfde65f052ef1ae0ac0ab3443611e07ae813da96ac",
-        "sync_time": "2026-12-19 13:07:58 UTC"
+        "digest": "sha256:e0de997defaaabb49d516e372f130bbf7d214f57fc164cbe616fd04073f8eed8",
+        "sync_time": "2026-12-27 01:41:56 UTC"
       },
       "8.6.10-alpine": {
         "digest": "sha256:5624857f9a20b7d187dcf8d14b2aa7a5e4bf853ffb8658ceb83b6dfa74d6ab22",
@@ -9834,8 +9834,12 @@
         "sync_time": "2026-12-12 01:29:09 UTC"
       },
       "8.6.10-trixie": {
-        "digest": "sha256:fb2b6bc9e520d6d7ccd753cfde65f052ef1ae0ac0ab3443611e07ae813da96ac",
-        "sync_time": "2026-12-19 13:08:02 UTC"
+        "digest": "sha256:e0de997defaaabb49d516e372f130bbf7d214f57fc164cbe616fd04073f8eed8",
+        "sync_time": "2026-12-27 01:42:00 UTC"
+      },
+      "8.4.10": {
+        "digest": "sha256:fdc8bf9f4cee312e8ecf1a4b16f1d7b1880039927a01cf7850c35ed0b0edcea7",
+        "sync_time": "2026-12-27 01:41:39 UTC"
       }
     }
   },
