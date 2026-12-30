@@ -923,6 +923,7 @@
       "n8n@2.50.2",
       "n8n@2.50.20",
       "n8n@2.50.21",
+      "n8n@2.50.22",
       "n8n@2.50.3",
       "n8n@2.50.4",
       "n8n@2.50.5",
@@ -991,22 +992,24 @@
       "n8n@3.7.4",
       "n8n@3.7.5",
       "n8n@3.7.6",
+      "n8n@3.7.7",
       "n8n@3.8.0",
       "n8n@3.8.1",
       "n8n@3.8.2",
+      "n8n@3.8.3",
       "stable",
       "v2"
     ],
     "failed_releases": [],
-    "last_sync_time": "2026-12-29 14:34:14 UTC",
+    "last_sync_time": "2026-12-30 13:45:01 UTC",
     "synced_images": {
       "latest": {
-        "digest": "sha256:159f0a34add1ebc16dfc788997f2c2d7efafc505527ce735564245520df7d7b4",
-        "sync_time": "2026-12-24 13:16:32 UTC"
+        "digest": "sha256:c4fbd417238ab9a44c29ef191a1ff09334db120ab5c3315db6983f274a6427c9",
+        "sync_time": "2026-12-30 13:45:24 UTC"
       },
       "stable": {
-        "digest": "sha256:159f0a34add1ebc16dfc788997f2c2d7efafc505527ce735564245520df7d7b4",
-        "sync_time": "2026-12-24 13:16:35 UTC"
+        "digest": "sha256:c4fbd417238ab9a44c29ef191a1ff09334db120ab5c3315db6983f274a6427c9",
+        "sync_time": "2026-12-30 13:45:29 UTC"
       }
     },
     "history_completed": true
