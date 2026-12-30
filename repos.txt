@@ -442,3 +442,7 @@ XingYunStar/NapCatQQ | none | napcatqq | 10
 koishijs/koishi | koishijs/koishi | koishi | 10
 Rodert/qq-versions | none | qq-versions | 10
 
+# 归属分类：十三、Windows 系统工具与游戏服务端
+# 1. Windows 系统外壳替换套件 - 使用 Rust 重构的轻量级 Windows 任务栏、资源管理器、NTFS 全盘搜索与任务管理器集合
+# 源仓库 | 镜像地址 | 目标仓库 | 标签数量
+HuhDept/WinRust | none | winrust | 10
