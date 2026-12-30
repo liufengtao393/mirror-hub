@@ -1748,8 +1748,8 @@
         "sync_time": "2026-12-25 13:20:02 UTC"
       },
       "main": {
-        "digest": "sha256:079a0901d4a23f1e1d5e3264535a142d78eb6ab72da7e9bccb5788bd2a8956fb",
-        "sync_time": "2026-12-29 14:45:06 UTC"
+        "digest": "sha256:34beded9a0b0f862d730e256325f473a5afc476172f2d44b56a82e9c00ed03e0",
+        "sync_time": "2026-12-30 05:03:26 UTC"
       },
       "0863455d8c8528c4e37e64e98669d5a50d4f5efa": {
         "digest": "sha256:51e583ab02aa4c755b47d981836e4dc337073c6844dbebea18d43d52af5cff17",
@@ -3234,6 +3234,30 @@
       "hotfix-1.21.1-staging-fix.4": {
         "digest": "sha256:e82eb739efe4cc3408629571f748023acdc1f3fe22782b84409497abe5e56c40",
         "sync_time": "2026-12-29 14:45:00 UTC"
+      },
+      "964d806d36abc8f086858af1cb259eb012b2cee0": {
+        "digest": "sha256:787c06ff7a45e343dae6ef6d0ef1fc44373fab9af53d76ea6c4f920729eb7974",
+        "sync_time": "2026-12-30 05:02:30 UTC"
+      },
+      "be5df301c6be4e04a10ba2d0c5cb0d37342d9e7c": {
+        "digest": "sha256:34beded9a0b0f862d730e256325f473a5afc476172f2d44b56a82e9c00ed03e0",
+        "sync_time": "2026-12-30 05:02:40 UTC"
+      },
+      "c54e8e816e4a9fd4b458cb0734d2642d8af0d97e": {
+        "digest": "sha256:dbf1f2995b25fe6a91b8b23d8141d85e971d6cb9d57e40e48beb079d8f5d6461",
+        "sync_time": "2026-12-30 05:03:02 UTC"
+      },
+      "dfe64186acc808c1d333340e476e5b8582465195": {
+        "digest": "sha256:30ec061350a842b0d007c5bcd79bc8731be72ee21b877262c478034658288d84",
+        "sync_time": "2026-12-30 05:03:08 UTC"
+      },
+      "dff5a86dc14f1d64d3a980ef95460a2b3c3640c8": {
+        "digest": "sha256:9d97aba4c9a4463516b33f78347945df5ea7be276e763d93d63020db9f4db315",
+        "sync_time": "2026-12-30 05:03:15 UTC"
+      },
+      "feat-app-runtime-interface": {
+        "digest": "sha256:dbf1f2995b25fe6a91b8b23d8141d85e971d6cb9d57e40e48beb079d8f5d6461",
+        "sync_time": "2026-12-30 05:03:20 UTC"
       }
     }
   },
