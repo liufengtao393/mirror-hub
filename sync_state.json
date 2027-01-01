@@ -9605,6 +9605,10 @@
     "synced_releases": [],
     "failed_releases": [
       {
+        "tag": "3.0.3",
+        "pre": "false"
+      },
+      {
         "tag": "3.0.2",
         "pre": "false"
       },
