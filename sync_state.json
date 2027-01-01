@@ -8575,10 +8575,6 @@
     "synced_releases": [],
     "failed_releases": [
       {
-        "tag": "null",
-        "pre": ""
-      },
-      {
         "tag": "2026.12.0",
         "pre": "false"
       },
@@ -9405,6 +9401,10 @@
       {
         "tag": "v0.4.2",
         "pre": "false"
+      },
+      {
+        "tag": "null",
+        "pre": ""
       }
     ],
     "synced_images": {
@@ -9455,6 +9455,10 @@
       "2026.12.1": {
         "digest": "sha256:e52e2515631f076d79a2dc7de977a63b8f9b6d9a13db79680f412d97962ff17f",
         "sync_time": "2026-12-31 04:06:36 UTC"
+      },
+      "2026.12.2": {
+        "digest": "sha256:1944ae00bfc49640bf4d8e7c262f340852467fb2188ef3c8c324530f5d81e9bf",
+        "sync_time": "2027-01-01 02:43:45 UTC"
       }
     }
   },
