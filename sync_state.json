@@ -10504,6 +10504,21 @@
     "last_repo_push": "2026-04-24T17:54:39Z",
     "baseline_time": "2026-11-26T15:57:06Z",
     "synced_releases": [
+      "RELEASE.2018-05-25T19-49-13Z",
+      "RELEASE.2018-06-07T19-10-07Z",
+      "RELEASE.2018-06-08T03-49-38Z",
+      "RELEASE.2018-06-09T03-43-35Z",
+      "RELEASE.2018-06-22T23-48-46Z",
+      "RELEASE.2018-06-29T02-11-29Z",
+      "RELEASE.2018-07-10T01-42-11Z",
+      "RELEASE.2018-07-13T00-09-07Z",
+      "RELEASE.2018-07-23T18-34-49Z",
+      "RELEASE.2018-07-31T02-11-47Z",
+      "RELEASE.2018-08-02T23-11-36Z",
+      "RELEASE.2018-08-18T03-49-57Z",
+      "RELEASE.2018-08-21T00-37-20Z",
+      "RELEASE.2018-08-25T01-56-38Z",
+      "RELEASE.2018-09-01T00-38-25Z",
       "RELEASE.2018-09-11T01-39-21Z",
       "RELEASE.2018-09-12T18-49-56Z",
       "RELEASE.2018-09-25T21-34-43Z",
@@ -10964,66 +10979,6 @@
     ],
     "failed_releases": [
       {
-        "tag": "RELEASE.2018-09-01T00-38-25Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-08-25T01-56-38Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-08-21T00-37-20Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-08-18T03-49-57Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-08-02T23-11-36Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-07-31T02-11-47Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-07-23T18-34-49Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-07-13T00-09-07Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-07-10T01-42-11Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-06-29T02-11-29Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-06-22T23-48-46Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-06-09T03-43-35Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-06-08T03-49-38Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-06-07T19-10-07Z",
-        "pre": "false"
-      },
-      {
-        "tag": "RELEASE.2018-05-25T19-49-13Z",
-        "pre": "false"
-      },
-      {
         "tag": "RELEASE.2018-05-16T23-35-33Z",
         "pre": "false"
       },
@@ -11224,7 +11179,7 @@
         "pre": ""
       }
     ],
-    "last_sync_time": "2027-01-01 18:53:16 UTC",
+    "last_sync_time": "2027-01-02 02:19:49 UTC",
     "synced_images": {
       "RELEASE.2025-04-22T22-12-26Z": {
         "digest": "sha256:a4938f37f1be1841b8e7b627ad0207b265345fd0d063e42d7410c78af0e63e68",
